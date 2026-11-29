@@ -1,5 +1,278 @@
 [
  {
+  "id": "openalex:W7240264654",
+  "title": "Quantifying the non-stationary resilience of terrestrial water storage to droughts based on long-term GRAiCE reconstruction products",
+  "authors": [
+   "Alhassane Bah",
+   "Yi Li",
+   "Kadambot H. M. Siddique",
+   "Asim Biswas",
+   "Hao Feng",
+   "Qiang Yu",
+   "Qianfeng Wang"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-27",
+  "doi": "10.1016/j.rse.2026.115802",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115802",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Environmental science",
+   "Resilience (materials science)",
+   "Structural basin"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240264736",
+  "title": "Enhancing training-time geometric supervision for self-supervised monocular depth estimation from UAV imagery",
+  "authors": [
+   "Xiaotian Yang",
+   "Tomohiro Fukuda"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-27",
+  "doi": "10.1016/j.isprsjprs.2026.11.036",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.036",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer vision",
+   "Artificial intelligence",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240258329",
+  "title": "Truth-driven adaptive unmixing for multi-scenario hyperspectral mineral abundance mapping",
+  "authors": [
+   "Qunjia Zhang",
+   "Hua Shi",
+   "Lei Liu",
+   "Jiacheng Mei"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-27",
+  "doi": "10.1016/j.jag.2026.105692",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105692",
+  "abstract": "This study presents a novel methodology for mineral abundance mapping utilizing a truth-driven adaptive unmixing model (AUMM) within a multi-scenario framework. Conventional mineral analytical approaches are often cost-prohibitive and spatially constrained, restricting resource assessment. Hyperspectral imaging provides an efficient alternative. However, existing hyperspectral studies predominantly focus on mineral identification, rather than mineral abundance mapping or multi-scenario observation. The proposed AUMM estimates mineral abundances using mineralogical references and reconstructs observed spectra through an abundance-weighted endmember baseline and adaptive spectral corrections, without relying on a prescribed physical mixing model. The performance of AUMM was evaluated using segment-wise continuum-removed (CR) spectra, achieving a Mean Absolute Error (MAE) of 2.8%, a Root Mean Square Error (RMSE) of 4.9%, a coefficient of determination (R 2 ) of 95.1%, and a Residual Predictive Deviation (RPD) of 4.51. Compared to benchmark models, AUMM reduces both MAE and RMSE by 17.9% and 16.8%, respectively, while enhancing R 2 by 18.6%. Key advantages of AUMM include its application of transfer learning, which further optimizes target-domain mapping (reducing MAE by 41.4% and increasing R 2 by 11.9%), and its ability to provide interpretative insights through spectral reconstruction error analysis. This methodology not only generates spatially continuous and comparable mineral abundance maps across observation scenarios but also facilitates refined resource assessment and broader geoscientific interpretations in both thematic and practical perspectives.",
+  "citation_count": 0,
+  "concepts": [
+   "Endmember",
+   "Hyperspectral imaging",
+   "Mean squared error"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240231017",
+  "title": "Physically guided air temperature downscaling via causally informed spatial feature transformation",
+  "authors": [
+   "Xiang Zhang",
+   "Jinxin Wu",
+   "Dunyue Cui",
+   "Y. Liu",
+   "Aminjon Gulakhmadov",
+   "Meilin Li",
+   "Xihui Gu",
+   "Rabindra Kumar Panda",
+   "Mahlatse Kganyago",
+   "Veber Afonso Figueiredo Costa",
+   "Won‐Ho Nam",
+   "José Antonio Marengo",
+   "Nengcheng Chen"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-27",
+  "doi": "10.1080/15481603.2026.2768580",
+  "pdf": null,
+  "url": "https://doi.org/10.1080/15481603.2026.2768580",
+  "abstract": "High-resolution near-surface air temperature data are needed to characterize thermal variability across heterogeneous landscapes. Integrating relationships among environmental predictors into deep learning remains a challenge for meteorological downscaling. This study proposes a physically guided causal spatial feature transform network (PGC-SFTNet) that combines causally informed predictor organization, spatial feature modulation, and temporal residual correction. The Peter and Clark Momentary Conditional Independence (PCMCI) algorithm identifies lagged conditional associations to organize dynamic predictors, while static terrain covariates provide additional conditioning information. These predictor groups guide hierarchical Spatial Feature Transform (SFT) layers within residual blocks, complemented by squeeze-and-excitation channel recalibration. A long short-term memory (LSTM) network subsequently corrects prediction residuals using seven-day sequences. Applied to the Pan-Yangtze River Delta, the framework generated daily air-temperature fields on a nominal 500 m grid. Five-fold station-held-out evaluation for 2017 yielded a root-mean-square error (RMSE) of 2.241 °C and a coefficient of determination (R2) of 0.937 across 16,039 station–day pairs from 47 stations. Among the four learning-based models evaluated without contemporaneous air-temperature input during base-model inference, corrected PGC-SFTNet achieved the lowest RMSE, compared with 2.489 °C for the corrected adapted terrain-guided attention network (A-TGAN). Residual correction reduced RMSE by 11.8% on matched samples. Station-level diagnostics based on out-of-fold predictions further showed a weaker association between elevation and prediction error than ERA5-Land, with correlation coefficients of 0.426 and 0.941, respectively. A July 2017 heatwave case study illustrated regional temperature evolution and local spatial variability. These findings support the integration of PCMCI-informed predictor organization with spatial feature modulation for multi-source air-temperature downscaling and regional thermal-environment assessment.",
+  "citation_count": 0,
+  "concepts": [
+   "Downscaling",
+   "Residual",
+   "Feature (linguistics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240254764",
+  "title": "Understanding the potential of phenological knowledge in feature construction for multi-crop mapping",
+  "authors": [
+   "Maolin Yang",
+   "Yaozhong Pan",
+   "Bin Guo",
+   "Yuxiu Dong",
+   "连羚毓",
+   "Chengmei Tian",
+   "Xianrui Song",
+   "Yuxia Wang",
+   "Jianlin Wang"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-27",
+  "doi": "10.1080/15481603.2026.2765076",
+  "pdf": null,
+  "url": "https://doi.org/10.1080/15481603.2026.2765076",
+  "abstract": "Phenological knowledge (PK) is widely recognized as an important source of information for crop mapping. However, despite numerous phenology-based studies, the potential role of PK in balancing feature dimensionality and mapping accuracy through feature construction has not been systematically evaluated in multi-crop mapping. Traditional data-driven feature selection strategies are often task-specific, while the relative effectiveness of phenology-guided customized features remains insufficiently explored. Therefore, this study investigates the potential of PK in multi-crop mapping from a feature construction perspective. Two feature construction strategies, namely Phenology-guided Feature Composite Method (PFCM) and Phenology Indices (PIs), were evaluated, with dense time-series features serving as the benchmark. PFCM regulates feature selection and image compositing across different temporal phases based on prior knowledge, whereas PIs, a set of crop mapping indices, are designed by analyzing and integrating crop spectral and agronomic characteristics within defined phenological stages. Within a Random Forest-based classification framework, four feature construction strategies comprising 15 scenarios were evaluated for five major crops. The scenarios incorporated varying compositing periods and criteria to examine the influence of PK on mapping performance. The results showed that PFCM achieved a maximum overall accuracy (OA) of 91.0 ± 1.5%, comparable to that of the dense time-series benchmark (91.1 ± 1.6%), while reducing input feature dimensionality by 58%. PIs combined with monthly EVI2 time-series achieved an OA of 90.9 ± 1.0%, higher than that achieved with monthly EVI2 time-series alone (ΔOA: 6.6%, ΔKappa: 0.07), while reducing input feature dimensionality by 76% relative to the dense baseline. Overall, the results indicate that incorporating PK can reduce feature redundancy while maintaining comparable classification accuracy. PFCM retained sufficient spectral information for crop identification and achieved accuracy comparable to that of conventional feature-selection and dimensionality-reduction methods. In contrast, PIs improved spectral separability by providing compact phenology-related information complementary to time-series features. The main conclusions were further supported by additional applications in three regions and across different years. These findings indicate that PK-guided feature construction can support crop mapping with reduced feature dimensionality while maintaining comparable accuracy.",
+  "citation_count": 0,
+  "concepts": [
+   "Feature (linguistics)",
+   "Feature selection",
+   "Curse of dimensionality"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W4416529332",
+  "title": "SEVERE++: Evaluating Benchmark Sensitivity in Generalization of Video Representation Learning",
+  "authors": [
+   "Fida Mohammad Thoker",
+   "Letian Jiang",
+   "Chen Zhao",
+   "Piyush Bagad",
+   "Hazel Doughty",
+   "Bernard Ghanem",
+   "Cees G. M. Snoek"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-27",
+  "doi": "10.1007/s11263-026-03073-x",
+  "pdf": "https://link.springer.com/content/pdf/10.1007/s11263-026-03073-x.pdf",
+  "url": "https://doi.org/10.1007/s11263-026-03073-x",
+  "abstract": "Continued advances in self-supervised learning have led to significant progress in video representation learning, offering a scalable alternative to supervised approaches by eliminating the need for manual annotations. Despite strong performance on standard action recognition benchmarks, existing video self-supervised learning methods are predominantly evaluated within narrow protocols–typically pre-training on Kinetics-400 and finetuning on similar datasets–limiting our understanding of how well current video representation learning methods generalize across diverse human-action understanding settings. In this work, we present a comprehensive evaluation of modern video self-supervised learning models, focusing on generalization across four key downstream factors: domain shift, sample efficiency, action granularity, and task diversity. Building on our prior work analyzing benchmark sensitivity in CNN-based contrastive learning, we extend the study to state-of-the-art video-only and video-text transformer models. We benchmark 12 transformer-based methods (7 video-only and 5 video-text) alongside 10 CNN-based methods, resulting in over 1100 experiments across 8 datasets and 7 downstream tasks. Our analysis of available off-the-shelf video representation models reveals that, despite recent architectural advancements, benchmark sensitivity remains across downstream conditions. No single evaluated method generalizes consistently across all downstream factors. Among the evaluated models, video-only transformers exhibit stronger robustness to domain shift, CNN-based methods remain competitive on tasks requiring fine-grained temporal reasoning, while the evaluated video-text representation learning methods exhibit inconsistent transfer performance across several challenging downstream settings despite large-scale pretraining. We also observe that recent transformer-based approaches do not universally outperform earlier methods. These findings provide a detailed understanding of the capabilities and limitations of current video representation learning approaches and establish a unified benchmark for developing robust and transferable video representation learning models. Code will be made available at https://github.com/fmthoker/SEVERE-BENCHMARK-plus-plus.",
+  "citation_count": 4,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Generalization"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240218274",
+  "title": "3D Reconstruction and Novel View Synthesis on Non-Lambertian Surfaces: A Survey",
+  "authors": [
+   "Qingyuan Zhou",
+   "Xinyi Liu",
+   "Weidong Yang",
+   "Jiayi Song",
+   "Youquan Liu",
+   "Lihao Sun",
+   "Ben Fei",
+   "Ying He",
+   "Wanli Ouyang"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-27",
+  "doi": "10.1007/s11263-026-03122-5",
+  "pdf": "https://link.springer.com/content/pdf/10.1007/s11263-026-03122-5.pdf",
+  "url": "https://doi.org/10.1007/s11263-026-03122-5",
+  "abstract": "Non-Lambertian materials, including specular, glossy, and transparent surfaces, remain challenging for 3D reconstruction and novel view synthesis (NVS). Their strong view-dependent appearance and complex light transport violate the photometric-consistency assumptions that underline classical multi-view geometry and many modern learning-based pipelines. While early attempts often treat these effects as nuisances to be suppressed, recent progress in scene representations has shifted toward modeling view-dependent radiance, physically motivated light transport, and inverse rendering. This survey reviews state-of-the-art approaches for handling non-Lambertian effects in 3D reconstruction and NVS. We present a unified taxonomy that organizes methods by their underlying scene representations and further groups them into three paradigms: (i) View-dependent appearance modeling and component decomposition that explicitly separates diffuse and specular components; (ii) Reflection- and refraction-aware ray tracing that follows non-linear light paths; and (iii) Physically based inverse rendering that jointly estimates geometry, materials, and illumination. Methods designed for dynamic non-Lambertian scenes are regarded as a distinct research problem and are therefore discussed separately in this survey. We also summarize commonly used benchmark datasets, evaluation protocols, downstream tasks, and discuss open challenges such as geometry-material ambiguity and the trade-off between physical fidelity and computational efficiency. Overall, this survey aims to serve as a roadmap toward high-fidelity 3D scene representations for non-Lambertian surfaces. We also provide an online repository, available at https://github.com/TsingyuanChou/Awesome-3D-Non-Lambertian.",
+  "citation_count": 0,
+  "concepts": [
+   "Rendering (computer graphics)",
+   "Computer science",
+   "Ambiguity"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240260326",
+  "title": "PiD-Ada: Generalized AI-Generated Image Detection Framework Guided by Pixelwise Decomposition Residuals",
+  "authors": [
+   "Xinghe Fu",
+   "Rui Jiang",
+   "Zheng Yang",
+   "Yu Chen",
+   "Zequn Qin",
+   "Xi Li"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-27",
+  "doi": "10.1007/s11263-026-03116-3",
+  "pdf": null,
+  "url": "https://doi.org/10.1007/s11263-026-03116-3",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Artificial intelligence",
+   "Computer science",
+   "Residual"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7154583652",
   "title": "Bayesian assessment of antarctic grounding line positions with sentinel-1 data and empirical priors",
   "authors": [
@@ -283,6 +556,131 @@
    "Vegetation (pathology)",
    "Environmental science",
    "Phenology"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240065840",
+  "title": "Distilling Video Diffusion Model to Generate 3D Scenes in One Step",
+  "authors": [
+   "Hanyang Wang",
+   "Fangfu Liu",
+   "Yiyang Liu",
+   "Jiawei Chi",
+   "Jiwen Lu",
+   "Jie Zhou",
+   "Yueqi Duan"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-26",
+  "doi": "10.1109/tpami.2026.3757675",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3757675",
+  "abstract": "Recovering 3D scenes from sparse views is a challenging task due to its inherent ill-posed problem. Recent video generative models provide a powerful prior by synthesizing 3D-consistent videos from sparse views, but remain slow and lack explicit 3D constraints, causing inefficiency and geometryinconsistent artifacts. In this paper, we propose VideoScene to distill the video diffusion model to generate 3D scenes in one step, aiming to build an efficient and effective tool to bridge the gap from video to 3D. Based on rendered videos from coarse reconstruction, we design a 3D-aware leap flow distillation with random-noise injection to leap over time-consuming redundant information and train a dynamic denoising policy network to adaptively determine the optimal leap timestep during inference. However, VideoScene still struggles to maintain spatial consistency as 3D reconstruction requires strict geometric correspondence across views, yet the highly unstructured random noise disrupts the formation of such correspondences during diffusion. To address this, we propose VideoScene++, which aims to formulate cross-view point-wise matching as an intrinsic consistency during the entire noising and denoising diffusion process. Specifically, we introduce a Noise-from-Motion (NfM) mechanism that derives data-adaptive structured noise from multi-view images based on geometric correspondences, regularizing the noise sampling within a coherent 3D space. We further present NfM-Diffusion, which predicts such geometry-aware noise during denoising to maintain consistency along the diffusion trajectory. Experiments demonstrate that our VideoScene achieves fast and high-quality 3D scene generation, while VideoScene++ further improves 3D geometric consistency, highlighting its potential as an efficient tool for future video-to-3D applications.",
+  "citation_count": 0,
+  "concepts": [
+   "Artificial intelligence",
+   "Computer vision",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240086451",
+  "title": "Information-Shared Transformer for Efficient Image Super-Resolution",
+  "authors": [
+   "Hesong Li",
+   "Ying Fu",
+   "Debin Zhang",
+   "Xin Yuan",
+   "Yong Guo",
+   "Yulun Zhang"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-26",
+  "doi": "10.1109/tpami.2026.3757264",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3757264",
+  "abstract": "Single-image super-resolution (SR) aims to reconstruct high-resolution details from a low-resolution image. Transformer-based methods have achieved great success on SR by using self-attention operations, but the high computational complexity of the self-attention mechanism hinders their application, especially for lightweight models and high-speed applications. In this paper, we propose an efficient SR Transformer architecture, named information-shared Transformer, by increasing feature diversity and sharing channel and spatial information. Firstly, we design a channel-shared gate to enhance the efficiency of feature conversion between self-attention operations. It represents the required nonlinear mapping efficiently via a symmetric double-branch gate structure and channel information sharing. Secondly, we propose spatial-shared embedding to enhance the efficiency of feature embedding for self-attention operations. It embeds patches of different sizes into a token in different self-attention heads, thereby learning multi-scale long-distance dependencies in the image and reducing the computational complexity of self-attention operations by reducing tokens. Experimental results show that with the proposed designs, our information-shared Transformer outperforms state-of-the-art SR methods in different model sizes with higher efficiency. The code and pretrained models will be accessible.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Computer vision"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7213563242",
+  "title": "Hierarchical knowledge relay for high-performance dynamic gesture authentication",
+  "authors": [
+   "Yufeng Zhang",
+   "Xilai Wang",
+   "Wenwei Song",
+   "Adams Wai-Kin Kong",
+   "Wenxiong Kang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-26",
+  "doi": "10.1016/j.patcog.2026.115399",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115399",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Leverage (statistics)",
+   "Relay"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240041714",
+  "title": "Spectrum decoupled feature distillation via information bottleneck optimization for model compression",
+  "authors": [
+   "Yiqin Wang",
+   "Ying Chen"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-26",
+  "doi": "10.1016/j.patcog.2026.115401",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115401",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Bottleneck",
+   "Distillation",
+   "Computer science"
   ],
   "source": "openalex",
   "topics": [
@@ -884,38 +1282,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7239717086",
-  "title": "EvHuman: Learning Continuous Space-Pose Neural Field of Human in Motion From a Static Event Camera",
-  "authors": [
-   "Kanghao Chen",
-   "Zheng Xu",
-   "Zeyu Wang",
-   "Lin Wang"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-25",
-  "doi": "10.1109/tip.2026.3753557",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3753557",
-  "abstract": "We present EvHuman, a novel neural framework for 3D reconstruction of dynamic humans from a sparse event stream captured by a static monocular event camera. To achieve this, we need to decompose the human from the surrounding scene and represent the continuous body pose given the sparse event data. Our key idea is to learn a continuous space-pose neural field of human in motion based on the events. Specifically, EvHuman first represents the volume of the human and background with two separate branches, solving the challenges of scene decomposition without any segmentation prior and accurately fitting the event data for complicated backgrounds. It then optimizes the motion field with a novel time-continuous pose interpolation module, which compensates for the sparse and discrete pose prior, especially for rapid motion. On synthetic ZJU-MoCap events, EvHuman improves average PSNR by 1.73 dB over the strongest two-stage baseline, and ablations confirm the benefit of both components. On real captures under normal light, fast motion, and low light, EvHuman achieves competitive observed-view reconstruction from events alone. The project code and dataset will be available.",
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer vision",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7225411468",
   "title": "EDGAR : Efficient Diffusion-Driven Gaussian Avatar Refinement via Synthetic Failure",
   "authors": [
@@ -930,7 +1296,7 @@
   "year": 2026,
   "date": "2026-11-25",
   "doi": "10.1145/3864021",
-  "pdf": null,
+  "pdf": "https://dl.acm.org/doi/pdf/10.1145/3864021?download=true",
   "url": "https://doi.org/10.1145/3864021",
   "abstract": "Recent advances in Gaussian splatting have enabled efficient and photorealistic head avatar reconstruction, yet monocular video–based or image-based methods still suffer from under-constrained geometry and texture, leading to artifacts such as blurring, stretching, and temporal instability. We present EDGAR (Efficient Diffusion-Driven Gaussian Avatar Refinement), a conditional diffusion framework designed to enhance the quality of Gaussian avatars by correcting artifacts while preserving identity fidelity. To train EDGAR, we construct EDGAR-SET, a hybrid triplet dataset composed of real-captured and synthetic-rendered samples, which simulates realistic Gaussian avatar failure cases by pairing degraded renderings with ground-truth and reference images. EDGAR refines degraded frames through a fusion block that injects identity features extracted by the self-supervised Sapiens model into a one-step diffusion backbone, enabling effective artifact removal without sacrificing efficiency. Our EDGAR model incorporates a Mixture-of-Experts (MoE) architecture to address diverse degradation types and severity levels. The refined multi-view renderings are subsequently used as pseudo-targets to optimize a single underlying Gaussian avatar, so that the final avatar can be rendered without applying EDGAR to every output frame. Experiments on three different Gaussian avatar reconstruction methods, each evaluated under three different settings, show improvements in both perceptual and reconstruction measures over the raw outputs and an SDEdit-style refinement baseline. In addition, cross-view evaluation demonstrates improved calibrated consistency, while tests under large yaw and open-mouth expressions verify robustness under extreme settings. These results collectively indicate a useful operating regime for recoverable appearance artifacts. The code is publicly available at EDGAR.",
   "citation_count": 0,
@@ -977,6 +1343,40 @@
   "source": "openalex",
   "topics": [
    "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7239360507",
+  "title": "Assistive interaction via vision–language modeling for the visually impaired",
+  "authors": [
+   "Xiuwen Lu",
+   "Le Yang",
+   "Qiong Wu",
+   "Juan Li",
+   "Yu Wang",
+   "Wei Gao",
+   "Shiwu Zhang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-25",
+  "doi": "10.1016/j.patcog.2026.115400",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115400",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Visually impaired",
+   "Computer science",
+   "Computer vision"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
    "多模态"
   ],
   "is_own": false
@@ -7206,6 +7606,39 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7238742578",
+  "title": "Noise-robust cross-domain remote sensing image retrieval via uncertainty correction and contrastive class-aware adaptation",
+  "authors": [
+   "Linhao Xu",
+   "Hongtao Huo",
+   "Haozhe Cao",
+   "Xiaowen Liu",
+   "Bowen Zheng"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-23",
+  "doi": "10.1016/j.patcog.2026.115397",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115397",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Consistency (knowledge bases)",
+   "Adaptation (eye)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7238768613",
   "title": "Corrigendum to “Mitigating domain shift in federated learning via intra- and inter-domain prototypes” [Pattern Recognition 183 (2027) 115131]",
   "authors": [
@@ -7326,6 +7759,40 @@
   "topics": [
    "遥感",
    "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7238885079",
+  "title": "LCCMamba: A Lean Cross-Modal Mamba with discrepancy-aware fusion and multi-branch contrastive learning for semantic segmentation",
+  "authors": [
+   "Wang Linxin",
+   "Zhonghuai Zhou",
+   "Jinqi Zhao",
+   "Jing Hu",
+   "Junhao Zhu",
+   "Kui Yang",
+   "Zhong Lu"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-23",
+  "doi": "10.1016/j.patcog.2026.115425",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115425",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Representation (politics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  },
@@ -8992,39 +9459,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7237139573",
-  "title": "Learning Physical Priors Embedded in Underwater Imaging and Light Attenuation for Self-Supervised Underwater Depth Estimation",
-  "authors": [
-   "Chaicheng Jiang",
-   "Xianbo Xiang",
-   "Jihong Zhu",
-   "Zhigang Zeng",
-   "Fumin Zhang"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-20",
-  "doi": "10.1109/tip.2026.3753657",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3753657",
-  "abstract": "Depth information is crucial for the perception and navigation of underwater robots. While existing methods incorporate underwater physical priors into self-supervised monocular depth estimation to mitigate the impact of image degradation, challenges such as depth misestimation in background regions, loss of edge details, and limited generalization capabilities remain to be addressed. In this paper, we propose UIEMono, which transforms the physical characteristics of underwater imaging and light propagation into depth estimation cues and incorporates them into the self-supervised learning pipeline. Specifically, multiple networks predict the latent components of the underwater image formation model to reconstruct the input image. This reconstruction process, combined with the geometric projection relationships between adjacent frames, assists the network in learning to infer scene depth. During training, we adopt two distinct estimation strategies for the forward attenuation coefficient: in the early stages, it is predicted as a global constant within each image to ensure training stability; in the later stages, a two-term exponential model is utilized to model its dependency on depth, thereby achieving joint optimization. The constraint relationship between the latent components of homologous images is used to provide additional supervision. We leverage the inherent relationship between depth and light attenuation to provide additional cues for guiding network learning. Furthermore, we weight the reprojection loss based on the intensity differences between channels to avoid the negative impact of photometric errors in background regions. Comprehensive experiments demonstrate that the proposed method achieves state-of-the-art performance and can generalize to a wider range of underwater scenarios.",
-  "citation_count": 0,
-  "concepts": [
-   "Underwater",
-   "Artificial intelligence",
-   "Computer vision"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7225416023",
   "title": "DC-SQEM: Medial Mesh Extraction by Dual Contouring with Spherical Quadric Error Metric",
   "authors": [
@@ -9181,7 +9615,7 @@
   "pdf": "https://www.sciencedirect.com/science/article/pii/S0034425726005511/pdf",
   "url": "https://doi.org/10.1016/j.rse.2026.115781",
   "abstract": "The imperative for sustainable agriculture has led to the promotion of conservation tillage practices, which are critical for maintaining soil health and reducing negative environmental impacts. However, the ability to verify the adoption of these practices at a regional scale and with minimal costs remains a challenge, particularly in regions with diverse crop systems. This study presents a satellite-imagery-based random forest classifier that integrates crop class information and a customized importance weighting technique for field-level, regional-scale mapping of tillage practices in crop-diverse regions. We use eastern Washington State, U.S., with multiple grains, legumes, and canola as a case study. Using 577 field-level ground-truth data points across two counties, the tillage classifier achieved a median overall accuracy of 84%, representing a 15 percentage point improvement over the baseline median overall accuracy of 69%, driven by the inclusion of crop class and the application of importance weighting. Specific crop classes, including grains, legumes, and canola, showed accuracy improvements of 6, 42, and 13 percentage points, respectively. While the model showed promising results, limitations such as overprediction of no-tillage in non-grain crop classes were identified, pointing to the need for further refinement with additional data. The model was applied to map tillage practices across dryland fields in eastern Washington State for the years 2012, 2017, and 2022, and the predictions were generally congruent with the USDA Census of Agriculture county-level statistics. This research offers a scalable tool for the verification of conservation tillage practice adoption, supporting both regional and global monitoring efforts for sustainable agricultural practices.",
-  "citation_count": 0,
+  "citation_count": 1,
   "concepts": [
    "Tillage",
    "Scale (ratio)",
@@ -9449,6 +9883,37 @@
    "遥感",
    "计算机视觉"
   ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7236608236",
+  "title": "Panel2Protocol: From visual perception to executable protocol for embodied agents",
+  "authors": [
+   "Zhiyuan Zhao",
+   "Shiyu Zhang",
+   "Zheyu Cao",
+   "Xiaofan Yang",
+   "Yanling Guo",
+   "Donghu Deng",
+   "Junyu Gao"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-19",
+  "doi": "10.1016/j.patcog.2026.115257",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115257",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Executable",
+   "Computer science",
+   "Embodied cognition"
+  ],
+  "source": "openalex",
+  "topics": [],
   "is_own": false
  },
  {
@@ -10322,72 +10787,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7235177978",
-  "title": "TAETrack++: Trajectory Age Extension and Motion Refinement for Robust Multi-Object Tracking",
-  "authors": [
-   "Guochen Zhao",
-   "Chengzhuan Yang",
-   "Lincong Fang",
-   "Qian Yu",
-   "Dawei Zhang",
-   "Hui Wei",
-   "Zheng Zheng"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1109/tip.2026.3752835",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3752835",
-  "abstract": "Multi-object tracking (MOT) is a vital task in computer vision, involving the continuous tracking and stable identification (ID) of multiple objects across video sequences. Existing methods often focus heavily on identity matching during association, neglecting the quality of trajectories, which affects object tracking performance. This article proposes a trajectory-age optimization approach for MOT that effectively improves its performance. First, we proposed TAE and TG to adaptively extend trajectory lifespans through IoU constraints and position awareness, allowing long-lost objects to be re-associated with their original trajectories instead of being initialized as new tracks, while suppressing erroneous matches. Second, by incorporating the track loss duration, our method enhances the observation-centric re-update mechanism and an adaptive Kalman filter with a dynamic noise scale, thereby reducing ID switches. Finally, our method combines Gaussian process-based interpolation with wavelet-thresholding denoising, leveraging the optimization of global smoothing and local denoising to improve trajectory smoothness and authenticity. Extensive experiments on the MOT17, MOT20, and DanceTrack standard datasets demonstrate that our method is competitive with the current state-of-the-art trackers and offers more robust ID maintenance across various challenging tracking scenarios.",
-  "citation_count": 0,
-  "concepts": [
-   "Trajectory",
-   "Computer vision",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7235330940",
-  "title": "Task Interference Mitigation via Confidence-Stratified Classifier Calibration for Prompt-Based Continual Learning",
-  "authors": [
-   "Kaichen Li",
-   "Xiaoshan Yang",
-   "Yaguang Song",
-   "Baochen Xiong",
-   "Yaowei Wang",
-   "Changsheng Xu"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1109/tip.2026.3753082",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3753082",
-  "abstract": "Prompt-based continual learning is a promising direction that effectively leverages the capabilities of pre-trained models. These methods typically learn task-specific prompts and predict task identity to select the prompt during inference. However, task interference caused by prompt misselection significantly constrains their performance. Although several studies have attempted to mitigate this issue, they treat all samples equally, without specifically addressing the samples that are primarily affected by prompt misselection. In this paper, we stratify samples into three distinct categories according to their different responses to prompt misselection, including susceptible samples, refractory samples, and resilient samples. This stratification reveals that misselection-induced interference primarily manifests in susceptible samples, as only their classification correctness is influenced by prompt misselection, while other samples remain unaffected. This realization drives us to design a novel prompt-based approach called Confidence-Stratified Classifier Calibration (CoSC), which harnesses the complementary roles of all categories to safeguard susceptible samples. Specifically, we apply targeted optimization based on the unique properties of each category to cooperatively calibrate classifiers of both the prompt instruction part and the prompt selector, thereby protecting susceptible samples from dual perspectives. Extensive experiments show that CoSC achieves state-of-the-art performance across various benchmarks in class-incremental learning.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Classifier (UML)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7235656228",
   "title": "Fast and Compressed ADA-UNet: Refractive-Index Reconstruction with Latent-Domain Low-Rank Compression",
   "authors": [
@@ -10668,6 +11067,37 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7234139815",
+  "title": "Dual-Dif: IVIF and detection in constrained scenarios based on dual-branch diffusion recombination",
+  "authors": [
+   "Fei Chu",
+   "Chenghao Yan",
+   "Guanghui Shi",
+   "Hetang Wang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-17",
+  "doi": "10.1016/j.patcog.2026.115342",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115342",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Diffusion",
+   "Physics",
+   "Recombination"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7234468111",
   "title": "Robust point cloud registration via Siamese learning and direction-aware refinement",
   "authors": [
@@ -10727,228 +11157,6 @@
   "source": "openalex",
   "topics": [
    "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7234751027",
-  "title": "RLDLIQ: Lightweight object detection via intrinsic curiosity-based deep reinforcement learning",
-  "authors": [
-   "Xun Zhou",
-   "Zhifeng Liu",
-   "Guoxiong Zhou",
-   "Mingjie Lv",
-   "Aibin Chen"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.patcog.2026.115358",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115358",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer science",
-   "Object detection"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7234930980",
-  "title": "OT-Diffusion: A structure-driven generative framework for Point-Supervised Temporal Action Localization",
-  "authors": [
-   "Pengfei Yan",
-   "Laiyun Qing",
-   "Guorong Li",
-   "Qingming Huang"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.patcog.2026.115356",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115356",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Action (physics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7235312418",
-  "title": "FS-Nav: A parallel fast–slow dual-system framework for large-model-based zero-shot object navigation",
-  "authors": [
-   "Enze Zhu",
-   "Xiaoxuan Liu",
-   "Zhan Chen",
-   "Xuyang Li",
-   "Peirong Zhang",
-   "Yihao Zhao",
-   "Liheng Zhong",
-   "Lei Wang"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.patcog.2026.115365",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115365",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer vision",
-   "Artificial intelligence",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7235482820",
-  "title": "Interpretable multi-scale multi-modal framework for few-shot WSI classification",
-  "authors": [
-   "Kai Wang",
-   "Lei Cui",
-   "Mianzi Wu",
-   "Zhenhua Guo",
-   "Zhu Xiaofeng",
-   "Xiaoshuang Shi"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.patcog.2026.115345",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115345",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Pattern recognition (psychology)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7235499139",
-  "title": "PulseE: A cascaded and interpretable framework for remote pulse extraction in challenging scenarios",
-  "authors": [
-   "Boxiang Liu",
-   "Xiujuan Zheng",
-   "Yue Ivan Wu"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.patcog.2026.115349",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115349",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Computer vision"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7235590739",
-  "title": "Mutual purification network for weakly supervised person search",
-  "authors": [
-   "Tong Wu",
-   "Jinjia Peng",
-   "Shenghui Yin",
-   "Huibing Wang"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.patcog.2026.115354",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115354",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer science",
-   "Pattern recognition (psychology)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7235633220",
-  "title": "IDFusion: Illumination-guided dual-branch learning for infrared and visible image fusion",
-  "authors": [
-   "Kaicheng Xu",
-   "Peng Liu",
-   "Congxuan Zhang",
-   "An Wei",
-   "Zhen Chen",
-   "Ke Lü",
-   "Weiming Hu"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.patcog.2026.115347",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115347",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer vision",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
   ],
   "is_own": false
  },
@@ -11852,7 +12060,7 @@
   "pdf": "https://link.springer.com/content/pdf/10.1007/s11263-026-03112-7.pdf",
   "url": "https://doi.org/10.1007/s11263-026-03112-7",
   "abstract": "Visual Foundation Models (VFMs), such as DINO and CLIP, excel in semantic understanding of images but exhibit limited spatial reasoning capabilities, which limits their applicability to embodied systems. As a result, recent work has incorporated some 3D tasks (such as depth estimation) into VFM training. However, VFM performance remains inconsistent across other spatial tasks, raising the question of whether these models truly possess spatial awareness or overfit to specific 3D objectives. To address this question, we introduce the Spatial Relation Recognition Task (SpaRRTa) benchmark, which evaluates the ability of VFMs to identify static directional relations between visible objects. Unlike traditional 3D objectives that focus on precise metric prediction (e.g., surface normal estimation), SpaRRTa probes a fundamental capability underpinning more advanced forms of human-like spatial understanding. SpaRRTa generates an arbitrary number of photorealistic images with diverse scenes and fully controllable object arrangements, along with freely accessible spatial annotations. Evaluating a range of state-of-the-art VFMs, we reveal significant disparities in their ability to encode directional spatial relations. Through our analysis, we provide insights into the mechanisms that support or hinder this form of spatial awareness in modern VFMs. We hope that SpaRRTa will serve as a useful tool for guiding the development of future spatially aware visual models. Our project page can be found at https://sparrta.gmum.net/.",
-  "citation_count": 2,
+  "citation_count": 3,
   "concepts": [
    "Spatial intelligence",
    "Computer science",
@@ -13125,75 +13333,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7148534848",
-  "title": "Enhancing Gradient Inversion Attacks in Federated Learning via Hierarchical Feature Optimization",
-  "authors": [
-   "Hao Fang",
-   "Wenbo Yu",
-   "Bin Chen",
-   "Xuan Wang",
-   "Shu‐Tao Xia",
-   "Qing Liao",
-   "Ke Xu"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-09",
-  "doi": "10.1109/tpami.2026.3751908",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3751908",
-  "abstract": "Federated Learning (FL) has emerged as a compelling paradigm for privacy-preserving distributed machine learning, allowing multiple clients to collaboratively train a global model by transmitting locally computed gradients to a central server without exposing their private data. Nonetheless, recent studies find that the gradients exchanged in the FL system are also vulnerable to privacy leakage, e.g., an attacker can invert shared gradients to reconstruct sensitive data by leveraging pre-trained generative adversarial networks (GAN) as prior knowledge. However, existing attacks simply perform gradient inversion in the latent space of the GAN model, which limits their expression ability and generalizability. To tackle these challenges, we propose Gradient Inversion over Feature Domains (GIFD), which disassembles the GAN model and searches the hierarchical features of the intermediate layers. Instead of optimizing only over the initial latent code, we progressively change the optimized layer, from the initial latent space to intermediate layers closer to the output images. In addition, we design a regularizer to avoid unreal image generation by adding a small ${l_{1}}$ ball constraint to the searching range. We also extend GIFD to the out-of-distribution (OOD) setting, which weakens the assumption that the training sets of GANs and FL tasks obey the same data distribution. Furthermore, we consider the challenging OOD scenario of label inconsistency and propose a label mapping technique as an effective solution. Extensive experiments demonstrate that our method can achieve high-quality reconstruction and outperform competitive baselines across a variety of FL scenarios.",
-  "citation_count": 3,
-  "concepts": [
-   "Computer science",
-   "Federated learning",
-   "Feature vector"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7168348858",
-  "title": "Burst Spiking Neural Networks",
-  "authors": [
-   "Jiahong Zhang",
-   "Sijun Shen",
-   "Man Yao",
-   "Han Xu",
-   "Mingqiang Huang",
-   "Yonghong Tian",
-   "Bo Xu",
-   "Guoqi Li"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-09",
-  "doi": "10.1109/tpami.2026.3748342",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3748342",
-  "abstract": "A central goal of current Spiking Neural Network (SNN) research is to improve their accuracy toward becoming low-power alternatives to Artificial Neural Networks (ANNs). This work further argues that realizing this ambition requires improving not only accuracy but also robustness, defined as the ability to maintain correct predictions under input perturbations. We identify two key issues in existing SNN methods that undermine robustness. First, binary spiking activations can produce large activation-state changes under small perturbations. Second, the lack of effective weight constraints makes network outputs more sensitive to input variations. To this end, we propose Burst Spiking Neural Networks (BuSNNs), built upon Burst-enhanced Spiking Neurons (BSNs) and a Dynamic Weight Constraint (DWC) mechanism. BSNs incorporate burst firing to provide a graded spiking pattern. This spiking mechanism mitigates perturbation-induced transitions in activation states and thereby enhances robustness. DWC penalizes connection weights based on activation states, effectively reducing weight magnitudes and improving robustness while preserving accuracy. We provide theoretical analyses to support these robustness effects. Experimental results further show that, on smaller-scale benchmarks such as CIFAR-10, BuSNNs outperform both SNN and ANN counterparts in accuracy and robustness. On large-scale ImageNet, BuSNN with the MS ResNet-34 backbone further improves top-1 accuracy and corruption robustness over the corresponding SNN baseline by 3.18% and 2.66%, respectively. Despite using spike-based activations, BuSNNs surpass 4-bit activation-quantized ANN baselines and approach 8-bit ANN baselines on ImageNet. They also preserve SNNs' low-power advantage with up to a 4.38× theoretical energy reduction over ANN counterparts. This work studies the accuracy-robustness problem in SNNs, advancing their practical viability in robust and energy-efficient applications.",
-  "citation_count": 2,
-  "concepts": [
-   "Spiking neural network",
-   "Robustness (evolution)",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W4417000385",
   "title": "CoatFusion: Controllable Material Coating in Images",
   "authors": [
@@ -13596,7 +13735,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1145/3842532",
   "abstract": "This paper addresses the challenge of incorporating 3D mesh directly into the sequence of Multimodal Large Language Models (MLLMs), rather than treating it as an external output. Diffusion-based large reconstruction models decouple semantic understanding from geometric reasoning, operating as stateless reconstructors conditioned on dense 2D pixel priors. Recent MLLM-based methods treat the 3D modality as an external output rather than an integral component of the multimodal sequence, making incremental adaptations without systematic analysis of how geometric manifolds align with MLLM feature spaces. We introduce EVA01, a framework that extends the modality boundary of MLLMs to incorporate 3D mesh understanding, generation, and context-aware editing, processing 3D tokens directly within the shared sequence rather than through rendered 2D intermediaries. Built upon a Mixture-of-Transformers (MoT) architecture, EVA01 decouples the model into a pre-trained Understanding Expert (E und) and a structurally mirrored Generation Expert (E gen), coupled through shared global self-attention with hard modality routing. This design aligns the semantic latent space of the MLLM backbone with the geometric manifold, enabling direct transfer of multimodal priors without intermediate 2D representations. Results show that EVA01 achieves state-of-the-art text-to-3D generation fidelity and unlocks robust long-context multi-turn geometric editing with identity preservation—a capability fundamentally inaccessible to stateless reconstruction pipelines. Our findings further offer architectural insights for integrating 2D foundation models with 3D tasks, informing the design of multimodal systems that operate directly on 3D. Project page: https://github.com/SeeleAI/OpenEVA.",
-  "citation_count": 4,
+  "citation_count": 5,
   "concepts": [
    "Computer science",
    "Feature (linguistics)",
@@ -14117,7 +14256,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1145/3842528",
   "abstract": "Monocular depth estimation is a ubiquitous yet highly ill-posed computer vision task, with downstream applications in scene reconstruction, computational photography, and robotics, among others. Despite the field's maturity, recent models still struggle to generalize to out-of-distribution inputs and to produce sharp and detailed depth maps. In this paper, we revisit Marigold, a set of techniques for repurposing modern image generation and editing models, powered by the diffusion transformer (DiT) architecture, into state-of-the-art monocular depth estimators. Our recipes target single-step inference from pretrained multi-step flow-matching models, with quantization where needed, preserving model capacity while remaining cheap to run. We analyze the artifacts of naïve training and identify two effective remedies: aligning the model's internal representations with semantic features extracted from ground-truth, and adopting a 2-stage fine-tuning protocol built around a novel Sinkhorn-based loss. The results are crisper, cleaner depth maps that generalize well out-of-distribution, with 16–26% improvement in AbsRel over the previous best on KITTI and ETH3D. Qualitatively, our model resolves fur, foliage, and hair-thin edges that have eluded prior models. Furthermore, Marigold V2 achieves state-of-the-art results when applied to other dense regression tasks, such as surface normals estimation and intrinsic image decomposition. Project website: https://hf.co/spaces/huawei-bayerlab/marigold-v2-web.",
-  "citation_count": 9,
+  "citation_count": 10,
   "concepts": [
    "Monocular",
    "Artificial intelligence",
@@ -15458,37 +15597,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7224995256",
-  "title": "LD-AtlasLoc: Long-distance monocular aerial image localization with geo-referenced sparse maps under GNSS-degraded and appearance-changing conditions",
-  "authors": [
-   "Dongdong Li",
-   "Tao Yang",
-   "Shuo Qin",
-   "Yisu Zhang",
-   "Jing Li"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-01",
-  "doi": "10.1016/j.isprsjprs.2026.10.040",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.10.040",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer vision",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W4412533795",
   "title": "Tree crown mortality and defoliation assessment in temperate forests using aerial imagery and deep learning",
   "authors": [
@@ -16220,39 +16328,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7225008248",
-  "title": "A novel 3D canopy competition index for understanding tree growth: Insights from aerial laser scanning",
-  "authors": [
-   "Xin Liu",
-   "Yuanshuo Hao",
-   "Xinyang Zou",
-   "Shoumin Cheng",
-   "Lihu Dong",
-   "FengRi LI"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-10-31",
-  "doi": "10.1016/j.rse.2026.115754",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115754",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Canopy",
-   "Remote sensing",
-   "Basal area"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7159621534",
   "title": "Dem-assisted visual geolocation integrating ephemeris-based orientation correction with Multi-Scale skyline features",
   "authors": [
@@ -16813,40 +16888,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7223680486",
-  "title": "Quantitative analysis of small-scale roughness effects in spaceborne GNSS reflectometry informed by L-band microwave radiometry",
-  "authors": [
-   "Zhongmin Ma",
-   "Adriano Camps",
-   "Hyuk Park",
-   "Shuangcheng Zhang",
-   "Qi Liu",
-   "Xiaojun Li",
-   "Jean‐Pierre Wigneron"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-10-26",
-  "doi": "10.1016/j.jag.2026.105655",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105655",
-  "abstract": "Spaceborne Global Navigation Satellite System Reflectometry (GNSS-R) has shown great potential for terrestrial monitoring, but the compensation of small-scale surface roughness remains an important challenge. In particular, the root-mean-square surface height σ h , its incidence angle dependence represented by n in c o s n θ , and their relationships with soil moisture (SM) are still insufficiently characterized for spaceborne GNSS-R. In this study, CYGNSS surface reflectivity (SR) observations are combined with model-simulated smooth bare-soil reflectivity derived from SMOS SM and vegetation attenuation represented by SMOS-IC L-band Vegetation Optical Depth (L-VOD). Global σ h and n are estimated on a 25 km grid by fitting the model predictions to CYGNSS observations. The retrieved σ h is compared to multiple topographic variables, SMAP and SMOS-IC roughness parameters, and Saharan aerodynamic roughness measurements, while the dependence of n on vegetation and land cover is also investigated. Results show that the retrieved σ h is more strongly associated with terrain descriptors such as uniformity, Shannon index, entropy, Northness, and Eastness than with conventional elevation- and slope-based variables. Both σ h and n also exhibit relationships with SM and vegetation, indicating potential coupling between effective roughness characterization and vegetation-related uncertainties. After compensation for vegetation and roughness effects, CYGNSS SR shows good consistency with simulated bare soil SR. Additional evaluation using in situ SM observations from the International Soil Moisture Network further supports the effectiveness of the retrieved parameters. Overall, these findings offer valuable insights into the use of physics-based empirical or semi-empirical models in spaceborne GNSS-R for soil moisture retrievals and other terrestrial applications.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Reflectometry",
-   "GNSS applications"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W4362707108",
   "title": "Inst-Inpaint: Instructing to Remove Objects with Diffusion Models",
   "authors": [
@@ -17044,109 +17085,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7223265039",
-  "title": "BCP3D: Robust 3D Object Tracking Using Brain-Inspired Complementary-Pathway for Challenging Scenarios",
-  "authors": [
-   "Lijian Wang",
-   "Taoyi Wang",
-   "Xiangru Chen",
-   "Yuguo Chen",
-   "Yihan Lin",
-   "Yapeng Meng",
-   "Rong Zhao",
-   "Luping Shi"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-10-23",
-  "doi": "10.1007/s11263-026-03089-3",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03089-3",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Computer vision"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7223286273",
-  "title": "Synergizing Disentangled Representation and Split Federated Learning to Break Centralized Bottlenecks in Gaze Estimation",
-  "authors": [
-   "Yunlong Wang",
-   "Zhengquan Luo",
-   "Kunbo Zhang",
-   "Zhenan Sun",
-   "Zhaofeng He",
-   "Dacheng Tao",
-   "T.N. Tan"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-10-23",
-  "doi": "10.1007/s11263-026-03084-8",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03084-8",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Representation (politics)",
-   "Gaze"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7223382679",
-  "title": "Cross3DReg: A Real-world Cross-source Point Cloud Registration Benchmark",
-  "authors": [
-   "Zongyi Xu",
-   "Z. Lang",
-   "Yilong Chen",
-   "Shanshan Zhao",
-   "Xiaoshui Huang",
-   "Sean Bin Yang",
-   "Yan Zhang",
-   "Qianni Zhang",
-   "Xinbo Gao"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-10-23",
-  "doi": "10.1007/s11263-026-03095-5",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03095-5",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Point cloud",
-   "Lidar",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7223203695",
   "title": "Global offshore wind development (2015–2025): multiscale structural evolution based on object-level sar mapping",
   "authors": [
@@ -17331,70 +17269,6 @@
    "Lidar",
    "Canopy",
    "Remote sensing"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7138323110",
-  "title": "Deep learning detection of submesoscale eddies from MODIS SST in the South China Sea",
-  "authors": [
-   "Xi Chen",
-   "Zihong Ou",
-   "Shaojie Sun",
-   "Xiaolong Yu",
-   "Jun Zhao"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-10-15",
-  "doi": "10.1080/15481603.2026.2748224",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2748224?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2748224",
-  "abstract": "Submesoscale eddies play crucial roles in oceanic energy cascades and material transport; however, their detection faces substantial challenges owing to inadequate spatial resolution in traditional satellite altimetric measurements. This research introduces Sub-Eddy-Net, an innovative deep learning approach utilizing an enhanced YOLOv8-SGAM architecture for identifying submesoscale eddy features within MODIS-derived sea surface temperature (SST) imagery across the South China Sea region. By exploiting SST data's advantageous temporal coverage and observational continuity relative to altimetric sensors, synthetic aperture radar, and ocean color products, the developed algorithm demonstrates detection precision of 0.968, successfully identifying 20,443 submesoscale eddies throughout 2015–2024. Results indicate cyclonic eddy prevalence exceeds anticyclonic occurrences, exhibiting average radii of 13.1 km and 13.7 km respectively. Eddy distributions primarily cluster within coastal waters and Luzon Strait vicinity, displaying pronounced seasonal patterns. Comparison with Surface Water and Ocean Topography (SWOT) observations shows 64.3% matched features, 27.1% positional offsets, and 8.6% detected only in SST. Within the same eddies, coherent chlorophyll-a (Chla) signatures were present in a smaller fraction, indicating that SST is the more robust tracer for systematic detection. This Sub-Eddy-Net methodology offers a scalable approach for examining submesoscale oceanic phenomena, providing a decadal inventory for further study of their roles in ocean circulation and vertical exchange.",
-  "citation_count": 0,
-  "concepts": [
-   "Eddy",
-   "Sea surface temperature",
-   "Climatology"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7163373643",
-  "title": "A GeoAI framework for remote-sensing-driven traffic activity and emission intensity in a data-scarce megacity",
-  "authors": [
-   "Benjamin M. Buhendwa",
-   "Chunsheng Victor Fang",
-   "Ju Wang"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-10-14",
-  "doi": "10.1080/15481603.2026.2748792",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2748792?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2748792",
-  "abstract": "In rapidly expanding megacities across the Global South, a profound data scarcity paradox frequently prevents effective environmental monitoring and evidence driven urban planning. While severe traffic congestion generates acute localised pollution, the total absence of continuous municipal traffic counters, ubiquitous vehicle telemetry, and air quality monitoring networks leaves these environments empirically unmonitored. This study resolves this challenge by introducing a reproducible geocomputational framework designed to map microscale traffic activity and relative emission landscapes by fusing multisource geospatial data and deep learning workflows. Focusing on the unmonitored context of Kinshasa, Democratic Republic of the Congo, our methodology uses very high resolution 15 cm satellite imagery to train and deploy a localised YOLOv8 (You Only Look Once, version 8) computer vision model, establishing an empirical baseline of fleet distribution. These static counts are dynamically distributed across the urban road network using a probabilistic Hub and Spoke Gravity Model, which is weighted through a zero shot Large Language Model semantic reclassification of unstructured OpenStreetMap features. Reconstructed kinematic flows are subsequently processed through velocity dependent Tier 3 EMEP/EEA algorithms to capture the nonlinear emission penalties triggered by severe network gridlock. To ensure framework defensibility, an independent unmanned aerial vehicle observation campaign was executed across ten distinct urban sites. The drone data directly validate model estimated physical parameters, achieving robust correlations for traffic volumes (R2 = 0.826) and link speeds (R2 = 0.925). Because literature derived chemical emission factors cannot be validated in situ, all absolute outputs are subjected to a rigorous multiparameter sensitivity analysis to report findings strictly as bounded ranges. The results reveal a clear structural handover in the spatial activity profile of the city. Daytime pollution is heavily driven by the informal paratransit fleet, which accounts for a bounded range of 82.8% to 95.1% of total PM2.5 emissions along primary corridors despite representing a numerical minority of active vehicles. Conversely, nocturnal baseline emissions transition to a landscape dominated almost entirely by private passenger vehicles. All code, processing pipelines, and validation datasets are available in a FAIR compliant open access repository. This framework establishes a scalable, remote sensing driven blueprint for diagnosing traffic activity structures in unmonitored metropolitan regions worldwide.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Raster graphics",
-   "Shapefile"
   ],
   "source": "openalex",
   "topics": [
@@ -18059,7 +17933,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tgrs.2026.3705304",
   "abstract": "Hyperspectral image (HSI) classification aims to categorize each pixel in an HSI into a specific land cover class, which is crucial for applications such as remote sensing, environmental monitoring, and agriculture. Although deep learning-based HSI classification methods have achieved significant advancements, existing methods still rely on manually labeled data for training, which is both time-consuming and labor-intensive. To address this limitation, we introduce a novel zero-shot hyperspectral image classification framework based on CLIP (SPECIAL), aiming to eliminate the need for manual annotations. The SPECIAL framework consists of two main stages: (1) CLIP-based pseudo-label generation, and (2) noisy label learning. In the first stage, HSI is spectrally interpolated to produce RGB bands. These bands are subsequently classified using CLIP, resulting in noisy pseudo-labels that are accompanied by confidence scores. To improve the quality of these labels, we propose a scaling strategy that fuses predictions from multiple spatial scales. In the second stage, spectral information and a label refinement technique are incorporated to mitigate label noise and further enhance classification accuracy. Experimental results on three benchmark datasets demonstrate that our SPECIAL outperforms existing methods in zero-shot HSI classification, showing its potential for more practical applications. The code is available at https://github.com/LiPang/SPECIAL.",
-  "citation_count": 26,
+  "citation_count": 27,
   "concepts": [
    "Hyperspectral imaging",
    "Zero (linguistics)",
@@ -18154,7 +18028,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tgrs.2026.3689142",
   "abstract": "China has undertaken extensive afforestation efforts in recent decades. However, the effectiveness of these plantings varies with different environmental conditions. Whether China's forest expansion is primarily due to intentional planting or natural reforestation remains uncertain. Thus, assessing the growth of planted forests (PF) is crucial for monitoring forest quality and supporting China’s commitment to carbon neutrality. In this study, using 30 m Landsat time-series, we proposed a Continuous Change Detection and Classification (CCDC)-based PF expansion monitoring (C-PFM) method. Based on the C-PFM, 30 m annual maps for PF and natural forests (NF) across China from 1990 and 2020 were produced. The resulting PF map in 2020 achieved a F1-score of 79.2 % for PF and an overall accuracy of 90.8 % when validated against visually interpreted reference data. The PF maps for the years 1998, 2003, 2008, 2013, and 2018 were evaluated using data from the 5th, 6th, 7th, 8th, and 9th National Forest Inventory (NFI) data across 34 provinces and autonomous regions of China. The results demonstrated that all Pearson’s product-moment correlations were larger than 0.86. According to the C-PFM results, we found 8.06 million ha (Mha) of net forest gains across China from 1990 to 2020, with 16.15 Mha net gains of PF and 8.09 Mha net loss of NF. In eight forestry ecological engineering areas, we observed that the upper and middle reaches of Yangtze river Shelterbelt Program and Pearl River Shelterbelt Program experienced the most significant PF expansion. The resulting dataset can serve as valuable scientific data for policymakers, researchers, and forest managers, guiding appropriate planting, environment enhancement, and carbon sequestration efforts. The produced 30 m annual maps for PF and NF in China are publicly available at https://doi.org/10.5281/zenodo.15559086 (Xiao, 2025).",
-  "citation_count": 2,
+  "citation_count": 3,
   "concepts": [
    "China",
    "Agroforestry",
@@ -18416,7 +18290,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tgrs.2026.3688410",
   "abstract": "Early analysis of BIOMASS interferometric data acquired during the commissioning phase at Boreal and Antarctic latitudes revealed the presence of strong ionospheric disturbances that cause severe coherence losses. This phenomenon was investigated by studying the variation of the interferometric phase with respect to the squint angle. Results are consistent with the assumption of a complex vertical structure of the ionospheric phase, characterized by fast azimuth variations occurring at Km or sub-Km scale at multiple layers between the ground and the satellite orbit. To the best of our knowledge this phenomenon has never been considered in Synthetic Aperture Radar literature. This paper is therefore intended to present and discuss the results of our investigation on suitable correction methods needed to guarantee the generation of accurate geophysical products from BIOMASS interferometric data. The starting point of our analysis is a multi-layered model of the ionospheric phase as observed by varying the Radar Line of Sight (LoS) across different squint angles. The model is analyzed from a theoretical perspective to discuss the sensitivity of BIOMASS to ionospheric layering. Next, an inversion procedure is presented to estimate the ionospheric phase at an arbitrary number of layers directly from the complex coherence. The third element of our research consists in the formulation of correction methods to restore data quality given the estimated single-or multi-layer ionospheric phase. All aspects of the research are consistently supported by analysis of BIOMASS interferometric data acquired at different latitudes and affected by mild to very strong ionospheric disturbances. Results demonstrate that the methodologies presented in this paper are capable of compensating for the observed ionospheric effects in all cases analyzed so far.",
-  "citation_count": 3,
+  "citation_count": 4,
   "concepts": [
    "Ionosphere",
    "Environmental science",
@@ -18548,7 +18422,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tgrs.2026.3660680",
   "abstract": "Multi-label classification (MLC) offers a more comprehensive semantic understanding of Remote Sensing (RS) imagery compared to traditional single-label classification (SLC). However, obtaining complete annotations for MLC is particularly challenging due to the complexity and high cost of the labeling process. As a practical alternative, single-positive multi-label learning (SPML) has emerged, where each image is annotated with only one relevant label, and the model is expected to recover the full set of labels. While scalable, SPML introduces significant supervision ambiguity, demanding specialized solutions for model training. Although various SPML methods have been proposed in the computer vision domain, research in the RS context remains limited. To bridge this gap, we propose Adaptive Gradient Calibration (AdaGC), a novel and generalizable SPML framework tailored to RS imagery. AdaGC adopts a gradient calibration (GC) mechanism with a dual exponential moving average (EMA) module for robust pseudo-label generation. We introduce a theoretically grounded, training-dynamics-based indicator to adaptively trigger GC, which ensures GC’s effectiveness by preventing it from being affected by model underfitting or overfitting to label noise. Extensive experiments on two benchmark RS datasets under two distinct label noise types demonstrate that AdaGC achieves state-of-the-art (SOTA) performance while maintaining strong robustness across diverse settings. The codes and data will be released at https://github.com/rslab-unitrento/AdaGC.",
-  "citation_count": 1,
+  "citation_count": 2,
   "concepts": [
    "Overfitting",
    "Computer science",
@@ -19107,7 +18981,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/lgrs.2025.3650414",
   "abstract": "Current CNN-Transformer hybrid methods for remote sensing change detection aim to address the limitations of CNNs’ constrained receptive fields and Transformers’ local detail insensitivity. However, these methods suffer from semantic misalignment and non-adaptive fusion between the dual branches, resulting in persistent sensitivity to pseudo-changes. To address these issues, we propose SCAFNet, a Semantic Compensated Adaptive Fusion Network, featuring three core components: 1) The Semantic Compensation Module (SCM) that aligns local-global features via cross-attention to resolve spatial-semantic mismatches; 2) The CNN-Transformer Feature Adaptive Fusion (CTFAF) module improving feature integration by dynamically balancing the local details of CNN and the global context of Transformer through cross-branch attention interactions and dynamic parameterization; 3) The Change Feature Identification Module (CFIM) computing channel and spatial weights, enhancing true changes while suppressing disturbances such as seasonal variations. Experiments on CDD and WHU-CD datasets demonstrate SCAFNet’s superior robustness and accuracy, outperforming existing methods through effective feature fusion. The source code and supplementary materials will be made available at https://github.com/Gyroprime/SCAFNet.",
-  "citation_count": 51,
+  "citation_count": 52,
   "concepts": [
    "Computer science",
    "Robustness (evolution)",
@@ -20934,7 +20808,7 @@
   "doi": "10.1109/tip.2026.3756034",
   "pdf": null,
   "url": "https://doi.org/10.1109/tip.2026.3756034",
-  "abstract": "With the advancement of generative models, facial image editing has made significant progress. However, achieving fine-grained age editing while preserving personal identity remains a challenging task. In this paper, we propose TimeMachine, a unified diffusion-based framework for accurate facial age editing with identity preservation. TimeMachine employs fine-grained age conditions and a Multi-Cross-Attention module to decouple the dedicated age and identity conditions. This branch-wise design enables controllable age transformation while maintaining identity consistency. Furthermore, we introduce an Age Classifier Guidance (ACG) module that predicts age embeddings from latent denoising features without reconstructing images during training. This lightweight training-only predictor provides additional age-related supervision and is removed during inference. To support large-scale training, we construct HFFA (High-quality Fine-grained Facial-Age), a million-scale collection of high-resolution face images annotated with captions, identity embeddings, MiVOLO-estimated numerical ages, and age embeddings. Extensive experiments across five public face datasets demonstrate that TimeMachine achieves superior age accuracy and identity preservation relative to the evaluated baselines, with consistent conclusions across five age estimators.",
+  "abstract": "With the advancement of generative models, facial image editing has made significant progress. However, achieving fine-grained age editing while preserving personal identity remains a challenging task. In this paper, we propose TimeMachine, a unified diffusion-based framework for accurate facial age editing with identity preservation. TimeMachine employs fine-grained age conditions and a Multi-Cross-Attention module to decouple the dedicated age and identity conditions. This branch-wise design enables controllable age transformation while maintaining identity consistency. Furthermore, we introduce an Age Classifier Guidance (ACG) module that predicts age embeddings from latent denoising features without reconstructing images during training. This lightweight training-only predictor provides additional age-related supervision and is removed during inference. To support large-scale training, we construct HFFA (High-quality Fine-grained Facial-Age), a million-scale collection of high-resolution face images annotated with captions, identity embeddings, MiVOLO-estimated numerical ages, and age embeddings. Extensive experiments across five public face datasets demonstrate that TimeMachine achieves superior age accuracy and identity preservation relative to the evaluated baselines, with consistent conclusions across five age estimators. The project page is available athttps://miyilin2003.github.io/TimeMachine",
   "citation_count": 2,
   "concepts": [
    "Computer science",
@@ -21046,6 +20920,138 @@
    "计算机视觉",
    "机器学习",
    "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W4414593770",
+  "title": "ISTASTrack: Bridging ANN and SNN via ISTA Adapter for RGB-Event Tracking",
+  "authors": [
+   "Siying Liu",
+   "Zikai Wang",
+   "Hanle Zheng",
+   "Yifan Hu",
+   "Xilin Wang",
+   "Qingkai Yang",
+   "Jibin Wu",
+   "Hao Guo",
+   "Lei Deng"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-01-01",
+  "doi": "10.1109/tip.2026.3694138",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3694138",
+  "abstract": "RGB-Event tracking has become a promising trend in visual object tracking to leverage the complementary strengths of both RGB images and dynamic spike events for improved performance. However, existing artificial neural networks (ANNs) struggle to fully exploit the sparse and asynchronous nature of event streams. Recent efforts toward hybrid architectures combining ANNs and spiking neural networks (SNNs) have emerged as a promising solution in RGB-Event perception, yet effectively fusing features across heterogeneous paradigms remains a challenge. In this work, we propose ISTASTrack, the first transformer-based ANN-SNN hybrid Tracker equipped with ISTA adapters for RGB-Event tracking. The two-branch model employs a vision transformer to extract spatial context from RGB inputs and a spiking transformer to capture spatio-temporal dynamics from event streams. To bridge the modality and paradigm gap between ANN and SNN features, we systematically design an ISTA adapter for bidirectional feature interaction between the two branches. The ISTA adapter is derived from the sparse representation theory by unfolding the iterative shrinkage-thresholding algorithm. Additionally, we incorporate a temporal downsampling attention module within the adapter to align multi-step SNN features with single-step ANN features in the latent space. Experimental results on RGB-Event tracking benchmarks, such as FE240hz, VisEvent, COESOT, and FELT, have demonstrated that ISTASTrack achieves state-of-the-art performance while maintaining high energy efficiency. This work highlights the effectiveness and practicality of hybrid ANN-SNN designs for robust visual tracking. The code is publicly available at https://github.com/lsying009/ISTASTrack.git.",
+  "citation_count": 2,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Adapter (computing)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W4414631752",
+  "title": "SonarT165: A Large-Scale Benchmark and STFTrack Framework for Underwater Acoustic Object Tracking",
+  "authors": [
+   "Yunfeng Li",
+   "Bo Wang",
+   "Jiahao Wan",
+   "Xueyi Wu",
+   "Ye Li"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-01-01",
+  "doi": "10.1109/tip.2026.3747251",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3747251",
+  "abstract": "Underwater observation systems typically integrate optical cameras and imaging sonar systems. When underwater visibility is insufficient, only sonar systems can provide stable data, which necessitates exploration of the underwater acoustic object tracking (UAOT) task. Previous studies have explored traditional methods and Siamese networks for UAOT. However, the absence of a unified evaluation benchmark has significantly constrained the value of these methods. To alleviate this limitation, we propose the first large-scale UAOT benchmark, SonarT165, comprising 165 square sequences, 165 fan sequences, and 205K high-quality annotations. Experimental results demonstrate that SonarT165 reveals limitations in current state-of-the-art SOT trackers. To address these limitations, we propose STFTrack, an efficient framework for acoustic object tracking. It includes two novel modules, a multi-view template fusion module (MTFM) and an optimal trajectory correction module (OTCM). The MTFM module integrates multi-view features of both the original image and the binary image of the dynamic template, and introduces a cross-attention-like layer to fuse the spatio-temporal target representations. The OTCM module introduces the acoustic-response-equivalent pixel property and proposes normalized pixel brightness response scores, thereby suppressing suboptimal matches caused by inaccurate Kalman filter prediction boxes. To further improve the model features, STFTrack introduces an acoustic image enhancement method and a Frequency Enhancement Module (FEM) into its tracking pipeline. Comprehensive experiments show that the proposed STFTrack achieves state-of-the-art performance on the proposed benchmark. The code is available at https://github.com/LiYunfengLYF/SonarT165.",
+  "citation_count": 1,
+  "concepts": [
+   "Computer vision",
+   "Computer science",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W4414695042",
+  "title": "CKAA: Cross-Subspace Knowledge Alignment and Aggregation for Robust Continual Learning",
+  "authors": [
+   "Lingfeng He",
+   "De Cheng",
+   "Zhiheng Ma",
+   "Huaijie Wang",
+   "Dingwen Zhang",
+   "Nannan Wang",
+   "Xinbo Gao"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-01-01",
+  "doi": "10.1109/tip.2026.3726359",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3726359",
+  "abstract": "Continual Learning (CL) empowers AI models to continuously learn from sequential task streams. Recently, parameter-efficient fine-tuning (PEFT)-based CL methods have garnered increasing attention due to their superior performance. They typically allocate a unique sub-module for learning each task, with a task recognizer to select the appropriate sub-modules for testing images. However, due to the feature subspace misalignment from independently trained sub-modules, these methods tend to produce ambiguous decisions under misleading task-ids. To address this, we propose Cross-subspace Knowledge Alignment and Aggregation (CKAA), a novel framework that enhances model robustness against misleading task-ids through two key innovations: 1) Dual-level Knowledge Alignment (DKA): By aligning intra-class feature distributions across different subspaces and learning a robust global classifier through a feature simulation process, DKA enables the model to distinguish features from both correct and incorrect subspaces during training. 2) Task-Confidence-guided Mixture of Adapters (TC-MoA): A robust inference scheme that adaptively aggregates task-specific knowledge from relevant sub-modules based on task-confidence scores, avoiding overconfidence in misleading task-id predictions. Extensive experiments demonstrate that CKAA outperforms existing PEFT-based CL methods. Code is available at https://github.com/HHHLF/CKAA_for_CIL.",
+  "citation_count": 11,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Robustness (evolution)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W4414786492",
+  "title": "Learning Flow-Guided Registration for RGB-Event Semantic Segmentation",
+  "authors": [
+   "Zhen Yao",
+   "Xiaowen Ying",
+   "Zhiyu Zhu",
+   "Mooi Choo Chuah"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-01-01",
+  "doi": "10.1109/tip.2026.3743775",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3743775",
+  "abstract": "Event cameras capture microsecond-level motion cues that complement RGB sensors. However, the prevailing paradigm of treating RGB-Event perception as a fusion problem is ill-posed, as it ignores the intrinsic (i) Spatiotemporal and (ii) Modal Misalignment, unlike other RGB-X sensing domains. To tackle these limitations, we recast RGB-Event segmentation from fusion to registration. We propose BRENet, a novel flow-guided bidirectional framework that adaptively matches correspondence between the asymmetric modalities. Specifically, it leverages temporally aligned optical flows as a coarse-grained guide, along with fine-grained event temporal features, to generate precise forward and backward pixel pairings for registration. This pairing mechanism converts the inherent motion lag into terms governed by flow estimation error, bridging modality gaps. Moreover, we introduce Motion-Enhanced Event Tensor (MET), a new representation that transforms sparse event streams into a dense, temporally coherent form. Extensive experiments on four large-scale datasets validate our approach, establishing flow-guided registration as a promising direction for RGB-Event segmentation. Our code is available at: https://github.com/zyaocoder/BRENet.",
+  "citation_count": 4,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Segmentation"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  }
