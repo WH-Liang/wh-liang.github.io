@@ -1,5 +1,103 @@
 [
  {
+  "id": "openalex:W7240555101",
+  "title": "Corrigendum to “LACLNet: Remote sensing semantic segmentation via language-aided context learning under incomplete supervision” [ISPRS J. Photogramm. Rem. Sens. 243 (2027) 348–363]",
+  "authors": [
+   "Xudong Hu",
+   "Zhiyuan Yan",
+   "Yanting Duan",
+   "Junxi Li",
+   "Liang Zhang",
+   "Xinyu Ni",
+   "Xian Sun"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-28",
+  "doi": "10.1016/j.isprsjprs.2026.11.037",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.037",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Remote sensing",
+   "Segmentation"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7133533952",
+  "title": "Detecting levees as continuous features in digital elevation models",
+  "authors": [
+   "Maarten Pronk",
+   "Matthijs Gawehn",
+   "M.A. Eleveld",
+   "Hugo Ledoux"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-28",
+  "doi": "10.1016/j.jag.2026.105684",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105684",
+  "abstract": "Current flood risk models at national and global scales often omit levees or include them only partially, which leads to inaccurate flood inundation maps. Although levees are key assets in natural-hazard risk assessments, public data on their location and height are often missing. In principle, remote sensing data — such as global digital elevation models (DEMs) — contain this information. However, their low resolution and vertical biases (caused by the canopy and infrastructure) complicate the extraction of levees. We present a new DEM-processing method that identifies and extracts potential levees from high-resolution DEMs as continuous features, with attributes such as protected area and depression volume. As a test case, we use CopernicusDEM GLO-30, FathomDEM, and local DEMs. Validation against reference data from the United States and the Netherlands yields a recall of up to 95 % on a local DEM and up to 71 % when applied to the 30 m resolution global digital surface model. Precision remains low under generic thresholds, indicating that the method is best used to generate continuous candidate levee features for subsequent filtering, local calibration, or expert review. The method also identifies other water-retaining barriers such as undocumented dams. We anticipate that, after local filtering or expert review, flood risk models incorporating levees derived from our method will support more accurate large-scale flood inundation maps.",
+  "citation_count": 3,
+  "concepts": [
+   "Digital elevation model",
+   "Levee",
+   "Flood myth"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7240528596",
+  "title": "FloodClaw-ST: leveraging LLM test-time spatial reasoning for urban flood preparedness",
+  "authors": [
+   "Yunlei Men",
+   "Xiaoling He",
+   "Wiam Osman Hassan Mohamed",
+   "Xiaoli Liu",
+   "Ge Lin Kan",
+   "Hao Li"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-11-28",
+  "doi": "10.1080/15481603.2026.2733791",
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2733791?needAccess=true",
+  "url": "https://doi.org/10.1080/15481603.2026.2733791",
+  "abstract": "Large language models (LLMs) provide a flexible pathway for supporting flood preparedness, but their static knowledge and limited sequential adaptation constrain their ability to reason over evolving local flood conditions. This study proposes FloodClaw-ST, a case-based test-time reasoning framework for sequential flood preparedness. The framework first induces a reusable flood logic prior from 1,048 historical flood events and then updates this prior during local event replay through evaluator-grounded feedback. The resulting logic state supports held-out next-event prediction while preserving causal continuity across meteorological triggers, hydrological responses, infrastructure states, interventions, and downstream impacts. We evaluate FloodClaw-ST using an illustrative Nebraska-to-Asheville transfer probe and a large-scale benchmark of 622 complete flood trajectories. On the 622-trajectory benchmark, FloodClaw-ST achieves the highest Hit Rate and Semantic Score among the compared reasoning baselines, reaching 62.06% and 49.21%, respectively. Diagnostic analyses show that explicit logic-state updating mainly reduces temporal-ordering and generic-reasoning errors, although fine-grained mechanism discrimination and regional portability remain challenging. A cross-lingual evaluation on Arabic flood events further suggests that localized models improve region-specific factual and cultural grounding. These findings indicate that macro-to-local logic adaptation can improve LLM-based flood preparedness, while robust deployment still requires local grounding, uncertainty-aware validation, and human oversight.",
+  "citation_count": 0,
+  "concepts": [
+   "Flood myth",
+   "Computer science",
+   "Benchmark (surveying)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7240264654",
   "title": "Quantifying the non-stationary resilience of terrestrial water storage to droughts based on long-term GRAiCE reconstruction products",
   "authors": [
@@ -47,7 +145,7 @@
   "doi": "10.1016/j.isprsjprs.2026.11.036",
   "pdf": null,
   "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.036",
-  "abstract": null,
+  "abstract": "Self-supervised monocular depth estimation is attractive for unmanned aerial vehicle (UAV) imagery because it can recover scene geometry without dense depth annotations. However, its performance depends strongly on training-time geometric supervision, which can become unreliable in UAV videos due to uneven motion, large viewpoint changes, weak parallax, and inaccurate pose estimation. This paper revisits UAV self-supervised monocular depth estimation from the perspective of effective geometric supervision. A parallax-guided triplet construction strategy is first proposed to reorganize UAV video frames into better-conditioned triplets, providing more balanced photometric constraints than fixed temporal-offset sampling. A prior-guided pose refinement framework is then introduced to inject rotation and translation priors into the pose network, allowing residual pose corrections around a prior motion estimate instead of direct relative pose regression. The proposed method improves both the formation of reliable source–target pairs and the preservation of useful photometric supervision, without increasing inference-time complexity. Experiments on UAVid-China, UAVid-Germany, and UAV-ula show competitive or superior performance over representative methods. On UAV-ula, the proposed method reduces absolute relative error (AbsRel) from 0.0689 to 0.0621 and root mean squared error (RMSE) from 0.2786 to 0.2534 compared with the strongest competing method. Auto-masking analysis further shows that the method retains more geometrically meaningful pixels by reducing pose-induced reconstruction errors, confirming the importance of effective geometric supervision for robust UAV depth estimation. The code and training triplets are available at https://github.com/Y-XT/GeoSup-UAVDepth .",
   "citation_count": 0,
   "concepts": [
    "Computer vision",
@@ -118,7 +216,7 @@
   "year": 2026,
   "date": "2026-11-27",
   "doi": "10.1080/15481603.2026.2768580",
-  "pdf": null,
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2768580?needAccess=true",
   "url": "https://doi.org/10.1080/15481603.2026.2768580",
   "abstract": "High-resolution near-surface air temperature data are needed to characterize thermal variability across heterogeneous landscapes. Integrating relationships among environmental predictors into deep learning remains a challenge for meteorological downscaling. This study proposes a physically guided causal spatial feature transform network (PGC-SFTNet) that combines causally informed predictor organization, spatial feature modulation, and temporal residual correction. The Peter and Clark Momentary Conditional Independence (PCMCI) algorithm identifies lagged conditional associations to organize dynamic predictors, while static terrain covariates provide additional conditioning information. These predictor groups guide hierarchical Spatial Feature Transform (SFT) layers within residual blocks, complemented by squeeze-and-excitation channel recalibration. A long short-term memory (LSTM) network subsequently corrects prediction residuals using seven-day sequences. Applied to the Pan-Yangtze River Delta, the framework generated daily air-temperature fields on a nominal 500 m grid. Five-fold station-held-out evaluation for 2017 yielded a root-mean-square error (RMSE) of 2.241 °C and a coefficient of determination (R2) of 0.937 across 16,039 station–day pairs from 47 stations. Among the four learning-based models evaluated without contemporaneous air-temperature input during base-model inference, corrected PGC-SFTNet achieved the lowest RMSE, compared with 2.489 °C for the corrected adapted terrain-guided attention network (A-TGAN). Residual correction reduced RMSE by 11.8% on matched samples. Station-level diagnostics based on out-of-fold predictions further showed a weaker association between elevation and prediction error than ERA5-Land, with correlation coefficients of 0.426 and 0.941, respectively. A July 2017 heatwave case study illustrated regional temperature evolution and local spatial variability. These findings support the integration of PCMCI-informed predictor organization with spatial feature modulation for multi-source air-temperature downscaling and regional thermal-environment assessment.",
   "citation_count": 0,
@@ -154,7 +252,7 @@
   "year": 2026,
   "date": "2026-11-27",
   "doi": "10.1080/15481603.2026.2765076",
-  "pdf": null,
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2765076?needAccess=true",
   "url": "https://doi.org/10.1080/15481603.2026.2765076",
   "abstract": "Phenological knowledge (PK) is widely recognized as an important source of information for crop mapping. However, despite numerous phenology-based studies, the potential role of PK in balancing feature dimensionality and mapping accuracy through feature construction has not been systematically evaluated in multi-crop mapping. Traditional data-driven feature selection strategies are often task-specific, while the relative effectiveness of phenology-guided customized features remains insufficiently explored. Therefore, this study investigates the potential of PK in multi-crop mapping from a feature construction perspective. Two feature construction strategies, namely Phenology-guided Feature Composite Method (PFCM) and Phenology Indices (PIs), were evaluated, with dense time-series features serving as the benchmark. PFCM regulates feature selection and image compositing across different temporal phases based on prior knowledge, whereas PIs, a set of crop mapping indices, are designed by analyzing and integrating crop spectral and agronomic characteristics within defined phenological stages. Within a Random Forest-based classification framework, four feature construction strategies comprising 15 scenarios were evaluated for five major crops. The scenarios incorporated varying compositing periods and criteria to examine the influence of PK on mapping performance. The results showed that PFCM achieved a maximum overall accuracy (OA) of 91.0 ± 1.5%, comparable to that of the dense time-series benchmark (91.1 ± 1.6%), while reducing input feature dimensionality by 58%. PIs combined with monthly EVI2 time-series achieved an OA of 90.9 ± 1.0%, higher than that achieved with monthly EVI2 time-series alone (ΔOA: 6.6%, ΔKappa: 0.07), while reducing input feature dimensionality by 76% relative to the dense baseline. Overall, the results indicate that incorporating PK can reduce feature redundancy while maintaining comparable classification accuracy. PFCM retained sufficient spectral information for crop identification and achieved accuracy comparable to that of conventional feature-selection and dimensionality-reduction methods. In contrast, PIs improved spectral separability by providing compact phenology-related information complementary to time-series features. The main conclusions were further supported by additional applications in three regions and across different years. These findings indicate that PK-guided feature construction can support crop mapping with reduced feature dimensionality while maintaining comparable accuracy.",
   "citation_count": 0,
@@ -162,109 +260,6 @@
    "Feature (linguistics)",
    "Feature selection",
    "Curse of dimensionality"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W4416529332",
-  "title": "SEVERE++: Evaluating Benchmark Sensitivity in Generalization of Video Representation Learning",
-  "authors": [
-   "Fida Mohammad Thoker",
-   "Letian Jiang",
-   "Chen Zhao",
-   "Piyush Bagad",
-   "Hazel Doughty",
-   "Bernard Ghanem",
-   "Cees G. M. Snoek"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-27",
-  "doi": "10.1007/s11263-026-03073-x",
-  "pdf": "https://link.springer.com/content/pdf/10.1007/s11263-026-03073-x.pdf",
-  "url": "https://doi.org/10.1007/s11263-026-03073-x",
-  "abstract": "Continued advances in self-supervised learning have led to significant progress in video representation learning, offering a scalable alternative to supervised approaches by eliminating the need for manual annotations. Despite strong performance on standard action recognition benchmarks, existing video self-supervised learning methods are predominantly evaluated within narrow protocols–typically pre-training on Kinetics-400 and finetuning on similar datasets–limiting our understanding of how well current video representation learning methods generalize across diverse human-action understanding settings. In this work, we present a comprehensive evaluation of modern video self-supervised learning models, focusing on generalization across four key downstream factors: domain shift, sample efficiency, action granularity, and task diversity. Building on our prior work analyzing benchmark sensitivity in CNN-based contrastive learning, we extend the study to state-of-the-art video-only and video-text transformer models. We benchmark 12 transformer-based methods (7 video-only and 5 video-text) alongside 10 CNN-based methods, resulting in over 1100 experiments across 8 datasets and 7 downstream tasks. Our analysis of available off-the-shelf video representation models reveals that, despite recent architectural advancements, benchmark sensitivity remains across downstream conditions. No single evaluated method generalizes consistently across all downstream factors. Among the evaluated models, video-only transformers exhibit stronger robustness to domain shift, CNN-based methods remain competitive on tasks requiring fine-grained temporal reasoning, while the evaluated video-text representation learning methods exhibit inconsistent transfer performance across several challenging downstream settings despite large-scale pretraining. We also observe that recent transformer-based approaches do not universally outperform earlier methods. These findings provide a detailed understanding of the capabilities and limitations of current video representation learning approaches and establish a unified benchmark for developing robust and transferable video representation learning models. Code will be made available at https://github.com/fmthoker/SEVERE-BENCHMARK-plus-plus.",
-  "citation_count": 4,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Generalization"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7240218274",
-  "title": "3D Reconstruction and Novel View Synthesis on Non-Lambertian Surfaces: A Survey",
-  "authors": [
-   "Qingyuan Zhou",
-   "Xinyi Liu",
-   "Weidong Yang",
-   "Jiayi Song",
-   "Youquan Liu",
-   "Lihao Sun",
-   "Ben Fei",
-   "Ying He",
-   "Wanli Ouyang"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-27",
-  "doi": "10.1007/s11263-026-03122-5",
-  "pdf": "https://link.springer.com/content/pdf/10.1007/s11263-026-03122-5.pdf",
-  "url": "https://doi.org/10.1007/s11263-026-03122-5",
-  "abstract": "Non-Lambertian materials, including specular, glossy, and transparent surfaces, remain challenging for 3D reconstruction and novel view synthesis (NVS). Their strong view-dependent appearance and complex light transport violate the photometric-consistency assumptions that underline classical multi-view geometry and many modern learning-based pipelines. While early attempts often treat these effects as nuisances to be suppressed, recent progress in scene representations has shifted toward modeling view-dependent radiance, physically motivated light transport, and inverse rendering. This survey reviews state-of-the-art approaches for handling non-Lambertian effects in 3D reconstruction and NVS. We present a unified taxonomy that organizes methods by their underlying scene representations and further groups them into three paradigms: (i) View-dependent appearance modeling and component decomposition that explicitly separates diffuse and specular components; (ii) Reflection- and refraction-aware ray tracing that follows non-linear light paths; and (iii) Physically based inverse rendering that jointly estimates geometry, materials, and illumination. Methods designed for dynamic non-Lambertian scenes are regarded as a distinct research problem and are therefore discussed separately in this survey. We also summarize commonly used benchmark datasets, evaluation protocols, downstream tasks, and discuss open challenges such as geometry-material ambiguity and the trade-off between physical fidelity and computational efficiency. Overall, this survey aims to serve as a roadmap toward high-fidelity 3D scene representations for non-Lambertian surfaces. We also provide an online repository, available at https://github.com/TsingyuanChou/Awesome-3D-Non-Lambertian.",
-  "citation_count": 0,
-  "concepts": [
-   "Rendering (computer graphics)",
-   "Computer science",
-   "Ambiguity"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7240260326",
-  "title": "PiD-Ada: Generalized AI-Generated Image Detection Framework Guided by Pixelwise Decomposition Residuals",
-  "authors": [
-   "Xinghe Fu",
-   "Rui Jiang",
-   "Zheng Yang",
-   "Yu Chen",
-   "Zequn Qin",
-   "Xi Li"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-27",
-  "doi": "10.1007/s11263-026-03116-3",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03116-3",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer science",
-   "Residual"
   ],
   "source": "openalex",
   "topics": [
