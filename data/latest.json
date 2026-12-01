@@ -1,30 +1,29 @@
 [
  {
-  "id": "openalex:W7240555101",
-  "title": "Corrigendum to “LACLNet: Remote sensing semantic segmentation via language-aided context learning under incomplete supervision” [ISPRS J. Photogramm. Rem. Sens. 243 (2027) 348–363]",
+  "id": "openalex:W7241572126",
+  "title": "OSCAR-RF: A Rectified Flow-inspired framework with a Symmetric Dual-Stream Transformer for multi-modal satellite image time series reconstruction",
   "authors": [
-   "Xudong Hu",
-   "Zhiyuan Yan",
-   "Yanting Duan",
-   "Junxi Li",
-   "Liang Zhang",
-   "Xinyu Ni",
-   "Xian Sun"
+   "Yuan Yuan",
+   "Ming Zhang",
+   "Juncheng Ji",
+   "Zeng-Guang Zhou",
+   "Ying Yu",
+   "Qingshan Liu"
   ],
   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
   "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-11-28",
-  "doi": "10.1016/j.isprsjprs.2026.11.037",
+  "date": "2026-11-30",
+  "doi": "10.1016/j.isprsjprs.2026.11.029",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.037",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.029",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
    "Computer science",
-   "Remote sensing",
-   "Segmentation"
+   "Synthetic aperture radar",
+   "Optical flow"
   ],
   "source": "openalex",
   "topics": [
@@ -35,94 +34,31 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7133533952",
-  "title": "Detecting levees as continuous features in digital elevation models",
+  "id": "openalex:W7241602265",
+  "title": "TL-DETR: Tunnel leakage detection via magnitude-rectified linear attention and structured compression and distribution alignment distillation",
   "authors": [
-   "Maarten Pronk",
-   "Matthijs Gawehn",
-   "M.A. Eleveld",
-   "Hugo Ledoux"
+   "Peng Sun",
+   "Haili Sun",
+   "Hui Li",
+   "Yuhang Dong",
+   "Zhong Ruofei",
+   "Bojun Li",
+   "Mingquan Wang"
   ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-11-28",
-  "doi": "10.1016/j.jag.2026.105684",
+  "date": "2026-11-30",
+  "doi": "10.1016/j.isprsjprs.2026.11.018",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105684",
-  "abstract": "Current flood risk models at national and global scales often omit levees or include them only partially, which leads to inaccurate flood inundation maps. Although levees are key assets in natural-hazard risk assessments, public data on their location and height are often missing. In principle, remote sensing data — such as global digital elevation models (DEMs) — contain this information. However, their low resolution and vertical biases (caused by the canopy and infrastructure) complicate the extraction of levees. We present a new DEM-processing method that identifies and extracts potential levees from high-resolution DEMs as continuous features, with attributes such as protected area and depression volume. As a test case, we use CopernicusDEM GLO-30, FathomDEM, and local DEMs. Validation against reference data from the United States and the Netherlands yields a recall of up to 95 % on a local DEM and up to 71 % when applied to the 30 m resolution global digital surface model. Precision remains low under generic thresholds, indicating that the method is best used to generate continuous candidate levee features for subsequent filtering, local calibration, or expert review. The method also identifies other water-retaining barriers such as undocumented dams. We anticipate that, after local filtering or expert review, flood risk models incorporating levees derived from our method will support more accurate large-scale flood inundation maps.",
-  "citation_count": 3,
-  "concepts": [
-   "Digital elevation model",
-   "Levee",
-   "Flood myth"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7240528596",
-  "title": "FloodClaw-ST: leveraging LLM test-time spatial reasoning for urban flood preparedness",
-  "authors": [
-   "Yunlei Men",
-   "Xiaoling He",
-   "Wiam Osman Hassan Mohamed",
-   "Xiaoli Liu",
-   "Ge Lin Kan",
-   "Hao Li"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-28",
-  "doi": "10.1080/15481603.2026.2733791",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2733791?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2733791",
-  "abstract": "Large language models (LLMs) provide a flexible pathway for supporting flood preparedness, but their static knowledge and limited sequential adaptation constrain their ability to reason over evolving local flood conditions. This study proposes FloodClaw-ST, a case-based test-time reasoning framework for sequential flood preparedness. The framework first induces a reusable flood logic prior from 1,048 historical flood events and then updates this prior during local event replay through evaluator-grounded feedback. The resulting logic state supports held-out next-event prediction while preserving causal continuity across meteorological triggers, hydrological responses, infrastructure states, interventions, and downstream impacts. We evaluate FloodClaw-ST using an illustrative Nebraska-to-Asheville transfer probe and a large-scale benchmark of 622 complete flood trajectories. On the 622-trajectory benchmark, FloodClaw-ST achieves the highest Hit Rate and Semantic Score among the compared reasoning baselines, reaching 62.06% and 49.21%, respectively. Diagnostic analyses show that explicit logic-state updating mainly reduces temporal-ordering and generic-reasoning errors, although fine-grained mechanism discrimination and regional portability remain challenging. A cross-lingual evaluation on Arabic flood events further suggests that localized models improve region-specific factual and cultural grounding. These findings indicate that macro-to-local logic adaptation can improve LLM-based flood preparedness, while robust deployment still requires local grounding, uncertainty-aware validation, and human oversight.",
-  "citation_count": 0,
-  "concepts": [
-   "Flood myth",
-   "Computer science",
-   "Benchmark (surveying)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7240264654",
-  "title": "Quantifying the non-stationary resilience of terrestrial water storage to droughts based on long-term GRAiCE reconstruction products",
-  "authors": [
-   "Alhassane Bah",
-   "Yi Li",
-   "Kadambot H. M. Siddique",
-   "Asim Biswas",
-   "Hao Feng",
-   "Qiang Yu",
-   "Qianfeng Wang"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-27",
-  "doi": "10.1016/j.rse.2026.115802",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115802",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.018",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "Environmental science",
-   "Resilience (materials science)",
-   "Structural basin"
+   "Leakage (economics)",
+   "Compression (physics)",
+   "Distribution (mathematics)"
   ],
   "source": "openalex",
   "topics": [
@@ -131,28 +67,87 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7240264736",
-  "title": "Enhancing training-time geometric supervision for self-supervised monocular depth estimation from UAV imagery",
+  "id": "arxiv:2611.41844v1",
+  "title": "Quantum-Inspired Multispectral Range Finding",
   "authors": [
-   "Xiaotian Yang",
-   "Tomohiro Fukuda"
+   "Autumn Rose Landwehr",
+   "Thilini Bamunu Arachchige",
+   "Elaganuru Bashaiah",
+   "Markus Allgaier"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-11-27",
-  "doi": "10.1016/j.isprsjprs.2026.11.036",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.036",
-  "abstract": "Self-supervised monocular depth estimation is attractive for unmanned aerial vehicle (UAV) imagery because it can recover scene geometry without dense depth annotations. However, its performance depends strongly on training-time geometric supervision, which can become unreliable in UAV videos due to uneven motion, large viewpoint changes, weak parallax, and inaccurate pose estimation. This paper revisits UAV self-supervised monocular depth estimation from the perspective of effective geometric supervision. A parallax-guided triplet construction strategy is first proposed to reorganize UAV video frames into better-conditioned triplets, providing more balanced photometric constraints than fixed temporal-offset sampling. A prior-guided pose refinement framework is then introduced to inject rotation and translation priors into the pose network, allowing residual pose corrections around a prior motion estimate instead of direct relative pose regression. The proposed method improves both the formation of reliable source–target pairs and the preservation of useful photometric supervision, without increasing inference-time complexity. Experiments on UAVid-China, UAVid-Germany, and UAV-ula show competitive or superior performance over representative methods. On UAV-ula, the proposed method reduces absolute relative error (AbsRel) from 0.0689 to 0.0621 and root mean squared error (RMSE) from 0.2786 to 0.2534 compared with the strongest competing method. Auto-masking analysis further shows that the method retains more geometrically meaningful pixels by reducing pose-induced reconstruction errors, confirming the importance of effective geometric supervision for robust UAV depth estimation. The code and training triplets are available at https://github.com/Y-XT/GeoSup-UAVDepth .",
+  "date": "2026-11-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2611.41844v1",
+  "url": "https://arxiv.org/abs/2611.41844v1",
+  "abstract": "Optical remote sensing instruments either resolve the world in three dimensions through laser altimetry, or in two spatial dimensions and spectrum in hyperspectral imaging, but never in all four degrees of freedom simultaneously. Vertically resolved hyperspectral imaging could resolve complex phenomena in the ocean, atmosphere, ecosystems, and cryosphere. We present a multispectral LiDAR scheme that uses dispersion-assisted time-multiplexed spectroscopy commonly used in quantum optics. We show a tabletop implementation with different spectral separations and range windows with independent ranging of spectral components. The scheme can in principle work at ultra-long range and large spectral bandwidth.",
   "citation_count": 0,
   "concepts": [
-   "Computer vision",
-   "Artificial intelligence",
-   "Computer science"
+   "physics.optics"
   ],
-  "source": "openalex",
+  "arxiv_id": "2611.41844v1",
+  "source": "arxiv",
+  "topics": [
+   "遥感",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2611.41840v1",
+  "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+  "authors": [
+   "Faisal Ahmed"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-11-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2611.41840v1",
+  "url": "https://arxiv.org/abs/2611.41840v1",
+  "abstract": "Accurate histopathological image classification remains challenging due to substantial morphological and structural variability across cancer types. While Vision Transformers (ViTs) capture global visual information through self-attention, they do not explicitly represent the topological organization of tissue structures. We propose ABD-TDA, a deep and topological feature fusion framework that combines transformer-based visual features with complementary topological descriptors. A pretrained ViT extracts a 768-dimensional visual representation, while a dedicated topological branch processes 1,200 Betti-0 and Betti-1 features derived from RGB and HSV color spaces. The resulting 64-dimensional topological representation is fused with the ViT features for classification. We evaluate ABD-TDA on the ICIAR2018 breast cancer and UT-Osteosarcoma bone cancer datasets, containing four and three classes, respectively. The framework achieves 94.10\\% and 96.54\\% accuracy, with macro-AUC scores of 99.42\\% and 99.65\\%, respectively. Ablation results show consistent improvements from feature fusion, increasing accuracy from 92.67\\% with ViT alone to 94.10\\% on ICIAR2018 and from 94.15\\% to 96.54\\% on UT-Osteosarcoma. These results demonstrate that topological descriptors provide complementary structural information to transformer-based visual features, leading to more discriminative representations for histopathological cancer classification.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "arxiv_id": "2611.41840v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2611.41576v1",
+  "title": "Generative Models are Generalist Multi-Task Dense Predictors",
+  "authors": [
+   "Yangyang Xu",
+   "Yingjie Wang",
+   "Xi Ye",
+   "Jun Zhu"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-11-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2611.41576v1",
+  "url": "https://arxiv.org/abs/2611.41576v1",
+  "abstract": "Transferring pretrained video generators to dense perception involves a central design choice: how to expose their learned representations to multi-task dense predictions. A common approach is to share not only the generative backbone but also its synthesis output space, casting semantic segmentation, metric depth, surface normals, and boundary detection as a unified reconstruction problem. We investigate how task-specific prediction heads can jointly use the internal transformer features and output latents of a shared pretrained video generator. Motivated by this observation, we introduce \\method{}, a framework that adapts a pretrained video generator into a generalist dense predictor through supervised task-specific adaptation. Each task is equipped with a lightweight low-rank adapter and a task-specific prediction head, enabling diverse dense outputs without forcing them into a common generative space. Each prediction head fuses pre-projection transformer features with the predicted latent and produces task-specific dense outputs. Experiments on NYUD-v2, PASCAL-Context, and Cityscapes demonstrate the effectiveness of our framework across diverse dense prediction tasks. These results highlight the potential of pretrained video generators for multi-task scene understanding. We believe our approach advances the use of pretrained video generators for multi-task dense predictions.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2611.41576v1",
+  "source": "arxiv",
   "topics": [
    "计算机视觉",
    "机器学习",
@@ -161,109 +156,98 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7240258329",
-  "title": "Truth-driven adaptive unmixing for multi-scenario hyperspectral mineral abundance mapping",
+  "id": "arxiv:2611.41533v1",
+  "title": "OOD Generalization using Confidence Aware Multi-Teacher Knowledge Distillation",
   "authors": [
-   "Qunjia Zhang",
-   "Hua Shi",
-   "Lei Liu",
-   "Jiacheng Mei"
+   "Abdullah Hashmat"
   ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-11-27",
-  "doi": "10.1016/j.jag.2026.105692",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105692",
-  "abstract": "This study presents a novel methodology for mineral abundance mapping utilizing a truth-driven adaptive unmixing model (AUMM) within a multi-scenario framework. Conventional mineral analytical approaches are often cost-prohibitive and spatially constrained, restricting resource assessment. Hyperspectral imaging provides an efficient alternative. However, existing hyperspectral studies predominantly focus on mineral identification, rather than mineral abundance mapping or multi-scenario observation. The proposed AUMM estimates mineral abundances using mineralogical references and reconstructs observed spectra through an abundance-weighted endmember baseline and adaptive spectral corrections, without relying on a prescribed physical mixing model. The performance of AUMM was evaluated using segment-wise continuum-removed (CR) spectra, achieving a Mean Absolute Error (MAE) of 2.8%, a Root Mean Square Error (RMSE) of 4.9%, a coefficient of determination (R 2 ) of 95.1%, and a Residual Predictive Deviation (RPD) of 4.51. Compared to benchmark models, AUMM reduces both MAE and RMSE by 17.9% and 16.8%, respectively, while enhancing R 2 by 18.6%. Key advantages of AUMM include its application of transfer learning, which further optimizes target-domain mapping (reducing MAE by 41.4% and increasing R 2 by 11.9%), and its ability to provide interpretative insights through spectral reconstruction error analysis. This methodology not only generates spatially continuous and comparable mineral abundance maps across observation scenarios but also facilitates refined resource assessment and broader geoscientific interpretations in both thematic and practical perspectives.",
+  "date": "2026-11-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2611.41533v1",
+  "url": "https://arxiv.org/abs/2611.41533v1",
+  "abstract": "Our project explores the challenge of OOD generalization in student models for two dominant cues -texture and shape- which often limit generalization in cue-conflict scenarios or under distributional shifts during image classification. We propose a multi-teacher single-student knowledge distillation framework where each teacher model is explicitly biased towards a specific visual cue. By combining the strengths of diverse architectures, such as Convolutional Neural Networks (CNNs) for texture, Vision Transformers (ViTs) for shape, and other models for additional biases, the student model learns to integrate and balance these biases. The framework incorporates weighted ensembling of multiple teacher models and intermediate level KD, enabling effective knowledge transfer. The goal is to train a compact and efficient student model that balances these competing biases, rather than inheriting the dominant bias of a single teacher, achieving more consistent generalization across cue-conflict and out-of-distribution variants than any individual teacher or a naively-averaged multi-teacher baseline. This work aims to provide new insights into reconciling architectural diversity and bias-aware training in Machine Learning.",
   "citation_count": 0,
   "concepts": [
-   "Endmember",
-   "Hyperspectral imaging",
-   "Mean squared error"
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
   ],
-  "source": "openalex",
+  "arxiv_id": "2611.41533v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2611.41219v1",
+  "title": "SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks",
+  "authors": [
+   "Yuxuan Hou",
+   "Wentao Tong",
+   "Di Yu",
+   "Linshan Jiang",
+   "Xin Du"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-11-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2611.41219v1",
+  "url": "https://arxiv.org/abs/2611.41219v1",
+  "abstract": "Object detection from unmanned aerial vehicles (UAVs) is an important task in edge intelligence, but UAVs' endurance is severely limited by the high energy consumption of conventional Artificial Neural Networks (ANNs). While Spiking Neural Networks (SNNs) offer a promising, energy-efficient alternative, an accuracy gap remains in complex aerial scenes. In this paper, we identify that this gap may derive from the intrinsic frequency-domain properties of spiking neurons: they act as a temporal low-pass filter, attenuating high-frequency information crucial for encoding precision, and as a spatial \"low-cut\" filter, eroding low-frequency components vital for representing prevalent small objects in aerial imagery. To overcome these challenges, we propose SNN-STEM: spatial and temporal enhancement modules. Our temporal module enriches input with multi-frequency cues via a novel RGB-F encoding, while our spatial module supplements attenuated low-frequency signals using a frequency-aware shortcut. Extensive experiments on the VisDrone and VHR-10 datasets demonstrate that SNN-STEM consistently boosts the performance of state-of-the-art SNN detectors with minimal overheads. In particular, the enhanced SpikeYOLO models improve both mAP50 and mAP50:95 on VHR-10, supporting the effectiveness of SNN-STEM for high-performance, energy-efficient aerial object detection.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.NE"
+  ],
+  "arxiv_id": "2611.41219v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2611.41201v1",
+  "title": "Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval",
+  "authors": [
+   "Roy Hachnochi",
+   "Bolous Jaber",
+   "Vered Silverman",
+   "Yotam Gigi",
+   "George Leifman",
+   "Tomer Shekel",
+   "Genady Beryozkin"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-11-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2611.41201v1",
+  "url": "https://arxiv.org/abs/2611.41201v1",
+  "abstract": "Contrastive Vision-Language Models (VLMs) have shown remarkable success in general visual understanding. However, reusing these methods without adapting them to the unique properties of Remote Sensing (RS) tasks undermines their real-world utility. Benchmarks capture the essence of these unique RS tasks and, beyond quantifying downstream utility, critically steer a model's optimization trajectory. Yet, while many RS models use in-domain training data, they are rarely evaluated on the multi-retrieval nature of Earth observation, where a single satellite tile contains multiple co-occurring geographic entities satisfying diverse queries, and a localized query matches numerous instances across a global archive. Benchmarks based on classification and single-instance retrieval provide valuable metrics, but sole reliance on them rewards macroscopic scene heuristics over granular visual analysis, steering models away from optimal real-world performance. Moreover, the contrastive CLIP-style objective favors holistic, scene-level descriptions over the localized, object-centric queries common in multi-retrieval tasks. To optimize contrastive VLMs for real-world performance, we establish a new benchmark suite closely aligned with Earth observation tasks, formalizing evaluation as a continuous precision-ranked retrieval task. In tandem, we present a remote-sensing foundation VLM trained on over 200 million examples. By combining Gemini-generated dense captions, landmark metadata, and localization cues, our setup recognizes fine-grained spatial configurations across dense candidate pools. Evaluations across 224x224 and native 512x512 resolutions show that our model substantially outperforms state-of-the-art baselines on multi-retrieval benchmarks while matching or surpassing leading models on canonical classification and single-instance retrieval datasets.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "arxiv_id": "2611.41201v1",
+  "source": "arxiv",
   "topics": [
    "遥感",
    "计算机视觉",
    "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7240231017",
-  "title": "Physically guided air temperature downscaling via causally informed spatial feature transformation",
-  "authors": [
-   "Xiang Zhang",
-   "Jinxin Wu",
-   "Dunyue Cui",
-   "Y. Liu",
-   "Aminjon Gulakhmadov",
-   "Meilin Li",
-   "Xihui Gu",
-   "Rabindra Kumar Panda",
-   "Mahlatse Kganyago",
-   "Veber Afonso Figueiredo Costa",
-   "Won‐Ho Nam",
-   "José Antonio Marengo",
-   "Nengcheng Chen"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-27",
-  "doi": "10.1080/15481603.2026.2768580",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2768580?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2768580",
-  "abstract": "High-resolution near-surface air temperature data are needed to characterize thermal variability across heterogeneous landscapes. Integrating relationships among environmental predictors into deep learning remains a challenge for meteorological downscaling. This study proposes a physically guided causal spatial feature transform network (PGC-SFTNet) that combines causally informed predictor organization, spatial feature modulation, and temporal residual correction. The Peter and Clark Momentary Conditional Independence (PCMCI) algorithm identifies lagged conditional associations to organize dynamic predictors, while static terrain covariates provide additional conditioning information. These predictor groups guide hierarchical Spatial Feature Transform (SFT) layers within residual blocks, complemented by squeeze-and-excitation channel recalibration. A long short-term memory (LSTM) network subsequently corrects prediction residuals using seven-day sequences. Applied to the Pan-Yangtze River Delta, the framework generated daily air-temperature fields on a nominal 500 m grid. Five-fold station-held-out evaluation for 2017 yielded a root-mean-square error (RMSE) of 2.241 °C and a coefficient of determination (R2) of 0.937 across 16,039 station–day pairs from 47 stations. Among the four learning-based models evaluated without contemporaneous air-temperature input during base-model inference, corrected PGC-SFTNet achieved the lowest RMSE, compared with 2.489 °C for the corrected adapted terrain-guided attention network (A-TGAN). Residual correction reduced RMSE by 11.8% on matched samples. Station-level diagnostics based on out-of-fold predictions further showed a weaker association between elevation and prediction error than ERA5-Land, with correlation coefficients of 0.426 and 0.941, respectively. A July 2017 heatwave case study illustrated regional temperature evolution and local spatial variability. These findings support the integration of PCMCI-informed predictor organization with spatial feature modulation for multi-source air-temperature downscaling and regional thermal-environment assessment.",
-  "citation_count": 0,
-  "concepts": [
-   "Downscaling",
-   "Residual",
-   "Feature (linguistics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7240254764",
-  "title": "Understanding the potential of phenological knowledge in feature construction for multi-crop mapping",
-  "authors": [
-   "Maolin Yang",
-   "Yaozhong Pan",
-   "Bin Guo",
-   "Yuxiu Dong",
-   "连羚毓",
-   "Chengmei Tian",
-   "Xianrui Song",
-   "Yuxia Wang",
-   "Jianlin Wang"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-27",
-  "doi": "10.1080/15481603.2026.2765076",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2765076?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2765076",
-  "abstract": "Phenological knowledge (PK) is widely recognized as an important source of information for crop mapping. However, despite numerous phenology-based studies, the potential role of PK in balancing feature dimensionality and mapping accuracy through feature construction has not been systematically evaluated in multi-crop mapping. Traditional data-driven feature selection strategies are often task-specific, while the relative effectiveness of phenology-guided customized features remains insufficiently explored. Therefore, this study investigates the potential of PK in multi-crop mapping from a feature construction perspective. Two feature construction strategies, namely Phenology-guided Feature Composite Method (PFCM) and Phenology Indices (PIs), were evaluated, with dense time-series features serving as the benchmark. PFCM regulates feature selection and image compositing across different temporal phases based on prior knowledge, whereas PIs, a set of crop mapping indices, are designed by analyzing and integrating crop spectral and agronomic characteristics within defined phenological stages. Within a Random Forest-based classification framework, four feature construction strategies comprising 15 scenarios were evaluated for five major crops. The scenarios incorporated varying compositing periods and criteria to examine the influence of PK on mapping performance. The results showed that PFCM achieved a maximum overall accuracy (OA) of 91.0 ± 1.5%, comparable to that of the dense time-series benchmark (91.1 ± 1.6%), while reducing input feature dimensionality by 58%. PIs combined with monthly EVI2 time-series achieved an OA of 90.9 ± 1.0%, higher than that achieved with monthly EVI2 time-series alone (ΔOA: 6.6%, ΔKappa: 0.07), while reducing input feature dimensionality by 76% relative to the dense baseline. Overall, the results indicate that incorporating PK can reduce feature redundancy while maintaining comparable classification accuracy. PFCM retained sufficient spectral information for crop identification and achieved accuracy comparable to that of conventional feature-selection and dimensionality-reduction methods. In contrast, PIs improved spectral separability by providing compact phenology-related information complementary to time-series features. The main conclusions were further supported by additional applications in three regions and across different years. These findings indicate that PK-guided feature construction can support crop mapping with reduced feature dimensionality while maintaining comparable accuracy.",
-  "citation_count": 0,
-  "concepts": [
-   "Feature (linguistics)",
-   "Feature selection",
-   "Curse of dimensionality"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
   ],
   "is_own": false
  }

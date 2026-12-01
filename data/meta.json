@@ -1,30 +1,30 @@
 {
- "last_updated": "2026-11-30 03:38:58",
+ "last_updated": "2026-12-01 11:06:43",
  "dblp_blocked": true,
  "counts": {
-  "total_papers": 645,
+  "total_papers": 634,
   "publications": 0,
   "journals": 440,
   "conferences": 0,
-  "preprints": 205,
-  "total_citations": 1248
+  "preprints": 194,
+  "total_citations": 1268
  },
  "venues": {
   "ISPRS JPRS": 40,
+  "arXiv": 194,
   "JAG": 40,
   "GISci. Remote Sens.": 40,
   "RSE": 40,
   "TPAMI": 40,
   "IJCV": 40,
   "Pattern Recogn.": 40,
-  "arXiv": 205,
   "TIP": 40,
   "TOG": 40,
   "GRSL": 40,
   "TGRS": 40
  },
  "years": {
-  "2026": 645
+  "2026": 634
  },
  "profile": {
   "name_zh": "梁文贺",
