@@ -1,95 +1,181 @@
 [
  {
-  "id": "openalex:W7241572126",
-  "title": "OSCAR-RF: A Rectified Flow-inspired framework with a Symmetric Dual-Stream Transformer for multi-modal satellite image time series reconstruction",
+  "id": "openalex:W7241993582",
+  "title": "Calibrated uncertainty for Sentinel-1 small-baseline InSAR rates: A three-component spectral stochastic model with out-of-sample validation",
   "authors": [
-   "Yuan Yuan",
-   "Ming Zhang",
-   "Juncheng Ji",
-   "Zeng-Guang Zhou",
-   "Ying Yu",
-   "Qingshan Liu"
+   "Gaël Kermarrec",
+   "Joseph L. Awange"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-11-30",
-  "doi": "10.1016/j.isprsjprs.2026.11.029",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.rse.2026.115803",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.029",
-  "abstract": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115803",
+  "abstract": "Deformation rates derived from interferometric synthetic aperture radar (InSAR) time series are usually delivered with a formal uncertainty that has not been tested against independent data. In small-baseline processing this uncertainty follows from the stochastic model of the interferometric phase, which operational methods reduce to one variance per acquisition. A single variance cannot carry the dependence of the noise on spatial scale that atmospheric turbulence imposes. We describe the phase of Sentinel-1 interferograms with three spectral components: a turbulent atmospheric term with two scaling regimes, a steep long-wavelength residual, and a white term that follows the decorrelation predicted by coherence. Each is fitted per pair on the radial periodogram. The correlated power is then divided between a part carried by the acquisition dates and a part specific to the pair, and the rate covariance is built one wavenumber at a time in the best linear unbiased estimator. The uncertainty predicted for the dispersion of the rates is validated out of sample. Each stack is split into two sets of acquisitions that share no date, and the difference between the two rate maps is compared with the prediction. At Rafsanjan (arid), Jakarta (tropical) and Mexico City (highland), predicted and observed dispersions agree within a factor of 1.2 at full resolution. After coherent multilooking the standard deviations agree within a factor of 1.25 at wavelengths from about 100 m to 4 km and in every decile of a per-pixel uncertainty map. Models with one variance per date, run on the same data, misjudge the noise variance by one to three orders of magnitude at kilometre scales. At 56 m posting and relative to a local reference, InSAR rate maps can now carry, pixel by pixel, an uncertainty that has been tested.",
   "citation_count": 0,
   "concepts": [
-   "Computer science",
-   "Synthetic aperture radar",
-   "Optical flow"
+   "Decorrelation",
+   "Covariance",
+   "Standard deviation"
   ],
   "source": "openalex",
   "topics": [
    "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7241602265",
-  "title": "TL-DETR: Tunnel leakage detection via magnitude-rectified linear attention and structured compression and distribution alignment distillation",
-  "authors": [
-   "Peng Sun",
-   "Haili Sun",
-   "Hui Li",
-   "Yuhang Dong",
-   "Zhong Ruofei",
-   "Bojun Li",
-   "Mingquan Wang"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": "10.1016/j.isprsjprs.2026.11.018",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.018",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Leakage (economics)",
-   "Compression (physics)",
-   "Distribution (mathematics)"
-  ],
-  "source": "openalex",
-  "topics": [
    "计算机视觉"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2611.41844v1",
-  "title": "Quantum-Inspired Multispectral Range Finding",
+  "id": "openalex:W7241675403",
+  "title": "Improving stability and robustness in cross-regional crop classification with a dual-stage domain adaptation model",
   "authors": [
-   "Autumn Rose Landwehr",
-   "Thilini Bamunu Arachchige",
-   "Elaganuru Bashaiah",
-   "Markus Allgaier"
+   "Liaoran Gao",
+   "Erqi Xu",
+   "Lorenzo Bruzzone"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
   "year": 2026,
-  "date": "2026-11-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2611.41844v1",
-  "url": "https://arxiv.org/abs/2611.41844v1",
-  "abstract": "Optical remote sensing instruments either resolve the world in three dimensions through laser altimetry, or in two spatial dimensions and spectrum in hyperspectral imaging, but never in all four degrees of freedom simultaneously. Vertically resolved hyperspectral imaging could resolve complex phenomena in the ocean, atmosphere, ecosystems, and cryosphere. We present a multispectral LiDAR scheme that uses dispersion-assisted time-multiplexed spectroscopy commonly used in quantum optics. We show a tabletop implementation with different spectral separations and range windows with independent ranging of spectral components. The scheme can in principle work at ultra-long range and large spectral bandwidth.",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.isprsjprs.2026.11.040",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.040",
+  "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "physics.optics"
+   "Robustness (evolution)",
+   "Computer science",
+   "Stability (learning theory)"
   ],
-  "arxiv_id": "2611.41844v1",
-  "source": "arxiv",
+  "source": "openalex",
+  "topics": [
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7241988855",
+  "title": "DiffX-P3: A spatially explicit XGeoAI framework for physics-informed generative landslide forecasting",
+  "authors": [
+   "Yuansan Liu",
+   "Antoinette Tordesillas",
+   "Emanuele Intrieri",
+   "Federico Raspini",
+   "Istvan Szakolczai",
+   "James Bailey",
+   "Pat Bellett",
+   "Leonnardo Probst"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-01",
+  "doi": "10.1016/j.isprsjprs.2026.11.022",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.022",
+  "abstract": "Landslide early warning is hindered by noisy, sparse and strongly nonstationary observations, abrupt regime shifts, and the limited physical interpretability of existing machine-learning approaches. We present DiffX-P 3 , a spatially explicit XGeoAI framework for physics-informed, prior-guided, and probabilistic generative forecasting. The platform supports process-centric interpretability by unifying three complementary pillars: Physics (P1) characterizes the manifold of observed slope behaviors and interrogates observed and forecast manifestations of precursory failure regime (PFR) dynamics; the Prior (P2) learns transferable structure from historical manifestations of PFR evolution; and the Probabilistic engine (P3) generates plausible future trajectories conditioned on target-slope observations and associated uncertainties. Unlike standard forecasting models, DiffX-P 3 utilizes time-resolved diffusion with monotonic elapsed-time embeddings to represent multistage PFR dynamics and irregular monitoring cadences. Using fused ground-based radar and Sentinel-1 InSAR data, it achieves cross-event generalization and zero-shot prediction of tertiary-creep accelerations at unseen slopes: better forecasting performance than state-of-the-art forecasting models on the failure cases, including the 2017 Xinmo landslide, and the Cape Tribulation non-failure case, with smaller absolute NMAE margins on the non-failure case. Through probabilistic scenario analysis across four contrasting case studies, we show how DiffX-P 3 supports explainable and physically interpretable exploration of slope evolution under uncertainty, linking probabilistic deep-learning forecasts with interpretable landslide early warning diagnostics, including spatial risk mapping, exceedance analysis, and time-of-failure estimation.",
+  "citation_count": 0,
+  "concepts": [
+   "Interpretability",
+   "Probabilistic logic",
+   "Generalization"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7242014113",
+  "title": "Structural TLS point cloud registration via weighted Hough transform and maximal congruent subgraph pairs",
+  "authors": [
+   "Kuo‐Liang Chung",
+   "Ting-Hsu Chuang"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-01",
+  "doi": "10.1016/j.isprsjprs.2026.11.033",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.033",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Point cloud",
+   "Hough transform",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7172536396",
+  "title": "An operational framework for remote sensing-based mapping of canadian fire behaviour prediction system fuel types across Alberta, Canada",
+  "authors": [
+   "Gonzalo Gavilán-Acuña",
+   "Joseph Rakosfky",
+   "Wand Joanna"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-01",
+  "doi": "10.1016/j.jag.2026.105697",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105697",
+  "abstract": "Accurate fuel characterization is essential for wildfire risk assessment, wildfire behaviour modelling, and management. In Canada, operational Fire Behaviour Prediction (FBP) System fuel classifications are commonly derived from forest inventories, creating challenges where inventories are unavailable or outdated. To address this challenge in Alberta, this study developed AVI2FBP_SAT, a framework that integrates remotely sensed forest attributes into an adapted Alberta Vegetation Inventory-to-Fire Behaviour Prediction (AVI2FBP) methodology to generate FBP System fuel classifications and confidence estimates across Alberta’s forested landscapes. Random Forest models predicted canopy closure, conifer percent, leaf habit, and dominant species composition using Harmonized Landsat and Sentinel-2 (HLS), Sentinel-1 synthetic aperture radar (SAR), and environmental variables. These products were integrated within AVI2FBP_SAT to derive fuel classifications, while uncertainty was propagated through the decision framework using Monte Carlo simulations. The intermediate models achieved moderate to strong predictive performance, with canopy closure exhibiting the highest accuracy (R2 = 0.79), followed by conifer percent (R2 = 0.68). AVI2FBP_SAT generated FBP System fuel classifications across Alberta’s Forested zone. Independent validation yielded an overall accuracy of 59.3 %. Confidence estimates varied spatially, with higher confidence in deciduous and mixedwood fuels and lower confidence in conifer-dominated landscapes. These results demonstrate that remotely sensed forest attributes can support operational FBP System fuel mapping with quantified confidence. By providing confidence estimates alongside fuel classifications, AVI2FBP_SAT improves interpretation of map reliability. The framework provides an approach for producing and updating FBP System fuel maps across Alberta using routinely available remote sensing data and may inform the development of operational frameworks in other Canadian jurisdictions.",
+  "citation_count": 0,
+  "concepts": [
+   "Environmental science",
+   "Vegetation (pathology)",
+   "Remote sensing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7241961361",
+  "title": "Development and evaluation of an enhanced thermal sampling depth correction method for passive microwave land surface temperature retrieval over arid and semi-arid regions",
+  "authors": [
+   "Zihao Zuo",
+   "Ji Ping Zhou",
+   "Wenbin Tang",
+   "Jikai Duan",
+   "Frank-M. Göttsche",
+   "Roland Vogt"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-01",
+  "doi": "10.1016/j.jag.2026.105688",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105688",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Arid",
+   "Remote sensing",
+   "Microwave"
+  ],
+  "source": "openalex",
   "topics": [
    "遥感",
    "三维与几何"
@@ -97,158 +183,65 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2611.41840v1",
-  "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+  "id": "openalex:W7241980269",
+  "title": "Wind fusion: High-resolution sea surface wind product generation from multi-source Chinese satellite data based on adaptive sliding window 2D-Var assimilation",
   "authors": [
-   "Faisal Ahmed"
+   "Haibin Ye",
+   "杨超宇",
+   "Shilin Tang",
+   "Chuqun Chen",
+   "Yupeng Liu"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
   "year": 2026,
-  "date": "2026-11-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2611.41840v1",
-  "url": "https://arxiv.org/abs/2611.41840v1",
-  "abstract": "Accurate histopathological image classification remains challenging due to substantial morphological and structural variability across cancer types. While Vision Transformers (ViTs) capture global visual information through self-attention, they do not explicitly represent the topological organization of tissue structures. We propose ABD-TDA, a deep and topological feature fusion framework that combines transformer-based visual features with complementary topological descriptors. A pretrained ViT extracts a 768-dimensional visual representation, while a dedicated topological branch processes 1,200 Betti-0 and Betti-1 features derived from RGB and HSV color spaces. The resulting 64-dimensional topological representation is fused with the ViT features for classification. We evaluate ABD-TDA on the ICIAR2018 breast cancer and UT-Osteosarcoma bone cancer datasets, containing four and three classes, respectively. The framework achieves 94.10\\% and 96.54\\% accuracy, with macro-AUC scores of 99.42\\% and 99.65\\%, respectively. Ablation results show consistent improvements from feature fusion, increasing accuracy from 92.67\\% with ViT alone to 94.10\\% on ICIAR2018 and from 94.15\\% to 96.54\\% on UT-Osteosarcoma. These results demonstrate that topological descriptors provide complementary structural information to transformer-based visual features, leading to more discriminative representations for histopathological cancer classification.",
+  "date": "2026-12-01",
+  "doi": "10.1016/j.jag.2026.105701",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105701",
+  "abstract": "This study proposes a novel adaptive sliding window two-dimensional variational wind field fusion framework to address the limitations of traditional methods, which suffer from high computational cost and struggle to balance physical consistency and fine-scale feature retention for global high-resolution sea surface wind fusion. The framework distinguishes itself through three specific innovations. First, an Adaptive Weighted Averaging (AWA) preprocessing module constructs quality-optimized super-observations from heterogeneous orbital data via cross-source consistency weighting, suppressing orbital stripe noise and outlier observations before they enter the variational analysis—a preprocessing stage absent in operational blended products such as CCMP. Second, the Sliding Window 2D-Var (SW-2DVar) module enables spatially adaptive background error covariance estimation at the sub-window scale, in contrast to the globally uniform smoothness constraint employed by CCMP’s VAM, while simultaneously enabling parallel computation. Third, the framework unifies three fundamentally different Chinese satellite observation types—HY-2B/C/D HSCAT scatterometer winds, FY-3E WRAD microwave radiometer winds, and FY-3E/F/G GNOS GNSS reflectometry winds—into a single 0.125°, 3-hourly global product. Validation against global buoy observations shows that the fused product achieves a wind speed root-mean-square error of 1.0 m/s with a near-zero systematic bias. The product not only clearly resolves the fine-scale eye structure of Typhoon Mawar, but also enables extraction of global sea surface wind diurnal variation signals from a high-resolution blended product based on Chinese satellite data: diurnal waves are concentrated in mid- to high-latitude coastal regions forced by local land-sea thermal contrast, while semidiurnal waves are dominated by tidal forcing and stable planetary boundary layer circulation in subtropical high-pressure zones. The resulting spatial patterns agree well with mainstream model outputs, demonstrating the framework’s unique advantages and application potential for capturing sub-synoptic scale physical processes.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV",
-   "cs.LG"
+   "Remote sensing",
+   "Meteorology",
+   "Buoy"
   ],
-  "arxiv_id": "2611.41840v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2611.41576v1",
-  "title": "Generative Models are Generalist Multi-Task Dense Predictors",
-  "authors": [
-   "Yangyang Xu",
-   "Yingjie Wang",
-   "Xi Ye",
-   "Jun Zhu"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2611.41576v1",
-  "url": "https://arxiv.org/abs/2611.41576v1",
-  "abstract": "Transferring pretrained video generators to dense perception involves a central design choice: how to expose their learned representations to multi-task dense predictions. A common approach is to share not only the generative backbone but also its synthesis output space, casting semantic segmentation, metric depth, surface normals, and boundary detection as a unified reconstruction problem. We investigate how task-specific prediction heads can jointly use the internal transformer features and output latents of a shared pretrained video generator. Motivated by this observation, we introduce \\method{}, a framework that adapts a pretrained video generator into a generalist dense predictor through supervised task-specific adaptation. Each task is equipped with a lightweight low-rank adapter and a task-specific prediction head, enabling diverse dense outputs without forcing them into a common generative space. Each prediction head fuses pre-projection transformer features with the predicted latent and produces task-specific dense outputs. Experiments on NYUD-v2, PASCAL-Context, and Cityscapes demonstrate the effectiveness of our framework across diverse dense prediction tasks. These results highlight the potential of pretrained video generators for multi-task scene understanding. We believe our approach advances the use of pretrained video generators for multi-task dense predictions.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2611.41576v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2611.41533v1",
-  "title": "OOD Generalization using Confidence Aware Multi-Teacher Knowledge Distillation",
-  "authors": [
-   "Abdullah Hashmat"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2611.41533v1",
-  "url": "https://arxiv.org/abs/2611.41533v1",
-  "abstract": "Our project explores the challenge of OOD generalization in student models for two dominant cues -texture and shape- which often limit generalization in cue-conflict scenarios or under distributional shifts during image classification. We propose a multi-teacher single-student knowledge distillation framework where each teacher model is explicitly biased towards a specific visual cue. By combining the strengths of diverse architectures, such as Convolutional Neural Networks (CNNs) for texture, Vision Transformers (ViTs) for shape, and other models for additional biases, the student model learns to integrate and balance these biases. The framework incorporates weighted ensembling of multiple teacher models and intermediate level KD, enabling effective knowledge transfer. The goal is to train a compact and efficient student model that balances these competing biases, rather than inheriting the dominant bias of a single teacher, achieving more consistent generalization across cue-conflict and out-of-distribution variants than any individual teacher or a naively-averaged multi-teacher baseline. This work aims to provide new insights into reconciling architectural diversity and bias-aware training in Machine Learning.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.AI",
-   "cs.LG"
-  ],
-  "arxiv_id": "2611.41533v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2611.41219v1",
-  "title": "SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks",
-  "authors": [
-   "Yuxuan Hou",
-   "Wentao Tong",
-   "Di Yu",
-   "Linshan Jiang",
-   "Xin Du"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2611.41219v1",
-  "url": "https://arxiv.org/abs/2611.41219v1",
-  "abstract": "Object detection from unmanned aerial vehicles (UAVs) is an important task in edge intelligence, but UAVs' endurance is severely limited by the high energy consumption of conventional Artificial Neural Networks (ANNs). While Spiking Neural Networks (SNNs) offer a promising, energy-efficient alternative, an accuracy gap remains in complex aerial scenes. In this paper, we identify that this gap may derive from the intrinsic frequency-domain properties of spiking neurons: they act as a temporal low-pass filter, attenuating high-frequency information crucial for encoding precision, and as a spatial \"low-cut\" filter, eroding low-frequency components vital for representing prevalent small objects in aerial imagery. To overcome these challenges, we propose SNN-STEM: spatial and temporal enhancement modules. Our temporal module enriches input with multi-frequency cues via a novel RGB-F encoding, while our spatial module supplements attenuated low-frequency signals using a frequency-aware shortcut. Extensive experiments on the VisDrone and VHR-10 datasets demonstrate that SNN-STEM consistently boosts the performance of state-of-the-art SNN detectors with minimal overheads. In particular, the enhanced SpikeYOLO models improve both mAP50 and mAP50:95 on VHR-10, supporting the effectiveness of SNN-STEM for high-performance, energy-efficient aerial object detection.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.NE"
-  ],
-  "arxiv_id": "2611.41219v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2611.41201v1",
-  "title": "Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval",
-  "authors": [
-   "Roy Hachnochi",
-   "Bolous Jaber",
-   "Vered Silverman",
-   "Yotam Gigi",
-   "George Leifman",
-   "Tomer Shekel",
-   "Genady Beryozkin"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2611.41201v1",
-  "url": "https://arxiv.org/abs/2611.41201v1",
-  "abstract": "Contrastive Vision-Language Models (VLMs) have shown remarkable success in general visual understanding. However, reusing these methods without adapting them to the unique properties of Remote Sensing (RS) tasks undermines their real-world utility. Benchmarks capture the essence of these unique RS tasks and, beyond quantifying downstream utility, critically steer a model's optimization trajectory. Yet, while many RS models use in-domain training data, they are rarely evaluated on the multi-retrieval nature of Earth observation, where a single satellite tile contains multiple co-occurring geographic entities satisfying diverse queries, and a localized query matches numerous instances across a global archive. Benchmarks based on classification and single-instance retrieval provide valuable metrics, but sole reliance on them rewards macroscopic scene heuristics over granular visual analysis, steering models away from optimal real-world performance. Moreover, the contrastive CLIP-style objective favors holistic, scene-level descriptions over the localized, object-centric queries common in multi-retrieval tasks. To optimize contrastive VLMs for real-world performance, we establish a new benchmark suite closely aligned with Earth observation tasks, formalizing evaluation as a continuous precision-ranked retrieval task. In tandem, we present a remote-sensing foundation VLM trained on over 200 million examples. By combining Gemini-generated dense captions, landmark metadata, and localization cues, our setup recognizes fine-grained spatial configurations across dense candidate pools. Evaluations across 224x224 and native 512x512 resolutions show that our model substantially outperforms state-of-the-art baselines on multi-retrieval benchmarks while matching or surpassing leading models on canonical classification and single-instance retrieval datasets.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.AI"
-  ],
-  "arxiv_id": "2611.41201v1",
-  "source": "arxiv",
+  "source": "openalex",
   "topics": [
    "遥感",
-   "计算机视觉",
-   "机器学习"
+   "计算机视觉"
   ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7241982957",
+  "title": "Sample-wise dynamic weighting for daily precipitation merging over mainland China",
+  "authors": [
+   "Hao Chen",
+   "Jianzhi Dong",
+   "Chi Xu",
+   "Carsten Montzka",
+   "Huiran Gao",
+   "Harry Vereecken"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-01",
+  "doi": "10.1016/j.jag.2026.105709",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105709",
+  "abstract": "Daily precipitation products differ in their ability to represent rainfall amounts and occurrence across regions and weather conditions. We developed a dynamic weighting framework that adapts the contributions of precipitation estimates to each day and location, producing a 0.1° retrospective daily record for mainland China during 2000–2023. The framework combines five precipitation products, environmental predictors and synthetic dry/wet reference values. Among six architectures, regression followed by weighting was selected for its overall development performance. Buffered spatial evaluation across 2,382 stations then assessed its performance where nearby training stations were excluded. Median station mean absolute error (MAE) was 1.186 mm d⁻ 1 , compared with 1.567 for equal weighting and 1.195 for regression alone. Regression supplied most of the amount-error reduction; additional gains were small in the sparsely observed west and uncertain at high elevations. Dynamic weighting reduced MAE and false alarms relative to optimized fixed blends, but missed more light rain than regression. Historical maximum-reference values helped retain very-wet-day accumulation during weighting; removing them increased annual MAE from 75.82 to 89.27 mm. On common benchmark records, the ensemble reduced MAE by 19.64% relative to the China Meteorological Forcing Dataset, while a high-resolution gauge-based benchmark retained lower amount errors. The resulting framework and national record support the joint consideration of rainfall frequency and accumulation in precipitation estimation and hydrological applications.",
+  "citation_count": 0,
+  "concepts": [
+   "Weighting",
+   "Precipitation",
+   "Benchmark (surveying)"
+  ],
+  "source": "openalex",
+  "topics": [],
   "is_own": false
  }
 ]
