@@ -1,27 +1,30 @@
 [
  {
-  "id": "openalex:W7241993582",
-  "title": "Calibrated uncertainty for Sentinel-1 small-baseline InSAR rates: A three-component spectral stochastic model with out-of-sample validation",
+  "id": "arxiv:2612.04238v1",
+  "title": "IPTCD: A CMOS Image Sensor Architecture for In-Pixel Temporal Change Detection",
   "authors": [
-   "Gaël Kermarrec",
-   "Joseph L. Awange"
+   "Md Rahatul Islam Udoy",
+   "Cagan Ikikardes",
+   "Sumeet Kumar Gupta",
+   "Deep Jariwala",
+   "Ahmedullah Aziz"
   ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.rse.2026.115803",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115803",
-  "abstract": "Deformation rates derived from interferometric synthetic aperture radar (InSAR) time series are usually delivered with a formal uncertainty that has not been tested against independent data. In small-baseline processing this uncertainty follows from the stochastic model of the interferometric phase, which operational methods reduce to one variance per acquisition. A single variance cannot carry the dependence of the noise on spatial scale that atmospheric turbulence imposes. We describe the phase of Sentinel-1 interferograms with three spectral components: a turbulent atmospheric term with two scaling regimes, a steep long-wavelength residual, and a white term that follows the decorrelation predicted by coherence. Each is fitted per pair on the radial periodogram. The correlated power is then divided between a part carried by the acquisition dates and a part specific to the pair, and the rate covariance is built one wavenumber at a time in the best linear unbiased estimator. The uncertainty predicted for the dispersion of the rates is validated out of sample. Each stack is split into two sets of acquisitions that share no date, and the difference between the two rate maps is compared with the prediction. At Rafsanjan (arid), Jakarta (tropical) and Mexico City (highland), predicted and observed dispersions agree within a factor of 1.2 at full resolution. After coherent multilooking the standard deviations agree within a factor of 1.25 at wavelengths from about 100 m to 4 km and in every decile of a per-pixel uncertainty map. Models with one variance per date, run on the same data, misjudge the noise variance by one to three orders of magnitude at kilometre scales. At 56 m posting and relative to a local reference, InSAR rate maps can now carry, pixel by pixel, an uncertainty that has been tested.",
+  "date": "2026-12-02",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.04238v1",
+  "url": "https://arxiv.org/abs/2612.04238v1",
+  "abstract": "Detecting temporal changes at the pixel level can reduce unnecessary data movement by identifying changes before complete image information is transferred to downstream processing circuitry. In this work, we present IPTCD, a CMOS image sensor architecture for in-pixel temporal change detection that integrates photodetection, thresholding, state storage, temporal comparison, and event generation within a two-layer pixel structure. We design the pixel-level processing circuitry using 14-nm FinFET devices and evaluate its operation in HSPICE. A vertically integrated two-layer organization separates the sensing and computation functions, resulting in an estimated pixel pitch of 1.38 um x 1.83 um and a geometric fill factor of approximately 38% based on floorplan calculations. For a simulated sensing-cycle duration of 18 us, the average in-pixel processing energy is approximately 78.3 pJ per cycle, with a quiescent power consumption of 42 nW per pixel. Monte Carlo analysis using 10,000 samples shows pixel decision-threshold standard deviations ranging from 10.4 to 20.4 mV under the considered process-variation conditions. These results demonstrate a circuit-level approach to integrating temporal-change detection directly into CMOS image sensors.",
   "citation_count": 0,
   "concepts": [
-   "Decorrelation",
-   "Covariance",
-   "Standard deviation"
+   "cs.ET",
+   "cs.AR"
   ],
-  "source": "openalex",
+  "arxiv_id": "2612.04238v1",
+  "source": "arxiv",
   "topics": [
    "遥感",
    "计算机视觉"
@@ -29,185 +32,177 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7241675403",
-  "title": "Improving stability and robustness in cross-regional crop classification with a dual-stage domain adaptation model",
+  "id": "arxiv:2612.04123v1",
+  "title": "Variable-size Discovery and Representation of Atomic Propositions",
   "authors": [
-   "Liaoran Gao",
-   "Erqi Xu",
-   "Lorenzo Bruzzone"
+   "Francesco Ortame",
+   "Roberto Navigli"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.isprsjprs.2026.11.040",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.040",
-  "abstract": null,
+  "date": "2026-12-02",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.04123v1",
+  "url": "https://arxiv.org/abs/2612.04123v1",
+  "abstract": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process. To address this, we introduce Atomic Proposition Embeddings (APE) to dynamically discover and encode atomic propositions in sentences as variable-size bags of vectors. We use a slot mechanism, inspired by object detection in computer vision, over an encoder backbone. APE is trained on a proposition-decomposed version of WikiSplit, and matches or outperforms sentence encoders up to 15x its size on PAWS-Wiki and SNLI with no task-specific fine-tuning, using proposition-level scoring rules at inference time. We further introduce PropSearch, a retrieval benchmark for proposition-level embeddings in which models must retrieve source sentences given atomic propositions. APE leads on PropSearch over proposition-level alternatives, with its advantage growing with sentence complexity. Ablations confirm the gains are architectural rather than data-driven and that APE can generalize over its training signal. We release our code, data and models for research purposes at https://github.com/SapienzaNLP/APE.",
   "citation_count": 0,
   "concepts": [
-   "Robustness (evolution)",
-   "Computer science",
-   "Stability (learning theory)"
+   "cs.CL"
   ],
-  "source": "openalex",
+  "arxiv_id": "2612.04123v1",
+  "source": "arxiv",
   "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.04084v1",
+  "title": "Beyond Pixel-wise Supervision: Local Structure Regularization for Semantic Segmentation",
+  "authors": [
+   "Wei Huang",
+   "Chenying Liu",
+   "Yilei Shi",
+   "Zhitong Xiong",
+   "Xiao Xiang Zhu"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-02",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.04084v1",
+  "url": "https://arxiv.org/abs/2612.04084v1",
+  "abstract": "Visual foundation models (VFMs) provide strong region-level representations for semantic segmentation, substantially improving high-level semantic understanding. However, accurate boundary recovery remains challenging, especially for fine structures and semantic transitions. A key reason is that conventional pixel-level supervision largely treats pixels independently and lacks explicit modeling of local structure and neighboring-pixel relationships. To address this issue, we propose a Local Structure (LS) regularization framework that constrains the second-order local organization of semantic transition regions. Unlike existing boundary losses that mainly supervise contour location, distance, overlap, or topology, LS models boundary neighborhoods through a structure-tensor representation of semantic probability fields. It decomposes local boundary structure into two complementary cues: Local Structure Magnitude (LSM), which measures the strength of anisotropic class transitions, and Local Structure Orientation (LSO), which describes their dominant geometric orientation. LS is model-agnostic, compatible with different VFM-backbone--decoder combinations, and introduces no extra inference cost. Extensive experiments on four diverse datasets show that LS consistently improves boundary-sensitive performance while also enhancing overall IoU, demonstrating its effectiveness for boundary-structure learning in semantic segmentation. The code of LS is at https://github.com/zhu-xlab/Local-Structure-Regularization.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.04084v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
    "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7241988855",
-  "title": "DiffX-P3: A spatially explicit XGeoAI framework for physics-informed generative landslide forecasting",
+  "id": "arxiv:2612.03861v1",
+  "title": "From Pre-Attentive Pop-Out to Diagnostic Meaning: How CNNs and Vision Transformers Use Color from Early to Deep Layers",
   "authors": [
-   "Yuansan Liu",
-   "Antoinette Tordesillas",
-   "Emanuele Intrieri",
-   "Federico Raspini",
-   "Istvan Szakolczai",
-   "James Bailey",
-   "Pat Bellett",
-   "Leonnardo Probst"
+   "Hassan Al-Saffar",
+   "Alaa Alahmadi"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.isprsjprs.2026.11.022",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.022",
-  "abstract": "Landslide early warning is hindered by noisy, sparse and strongly nonstationary observations, abrupt regime shifts, and the limited physical interpretability of existing machine-learning approaches. We present DiffX-P 3 , a spatially explicit XGeoAI framework for physics-informed, prior-guided, and probabilistic generative forecasting. The platform supports process-centric interpretability by unifying three complementary pillars: Physics (P1) characterizes the manifold of observed slope behaviors and interrogates observed and forecast manifestations of precursory failure regime (PFR) dynamics; the Prior (P2) learns transferable structure from historical manifestations of PFR evolution; and the Probabilistic engine (P3) generates plausible future trajectories conditioned on target-slope observations and associated uncertainties. Unlike standard forecasting models, DiffX-P 3 utilizes time-resolved diffusion with monotonic elapsed-time embeddings to represent multistage PFR dynamics and irregular monitoring cadences. Using fused ground-based radar and Sentinel-1 InSAR data, it achieves cross-event generalization and zero-shot prediction of tertiary-creep accelerations at unseen slopes: better forecasting performance than state-of-the-art forecasting models on the failure cases, including the 2017 Xinmo landslide, and the Cape Tribulation non-failure case, with smaller absolute NMAE margins on the non-failure case. Through probabilistic scenario analysis across four contrasting case studies, we show how DiffX-P 3 supports explainable and physically interpretable exploration of slope evolution under uncertainty, linking probabilistic deep-learning forecasts with interpretable landslide early warning diagnostics, including spatial risk mapping, exceedance analysis, and time-of-failure estimation.",
+  "date": "2026-12-02",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.03861v1",
+  "url": "https://arxiv.org/abs/2612.03861v1",
+  "abstract": "Deep vision models are widely used where color carries critical information, yet it is unclear where in a network color remains usable, and whether this resembles human vision. We address this with a psychophysical criterion. In human vision, color is registered pre-attentively, so that a color singleton \"pops out\" however many distractors surround it, and it is later integrated with form and context to carry meaning. We train linear probes on frozen activations from every stage of ResNet-18 and every block of ViT-B/16 to detect a red target in synthetic search displays with 4 to 32 distractors, and summarize each layer by its set-size slope: the change in accuracy per doubling of set size. We apply the same probes to pseudo-colored ECG heartbeats, where color signals drug-induced QT-prolongation risk, with grayscale renderings as a control. Early layers of both networks meet the pop-out criterion, decoding the target at ceiling regardless of set size. Deep ResNet-18 stages lose this property (-10.6 percentage points per doubling at the final stage), whereas ViT-B/16 retains it at every block (absolute slope < 0.1 points). Re-coding the input in opponent-color space reduces the ResNet-18 cost to -0.4 points per doubling for homogeneous distractors and -3.9 points for heterogeneous ones. On the ECGs, color improves balanced accuracy over grayscale at every depth, and in ViT-B/16 diagnostic performance rises with depth (0.864 to 0.945). The results provide practical guidance on layer and input-encoding choices for color-critical applications, and a simple, human-grounded test for representations in vision models.",
   "citation_count": 0,
   "concepts": [
-   "Interpretability",
-   "Probabilistic logic",
-   "Generalization"
+   "cs.CV"
   ],
-  "source": "openalex",
+  "arxiv_id": "2612.03861v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.03848v1",
+  "title": "The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture",
+  "authors": [
+   "Yanis Benidir",
+   "Elliot Vincent",
+   "Clément Mallet",
+   "Nicolas Gonthier"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-02",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.03848v1",
+  "url": "https://arxiv.org/abs/2612.03848v1",
+  "abstract": "Bi-temporal change detection (CD) of Earth Observation images is fragmented into disconnected spatial and textual prediction tasks. While recent vision language models (VLM) explore open-vocabulary and query-driven challenges, their semantic flexibility is often constrained by decoupled, post-hoc matching pipelines. Besides, they often struggle to capture fine-grained temporal dynamics and remain restricted to isolated tasks, such as dense prediction, captioning, or grounding. We propose LOSCAR, a multi-task VLM capable of addressing diverse CD tasks under a unique paradigm, through specific prompting. By integrating a spatio-temporal architecture with a spatial decoder that translates multimodal features into dense image masks, our model jointly generates natural language descriptions and explicit spatial outputs under a continuous open-vocabulary regime. After multi-dataset training, our experiments show that LOSCAR achieves state-of-the-art results in change captioning while delivering accurate spatial localization and robust reasoning on complex semantic change trajectories.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "arxiv_id": "2612.03848v1",
+  "source": "arxiv",
   "topics": [
    "遥感",
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.03809v1",
+  "title": "Value Locality in Specialized Vision Transformers",
+  "authors": [
+   "Daniel Stopel",
+   "Freddy Gabbay"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-02",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.03809v1",
+  "url": "https://arxiv.org/abs/2612.03809v1",
+  "abstract": "Transformers have achieved remarkable success in computer vision, yet the Vision Transformer (ViT) architecture remains computationally and memory intensive due to the quadratic cost of self-attention and large intermediate activations. Many deployments apply ViTs to specialized tasks, where full model generality is unnecessary. We analyze how general-purpose ViTs behave under such conditions and identify a key property: strong value locality in the attention block. This redundancy enables the construction of Specialized Vision Transformers (S=ViTs) through structural transformations -- without retraining -- paving the way for lightweight, training-free compression techniques that preserve accuracy while significantly improving efficiency.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "arxiv_id": "2612.03809v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
    "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7242014113",
-  "title": "Structural TLS point cloud registration via weighted Hough transform and maximal congruent subgraph pairs",
+  "id": "arxiv:2612.03803v1",
+  "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
   "authors": [
-   "Kuo‐Liang Chung",
-   "Ting-Hsu Chuang"
+   "Han Wu",
+   "Hongyu Chen",
+   "Hongyan Zhang"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.isprsjprs.2026.11.033",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.033",
-  "abstract": null,
+  "date": "2026-12-02",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.03803v1",
+  "url": "https://arxiv.org/abs/2612.03803v1",
+  "abstract": "Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by long temporal gaps and acquired under varying conditions, requiring models to distinguish genuine state evolution from observation-induced pseudo-change. Existing Video-LLMs, long-context VLMs, and retrieval-based memory systems remain limited because they assume temporal continuity, accumulate context indiscriminately, or retrieve evidence using generic semantic similarity. We propose Spatio-Temporal Episodic Memory (STEM), a training-free active abductive reasoning framework that separates evidence acquisition from report generation using uncertainty-triggered memory access, scale-decoupled spatio-temporal memory nodes, anchor-constrained retrieval, physics-aware gating, and retroactive consolidation. We further introduce Historical Abductive Spatio-Temporal Evolution (HASTE), a trajectory-level benchmark spanning remote sensing and longitudinal medical imaging, in which models must retrieve, validate, and integrate historical evidence into grounded evolution reports. Across three open-weight and two closed-API backbones and representative long-context, retrieval, graph-memory, and agentic-memory baselines, STEM improves temporal grounding, semantic alignment, key-event coverage, and logical coherence while generally reducing severe hallucinations and Inference Peak VRAM on open-weight backbones.",
   "citation_count": 0,
   "concepts": [
-   "Point cloud",
-   "Hough transform",
-   "Computer science"
+   "cs.AI",
+   "cs.CV"
   ],
-  "source": "openalex",
-  "topics": [
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7172536396",
-  "title": "An operational framework for remote sensing-based mapping of canadian fire behaviour prediction system fuel types across Alberta, Canada",
-  "authors": [
-   "Gonzalo Gavilán-Acuña",
-   "Joseph Rakosfky",
-   "Wand Joanna"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.jag.2026.105697",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105697",
-  "abstract": "Accurate fuel characterization is essential for wildfire risk assessment, wildfire behaviour modelling, and management. In Canada, operational Fire Behaviour Prediction (FBP) System fuel classifications are commonly derived from forest inventories, creating challenges where inventories are unavailable or outdated. To address this challenge in Alberta, this study developed AVI2FBP_SAT, a framework that integrates remotely sensed forest attributes into an adapted Alberta Vegetation Inventory-to-Fire Behaviour Prediction (AVI2FBP) methodology to generate FBP System fuel classifications and confidence estimates across Alberta’s forested landscapes. Random Forest models predicted canopy closure, conifer percent, leaf habit, and dominant species composition using Harmonized Landsat and Sentinel-2 (HLS), Sentinel-1 synthetic aperture radar (SAR), and environmental variables. These products were integrated within AVI2FBP_SAT to derive fuel classifications, while uncertainty was propagated through the decision framework using Monte Carlo simulations. The intermediate models achieved moderate to strong predictive performance, with canopy closure exhibiting the highest accuracy (R2 = 0.79), followed by conifer percent (R2 = 0.68). AVI2FBP_SAT generated FBP System fuel classifications across Alberta’s Forested zone. Independent validation yielded an overall accuracy of 59.3 %. Confidence estimates varied spatially, with higher confidence in deciduous and mixedwood fuels and lower confidence in conifer-dominated landscapes. These results demonstrate that remotely sensed forest attributes can support operational FBP System fuel mapping with quantified confidence. By providing confidence estimates alongside fuel classifications, AVI2FBP_SAT improves interpretation of map reliability. The framework provides an approach for producing and updating FBP System fuel maps across Alberta using routinely available remote sensing data and may inform the development of operational frameworks in other Canadian jurisdictions.",
-  "citation_count": 0,
-  "concepts": [
-   "Environmental science",
-   "Vegetation (pathology)",
-   "Remote sensing"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7241961361",
-  "title": "Development and evaluation of an enhanced thermal sampling depth correction method for passive microwave land surface temperature retrieval over arid and semi-arid regions",
-  "authors": [
-   "Zihao Zuo",
-   "Ji Ping Zhou",
-   "Wenbin Tang",
-   "Jikai Duan",
-   "Frank-M. Göttsche",
-   "Roland Vogt"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.jag.2026.105688",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105688",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Arid",
-   "Remote sensing",
-   "Microwave"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7241980269",
-  "title": "Wind fusion: High-resolution sea surface wind product generation from multi-source Chinese satellite data based on adaptive sliding window 2D-Var assimilation",
-  "authors": [
-   "Haibin Ye",
-   "杨超宇",
-   "Shilin Tang",
-   "Chuqun Chen",
-   "Yupeng Liu"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.jag.2026.105701",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105701",
-  "abstract": "This study proposes a novel adaptive sliding window two-dimensional variational wind field fusion framework to address the limitations of traditional methods, which suffer from high computational cost and struggle to balance physical consistency and fine-scale feature retention for global high-resolution sea surface wind fusion. The framework distinguishes itself through three specific innovations. First, an Adaptive Weighted Averaging (AWA) preprocessing module constructs quality-optimized super-observations from heterogeneous orbital data via cross-source consistency weighting, suppressing orbital stripe noise and outlier observations before they enter the variational analysis—a preprocessing stage absent in operational blended products such as CCMP. Second, the Sliding Window 2D-Var (SW-2DVar) module enables spatially adaptive background error covariance estimation at the sub-window scale, in contrast to the globally uniform smoothness constraint employed by CCMP’s VAM, while simultaneously enabling parallel computation. Third, the framework unifies three fundamentally different Chinese satellite observation types—HY-2B/C/D HSCAT scatterometer winds, FY-3E WRAD microwave radiometer winds, and FY-3E/F/G GNOS GNSS reflectometry winds—into a single 0.125°, 3-hourly global product. Validation against global buoy observations shows that the fused product achieves a wind speed root-mean-square error of 1.0 m/s with a near-zero systematic bias. The product not only clearly resolves the fine-scale eye structure of Typhoon Mawar, but also enables extraction of global sea surface wind diurnal variation signals from a high-resolution blended product based on Chinese satellite data: diurnal waves are concentrated in mid- to high-latitude coastal regions forced by local land-sea thermal contrast, while semidiurnal waves are dominated by tidal forcing and stable planetary boundary layer circulation in subtropical high-pressure zones. The resulting spatial patterns agree well with mainstream model outputs, demonstrating the framework’s unique advantages and application potential for capturing sub-synoptic scale physical processes.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Meteorology",
-   "Buoy"
-  ],
-  "source": "openalex",
+  "arxiv_id": "2612.03803v1",
+  "source": "arxiv",
   "topics": [
    "遥感",
    "计算机视觉"
@@ -215,33 +210,33 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7241982957",
-  "title": "Sample-wise dynamic weighting for daily precipitation merging over mainland China",
+  "id": "arxiv:2612.03723v1",
+  "title": "Human-centric Content-based Image Retrieval for the Visual Arts",
   "authors": [
-   "Hao Chen",
-   "Jianzhi Dong",
-   "Chi Xu",
-   "Carsten Montzka",
-   "Huiran Gao",
-   "Harry Vereecken"
+   "Nicolas Nadisic",
+   "Eva Coudyzer",
+   "Aleksandra Pizurica"
   ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.jag.2026.105709",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105709",
-  "abstract": "Daily precipitation products differ in their ability to represent rainfall amounts and occurrence across regions and weather conditions. We developed a dynamic weighting framework that adapts the contributions of precipitation estimates to each day and location, producing a 0.1° retrospective daily record for mainland China during 2000–2023. The framework combines five precipitation products, environmental predictors and synthetic dry/wet reference values. Among six architectures, regression followed by weighting was selected for its overall development performance. Buffered spatial evaluation across 2,382 stations then assessed its performance where nearby training stations were excluded. Median station mean absolute error (MAE) was 1.186 mm d⁻ 1 , compared with 1.567 for equal weighting and 1.195 for regression alone. Regression supplied most of the amount-error reduction; additional gains were small in the sparsely observed west and uncertain at high elevations. Dynamic weighting reduced MAE and false alarms relative to optimized fixed blends, but missed more light rain than regression. Historical maximum-reference values helped retain very-wet-day accumulation during weighting; removing them increased annual MAE from 75.82 to 89.27 mm. On common benchmark records, the ensemble reduced MAE by 19.64% relative to the China Meteorological Forcing Dataset, while a high-resolution gauge-based benchmark retained lower amount errors. The resulting framework and national record support the joint consideration of rainfall frequency and accumulation in precipitation estimation and hydrological applications.",
+  "date": "2026-12-02",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.03723v1",
+  "url": "https://arxiv.org/abs/2612.03723v1",
+  "abstract": "Content-based image retrieval (CBIR) offers a promising way to navigate the growing digital collections of art images, where textual metadata is often sparse and rarely describes visual content. Existing art-focused CBIR systems rely on convolutional networks fine-tuned for style classification: their embeddings become specialized to artistic style and transfer poorly to other criteria, and they return results without letting the user refine the search. We introduce a human-centric CBIR framework that addresses both limitations by keeping the user in control of what counts as similar. First, it uses a self-supervised vision transformer as a general-purpose feature extractor, without any task-specific fine-tuning. Second, it makes retrieval interactive: over successive rounds, the user marks results as relevant or irrelevant, and the system re-ranks the collection using a Rocchio-style score that combines positive and negative feedback. We evaluate the framework on the WikiArt dataset (81,444 paintings) under three retrieval criteria of different nature, namely artistic style, artist, and Christian iconography, and compare it against the state-of-the-art baseline. The fine-tuned baseline performs well only on style, its training task, whereas the self-supervised encoder transfers evenly across all three criteria. Relevance feedback improves retrieval further but its effect is bounded by the encoder. After a few rounds of simulated feedback, the general-purpose encoder reaches the precision of the specialized state-of-the-art baseline on that baseline's own task, and clearly surpasses it on the others.",
   "citation_count": 0,
   "concepts": [
-   "Weighting",
-   "Precipitation",
-   "Benchmark (surveying)"
+   "cs.CV",
+   "cs.LG"
   ],
-  "source": "openalex",
-  "topics": [],
+  "arxiv_id": "2612.03723v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
   "is_own": false
  }
 ]
