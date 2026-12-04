@@ -1,87 +1,91 @@
 [
  {
-  "id": "arxiv:2612.04238v1",
-  "title": "IPTCD: A CMOS Image Sensor Architecture for In-Pixel Temporal Change Detection",
+  "id": "openalex:W7242372494",
+  "title": "Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity",
   "authors": [
-   "Md Rahatul Islam Udoy",
-   "Cagan Ikikardes",
-   "Sumeet Kumar Gupta",
-   "Deep Jariwala",
-   "Ahmedullah Aziz"
+   "Jiawei Chen",
+   "Ítalo Moletto‐Lobos",
+   "Belen Franch",
+   "Stefano Mariani",
+   "Chiara Corbari"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-02",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.04238v1",
-  "url": "https://arxiv.org/abs/2612.04238v1",
-  "abstract": "Detecting temporal changes at the pixel level can reduce unnecessary data movement by identifying changes before complete image information is transferred to downstream processing circuitry. In this work, we present IPTCD, a CMOS image sensor architecture for in-pixel temporal change detection that integrates photodetection, thresholding, state storage, temporal comparison, and event generation within a two-layer pixel structure. We design the pixel-level processing circuitry using 14-nm FinFET devices and evaluate its operation in HSPICE. A vertically integrated two-layer organization separates the sensing and computation functions, resulting in an estimated pixel pitch of 1.38 um x 1.83 um and a geometric fill factor of approximately 38% based on floorplan calculations. For a simulated sensing-cycle duration of 18 us, the average in-pixel processing energy is approximately 78.3 pJ per cycle, with a quiescent power consumption of 42 nW per pixel. Monte Carlo analysis using 10,000 samples shows pixel decision-threshold standard deviations ranging from 10.4 to 20.4 mV under the considered process-variation conditions. These results demonstrate a circuit-level approach to integrating temporal-change detection directly into CMOS image sensors.",
+  "date": "2026-12-03",
+  "doi": "10.1016/j.isprsjprs.2026.11.041",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.041",
+  "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "cs.ET",
-   "cs.AR"
+   "Field (mathematics)",
+   "Mathematics",
+   "Ranking (information retrieval)"
   ],
-  "arxiv_id": "2612.04238v1",
-  "source": "arxiv",
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7242529177",
+  "title": "Activation-based examples for explainability in semantic segmentation of SAR imagery",
+  "authors": [
+   "Janes Luc Sanne",
+   "Ronny Hänsch"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-03",
+  "doi": "10.1016/j.isprsjprs.2026.11.019",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626005757/pdf",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.019",
+  "abstract": "Explaining deep neural networks for dense prediction tasks in Earth observation remains challenging due to limited model faithfulness and weak spatial grounding of many existing explainability methods. This work proposes an activation-based, retrieval-driven explanation framework that explains predictions by retrieving reference regions that induce similar internal activations as a given query. The approach directly operates in the model’s feature space and does not rely on surrogate models or post-hoc approximations, yielding inherently model-faithful, example-based explanations. The framework is evaluated on semantic segmentation of synthetic aperture radar imagery using a U-Net architecture through qualitative inspection and quantitative experiments. Results demonstrate high correctness, robustness under input perturbations, and consistent behavior across network layers, with central layers exhibiting particularly stable and transferable representations. The proposed method provides an intuitive and adaptable tool for interpreting deep neural networks in Earth observation applications. The code is publicly available at https://github.com/JeanAnNess/ActivationExamples_SARSeg .",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Segmentation",
+   "Robustness (evolution)"
+  ],
+  "source": "openalex",
   "topics": [
    "遥感",
-   "计算机视觉"
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.04123v1",
-  "title": "Variable-size Discovery and Representation of Atomic Propositions",
+  "id": "arxiv:2612.06159v1",
+  "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
   "authors": [
-   "Francesco Ortame",
-   "Roberto Navigli"
+   "Chenhui Dong",
+   "Zhipeng Wang",
+   "Haozhe Xu",
+   "Wenhao Feng",
+   "Yifei Zhao",
+   "Yanmin Zhou",
+   "Bin He"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.04123v1",
-  "url": "https://arxiv.org/abs/2612.04123v1",
-  "abstract": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process. To address this, we introduce Atomic Proposition Embeddings (APE) to dynamically discover and encode atomic propositions in sentences as variable-size bags of vectors. We use a slot mechanism, inspired by object detection in computer vision, over an encoder backbone. APE is trained on a proposition-decomposed version of WikiSplit, and matches or outperforms sentence encoders up to 15x its size on PAWS-Wiki and SNLI with no task-specific fine-tuning, using proposition-level scoring rules at inference time. We further introduce PropSearch, a retrieval benchmark for proposition-level embeddings in which models must retrieve source sentences given atomic propositions. APE leads on PropSearch over proposition-level alternatives, with its advantage growing with sentence complexity. Ablations confirm the gains are architectural rather than data-driven and that APE can generalize over its training signal. We release our code, data and models for research purposes at https://github.com/SapienzaNLP/APE.",
+  "pdf": "https://arxiv.org/pdf/2612.06159v1",
+  "url": "https://arxiv.org/abs/2612.06159v1",
+  "abstract": "Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. This paper presents RoboMo, a condition-driven framework for whole-body motion generation and control. RoboMo employs modality-specific representations to extract semantic information from text and hierarchical temporal features from music. These representations guide a latent-space conditional diffusion model to denoise Gaussian noise and generate latent motion sequences. To support long-horizon generation, a motion masking mechanism unifies conditional motion generation and motion prediction. Building on this mechanism, semantic decomposition breaks long textual instructions into local semantic segments and generates corresponding motion segments, while context-conditioned motion prediction generates smooth transitions between consecutive segments. However, kinematic plausibility alone does not guarantee stable physical execution. To address this issue, we construct a differentiable robot world model guided by a motion tracking policy to perform dynamical rollouts of generated motions. The resulting tracking errors are backpropagated through the differentiable model to guide the generated motion distribution toward dynamically feasible regions. Extensive experiments on text-driven motion generation and music-driven dance generation demonstrate that RoboMo generates diverse, long-horizon whole-body motions. Simulation and real-world results further show that the proposed motion-tracking-policy-guided physical feedback optimization improves the physical executability of generated motions. Project website:https://Robo-Mo.github.io.",
   "citation_count": 0,
   "concepts": [
-   "cs.CL"
+   "cs.RO"
   ],
-  "arxiv_id": "2612.04123v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.04084v1",
-  "title": "Beyond Pixel-wise Supervision: Local Structure Regularization for Semantic Segmentation",
-  "authors": [
-   "Wei Huang",
-   "Chenying Liu",
-   "Yilei Shi",
-   "Zhitong Xiong",
-   "Xiao Xiang Zhu"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.04084v1",
-  "url": "https://arxiv.org/abs/2612.04084v1",
-  "abstract": "Visual foundation models (VFMs) provide strong region-level representations for semantic segmentation, substantially improving high-level semantic understanding. However, accurate boundary recovery remains challenging, especially for fine structures and semantic transitions. A key reason is that conventional pixel-level supervision largely treats pixels independently and lacks explicit modeling of local structure and neighboring-pixel relationships. To address this issue, we propose a Local Structure (LS) regularization framework that constrains the second-order local organization of semantic transition regions. Unlike existing boundary losses that mainly supervise contour location, distance, overlap, or topology, LS models boundary neighborhoods through a structure-tensor representation of semantic probability fields. It decomposes local boundary structure into two complementary cues: Local Structure Magnitude (LSM), which measures the strength of anisotropic class transitions, and Local Structure Orientation (LSO), which describes their dominant geometric orientation. LS is model-agnostic, compatible with different VFM-backbone--decoder combinations, and introduces no extra inference cost. Extensive experiments on four diverse datasets show that LS consistently improves boundary-sensitive performance while also enhancing overall IoU, demonstrating its effectiveness for boundary-structure learning in semantic segmentation. The code of LS is at https://github.com/zhu-xlab/Local-Structure-Regularization.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.04084v1",
+  "arxiv_id": "2612.06159v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -90,58 +94,58 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.03861v1",
-  "title": "From Pre-Attentive Pop-Out to Diagnostic Meaning: How CNNs and Vision Transformers Use Color from Early to Deep Layers",
+  "id": "arxiv:2612.06155v1",
+  "title": "Preference-guided Pareto enhancement for complementary low-light object detection",
   "authors": [
-   "Hassan Al-Saffar",
-   "Alaa Alahmadi"
+   "Augustina C. Amakor",
+   "Sebastian Peitz"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.03861v1",
-  "url": "https://arxiv.org/abs/2612.03861v1",
-  "abstract": "Deep vision models are widely used where color carries critical information, yet it is unclear where in a network color remains usable, and whether this resembles human vision. We address this with a psychophysical criterion. In human vision, color is registered pre-attentively, so that a color singleton \"pops out\" however many distractors surround it, and it is later integrated with form and context to carry meaning. We train linear probes on frozen activations from every stage of ResNet-18 and every block of ViT-B/16 to detect a red target in synthetic search displays with 4 to 32 distractors, and summarize each layer by its set-size slope: the change in accuracy per doubling of set size. We apply the same probes to pseudo-colored ECG heartbeats, where color signals drug-induced QT-prolongation risk, with grayscale renderings as a control. Early layers of both networks meet the pop-out criterion, decoding the target at ceiling regardless of set size. Deep ResNet-18 stages lose this property (-10.6 percentage points per doubling at the final stage), whereas ViT-B/16 retains it at every block (absolute slope < 0.1 points). Re-coding the input in opponent-color space reduces the ResNet-18 cost to -0.4 points per doubling for homogeneous distractors and -3.9 points for heterogeneous ones. On the ECGs, color improves balanced accuracy over grayscale at every depth, and in ViT-B/16 diagnostic performance rises with depth (0.864 to 0.945). The results provide practical guidance on layer and input-encoding choices for color-critical applications, and a simple, human-grounded test for representations in vision models.",
+  "pdf": "https://arxiv.org/pdf/2612.06155v1",
+  "url": "https://arxiv.org/abs/2612.06155v1",
+  "abstract": "Low-light image enhancement usually produces single enhanced images, although different enhancement trade-offs may preserve complementary object information. We propose a detector-aware multiobjective framework that formulates a lightweight zero-reference light- and contrast-enhancement (LE-CE) network as a six-objective problem and uses preference-guided Pareto exploration to generate multiple representations of the same low-light image. Rather than combining the objectives through fixed scalarization and varying only the target exposure, as in the matched multi-exposure baseline, our framework retains the objectives separately and varies their prioritization while preserving detection as a common objective across representations. We additionally introduce a validation-guided procedure for selecting a compact, dataset-specific subset of the Pareto representations. Experiments on ExDark, DarkFace, and LLVIP show that the Pareto family achieves higher beyond-Raw and family-exclusive object recovery than the Exposure family and produces higher fused YOLO11n $\\mathrm{mAP}_{50}$ and $\\mathrm{mAP}_{50:95}$, while evaluation with RT-DETR-L further shows that the representations retain utility beyond the detector architecture used to guide enhancement. Although improvements over Raw-only detection are dataset-dependent, the results demonstrate that preference-directed multiobjective enhancement provides complementary object information for low-light object detection.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "cs.CV",
+   "cs.LG"
   ],
-  "arxiv_id": "2612.03861v1",
+  "arxiv_id": "2612.06155v1",
   "source": "arxiv",
   "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
+   "计算机视觉"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.03848v1",
-  "title": "The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture",
+  "id": "arxiv:2612.06109v1",
+  "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
   "authors": [
-   "Yanis Benidir",
-   "Elliot Vincent",
-   "Clément Mallet",
-   "Nicolas Gonthier"
+   "Sihang Zhao",
+   "Chengjie Jiang",
+   "Jing Li",
+   "Yunqi Zhou",
+   "Jiafeng Yan",
+   "Jonathan Li"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.03848v1",
-  "url": "https://arxiv.org/abs/2612.03848v1",
-  "abstract": "Bi-temporal change detection (CD) of Earth Observation images is fragmented into disconnected spatial and textual prediction tasks. While recent vision language models (VLM) explore open-vocabulary and query-driven challenges, their semantic flexibility is often constrained by decoupled, post-hoc matching pipelines. Besides, they often struggle to capture fine-grained temporal dynamics and remain restricted to isolated tasks, such as dense prediction, captioning, or grounding. We propose LOSCAR, a multi-task VLM capable of addressing diverse CD tasks under a unique paradigm, through specific prompting. By integrating a spatio-temporal architecture with a spatial decoder that translates multimodal features into dense image masks, our model jointly generates natural language descriptions and explicit spatial outputs under a continuous open-vocabulary regime. After multi-dataset training, our experiments show that LOSCAR achieves state-of-the-art results in change captioning while delivering accurate spatial localization and robust reasoning on complex semantic change trajectories.",
+  "pdf": "https://arxiv.org/pdf/2612.06109v1",
+  "url": "https://arxiv.org/abs/2612.06109v1",
+  "abstract": "Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vision encoder, reducing the cost of downstream reasoning while leaving the visual encoding stage intact. Pruning at an intermediate vision encoder layer could further reduce this cost, but removing tokens at this stage may disrupt subsequent feature interactions. To investigate this issue, we conduct a layer-wise group-removal analysis and make three observations: (1) text-vision relevance alone can overlook visual groups whose removal substantially affects subsequent feature encoding; (2) these removal-sensitive groups often correspond to task-relevant visual regions; and (3) their relative removal sensitivity is consistent across layers. Motivated by these findings, we propose RSPrune, a training-free method for removal-sensitivity-guided visual token pruning at an intermediate ViT layer. RSPrune simulates group removal to estimate query-conditioned removal sensitivity, which guides token selection. We further formulate fixed-budget selection as a spatially constrained evidence coverage problem that jointly preserves semantic relevance and removal-sensitive contextual information. Compared with unpruned Qwen3-VL-8B, RSPrune improves average accuracy across three datasets from 41.6% to 47.1%. On XLRS-Bench, it prunes 80% of visual tokens, achieving a 6.43x inference speedup and reducing FLOPs by 55.8% relative to the same baseline.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV",
-   "cs.AI"
+   "cs.CV"
   ],
-  "arxiv_id": "2612.03848v1",
+  "arxiv_id": "2612.06109v1",
   "source": "arxiv",
   "topics": [
    "遥感",
@@ -151,87 +155,91 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.03809v1",
-  "title": "Value Locality in Specialized Vision Transformers",
+  "id": "arxiv:2612.06068v1",
+  "title": "Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing",
   "authors": [
-   "Daniel Stopel",
-   "Freddy Gabbay"
+   "Lina Jarboui",
+   "Daniele Picone"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.03809v1",
-  "url": "https://arxiv.org/abs/2612.03809v1",
-  "abstract": "Transformers have achieved remarkable success in computer vision, yet the Vision Transformer (ViT) architecture remains computationally and memory intensive due to the quadratic cost of self-attention and large intermediate activations. Many deployments apply ViTs to specialized tasks, where full model generality is unnecessary. We analyze how general-purpose ViTs behave under such conditions and identify a key property: strong value locality in the attention block. This redundancy enables the construction of Specialized Vision Transformers (S=ViTs) through structural transformations -- without retraining -- paving the way for lightweight, training-free compression techniques that preserve accuracy while significantly improving efficiency.",
+  "pdf": "https://arxiv.org/pdf/2612.06068v1",
+  "url": "https://arxiv.org/abs/2612.06068v1",
+  "abstract": "Overall classification accuracy of land-cover maps provides little information about the reliability of individual pixel predictions. Standard conformal prediction provides marginal coverage, but coverage can be substantially lower for mixed pixels and rare classes in hyperspectral scenes. Prediction sets alone provide limited insight into the conditions associated with classification uncertainty. We propose a framework that employs spectral unmixing to enhance both the calibration and the diagnosis of classification uncertainty. Abundance entropy defines the calibration groups and, when enough labels are available, class membership refines them. Under random sampling of labeled pixels, we establish group-conditional coverage guarantees without requiring spatial independence. We adapt finite-population conformal inference to these groups and derive a bound on the joint probability of classification error and absence of a warning. A pixel is labeled reliable when its prediction set contains only the mapped class, and flagged for review otherwise. Each flagged pixel receives a diagnostic category by relating classification difficulty to abundance entropy, pixel brightness, and ensemble disagreement. Experiments on four hyperspectral scenes, with and without auxiliary LiDAR features, show that entropy-informed calibration improves coverage balance with limited increases in prediction-set size, and that class-entropy calibration further improves coverage of rare classes when sufficient calibration labels are available. The diagnosis maps concentrate most classification errors within a minority of evaluated pixels. By complementing overall accuracy with calibrated prediction sets and diagnostic information, the framework provides a basis for pixel-level reliability assessment and targeted map validation in hyperspectral remote sensing.",
+  "citation_count": 0,
+  "concepts": [
+   "eess.IV"
+  ],
+  "arxiv_id": "2612.06068v1",
+  "source": "arxiv",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.06007v1",
+  "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+  "authors": [
+   "Lin Sha",
+   "Qinghai Miao",
+   "Min Huang",
+   "Wei Ji",
+   "Chaoyang Zhao",
+   "Haiyun Guo",
+   "Jinqiao Wang"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-03",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.06007v1",
+  "url": "https://arxiv.org/abs/2612.06007v1",
+  "abstract": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate source patches around them. To address this challenge, we introduce DriveZip, a geometry- and semantics-guided compression framework that operates within the vision transformer to reduce computation in subsequent visual blocks and the language model. For representative selection, DriveZip combines predicted actor and road support with visual diversity to prioritize driving-relevant regions while maintaining visual coverage. To construct informative representations around the selected tokens, it complements image-plane proximity with predicted relative depth for patch grouping and learns aggregation weights under the trajectory planning objective. At 10% post-compression token retention, DriveZip achieves the lowest average collision rates among the evaluated compression methods on both nuScenes planners. On NAVSIM, it achieves a Predictive Driver Model Score of 87.55, exceeding the strongest compression baseline by 3.28 points and retaining 95.2% of the uncompressed planner's score. On the evaluated NeuroNCAP rollouts, DriveZip obtains mean and macro scores of 2.22 and 2.07, compared with 2.14 and 2.02 for the uncompressed planner. Alongside these planning results, DriveZip delivers end-to-end speedups of $1.32$--$1.64\\times$ across four inference configurations, including $1.40\\times$ under SGLang compared with $1.18\\times$ for the fastest compression baseline.",
   "citation_count": 0,
   "concepts": [
    "cs.CV",
    "cs.AI"
   ],
-  "arxiv_id": "2612.03809v1",
+  "arxiv_id": "2612.06007v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
-   "机器学习"
+   "机器学习",
+   "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.03803v1",
-  "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+  "id": "arxiv:2612.05922v1",
+  "title": "Similarity-covariant SimGaussDerResNets for joint generalization over scales and image orientations",
   "authors": [
-   "Han Wu",
-   "Hongyu Chen",
-   "Hongyan Zhang"
+   "Andrzej Perzanowski",
+   "Tony Lindeberg"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.03803v1",
-  "url": "https://arxiv.org/abs/2612.03803v1",
-  "abstract": "Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by long temporal gaps and acquired under varying conditions, requiring models to distinguish genuine state evolution from observation-induced pseudo-change. Existing Video-LLMs, long-context VLMs, and retrieval-based memory systems remain limited because they assume temporal continuity, accumulate context indiscriminately, or retrieve evidence using generic semantic similarity. We propose Spatio-Temporal Episodic Memory (STEM), a training-free active abductive reasoning framework that separates evidence acquisition from report generation using uncertainty-triggered memory access, scale-decoupled spatio-temporal memory nodes, anchor-constrained retrieval, physics-aware gating, and retroactive consolidation. We further introduce Historical Abductive Spatio-Temporal Evolution (HASTE), a trajectory-level benchmark spanning remote sensing and longitudinal medical imaging, in which models must retrieve, validate, and integrate historical evidence into grounded evolution reports. Across three open-weight and two closed-API backbones and representative long-context, retrieval, graph-memory, and agentic-memory baselines, STEM improves temporal grounding, semantic alignment, key-event coverage, and logical coherence while generally reducing severe hallucinations and Inference Peak VRAM on open-weight backbones.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.AI",
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.03803v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.03723v1",
-  "title": "Human-centric Content-based Image Retrieval for the Visual Arts",
-  "authors": [
-   "Nicolas Nadisic",
-   "Eva Coudyzer",
-   "Aleksandra Pizurica"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.03723v1",
-  "url": "https://arxiv.org/abs/2612.03723v1",
-  "abstract": "Content-based image retrieval (CBIR) offers a promising way to navigate the growing digital collections of art images, where textual metadata is often sparse and rarely describes visual content. Existing art-focused CBIR systems rely on convolutional networks fine-tuned for style classification: their embeddings become specialized to artistic style and transfer poorly to other criteria, and they return results without letting the user refine the search. We introduce a human-centric CBIR framework that addresses both limitations by keeping the user in control of what counts as similar. First, it uses a self-supervised vision transformer as a general-purpose feature extractor, without any task-specific fine-tuning. Second, it makes retrieval interactive: over successive rounds, the user marks results as relevant or irrelevant, and the system re-ranks the collection using a Rocchio-style score that combines positive and negative feedback. We evaluate the framework on the WikiArt dataset (81,444 paintings) under three retrieval criteria of different nature, namely artistic style, artist, and Christian iconography, and compare it against the state-of-the-art baseline. The fine-tuned baseline performs well only on style, its training task, whereas the self-supervised encoder transfers evenly across all three criteria. Relevance feedback improves retrieval further but its effect is bounded by the encoder. After a few rounds of simulated feedback, the general-purpose encoder reaches the precision of the specialized state-of-the-art baseline on that baseline's own task, and clearly surpasses it on the others.",
+  "pdf": "https://arxiv.org/pdf/2612.05922v1",
+  "url": "https://arxiv.org/abs/2612.05922v1",
+  "abstract": "Regular non-covariant deep networks often fail to recognise objects at scales and for orientations that are not spanned by the training data. Here, we introduce provably similarity-covariant Gaussian derivative residual networks (SimGaussDerResNets) and show that they allow for generalization to previously unseen scales and image orientations. The network architecture combines scale-normalised and steerable Gaussian derivative layers across multiple scale and orientation channels with shared weights, with combined orientation pooling and scale pooling over the channels to obtain provably invariant responses with respect to the tasks of image classification or object detection. According to the continuous formulation, the architecture is provably both covariant and invariant under (direct) similarity transformations, whereas the proposed discrete implementation provides approximations in these respects. To improve the computational efficiency of deep networks based on Gaussian derivative layers, we here introduce spatial subsampling stages between the residual blocks, in a manner inspired by the notion of hybrid pyramids. By experiments on the existing rescaled Fashion-MNIST, CIFAR-10 and STL-10 datasets, we demonstrate that this has only minor influence on the scale generalization properties. The composed network is then evaluated on a newly introduced variant of the Fashion-MNIST dataset, with copies of its test set created to systematically cover objects of different sizes and orientations that have not been seen during training, and with a much denser sampling of the image orientations than considered in previous similarity-covariant networks. On this benchmark, the SimGaussDerResNets achieve good accuracy, as well as quite strong scale and orientation generalization and selection properties.",
   "citation_count": 0,
   "concepts": [
    "cs.CV",
    "cs.LG"
   ],
-  "arxiv_id": "2612.03723v1",
+  "arxiv_id": "2612.05922v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
