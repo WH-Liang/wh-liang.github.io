@@ -1,5 +1,166 @@
 [
  {
+  "id": "openalex:W7153199618",
+  "title": "Optimal estimation of far-red sun-induced chlorophyll fluorescence from high altitude airborne observations",
+  "authors": [
+   "Wonseok Choi",
+   "Youngryel Ryu",
+   "Regina F. Eckert",
+   "Philip Gregory Brodrick",
+   "Anirudh Belwalkar",
+   "Niklas Bohn",
+   "Evan Greenberg",
+   "T. Poblete",
+   "Pablo J. Zarco‐Tejada"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-04",
+  "doi": "10.1016/j.rse.2026.115807",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115807",
+  "abstract": "Atmospheric interference has been a major challenge in the remote sensing of sun-induced chlorophyll fluorescence (SIF) from airborne platforms. While existing algorithms use ground-reference targets to tune the O2-A band transmittance, they often rely on static atmospheric assumptions that ignore the influence of subtle topographical changes on the O2-A transmittance. Such simplifications can introduce systematic biases into the resultant SIF estimates, and the impact on the spatial pattern of SIF remains poorly understood. To address this spatial SIF artifact, we present a joint retrieval algorithm with full atmospheric model. Leveraging the distinct spatial variability of the key atmospheric states at the airborne scale (i.e., aerosol optical thickness (AOT) and pressure elevation), we designed the framework to recover the spatial pattern of SIF. Constraining the atmospheric states, rather than fixing them as constants, lets these states absorb the shared error instead of SIF. We applied the algorithm to a benchmark airborne sub-nanometer hyperspectral image obtained in a maize field in 2021 and evaluated the retrieved SIF against simulations and in-situ data. The best spatial pattern of airborne SIF was found at a stringent constraint on the AOT distribution (with a standard deviation of 10 −6 ) and a loose constraint on the pressure elevation distribution (with a standard deviation of 10 −1 ), which also matched the in-situ observations. The strong constraint on the AOT restricted its spatial variability, maintaining a physically plausible, smooth pattern. The weak constraint on the pressure elevation allows for tuning the O2-A band transmittance, enabling the spatial pattern to better adapt to local spatial variability in topography and temperature. This combination of prior constraints resulted in a balanced SIF retrieval for the airborne imagery, avoiding over-fitting to microtopography without sacrificing spatial integrity. Our findings demonstrated that carefully constraining these atmospheric states in the optimal estimation inversion considerably alleviate the spatial artifact stemming from the static atmospheric assumption and improve the SIF quantification. The optimal constraints identified in this study align with the physical variability of AOT and effective pressure elevation, demonstrated here for low AOT (< 0.5) airborne conditions. This suggests that this configuration may transfer to other airborne campaigns where this contrast holds. This underscores that for the O2-A based SIF retrieval, atmospheric parameters should not be treated as fixed constants but rather as variables within a regularized joint inversion.",
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Elevation (ballistics)",
+   "Aerosol"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7163546788",
+  "title": "Evaluation of machine learning retrievals of atmospheric profiles from microwave sounders: intercomparison of ATMS, TROPICS, and TMS",
+  "authors": [
+   "Dingdong Li",
+   "Mitchell Goldberg",
+   "Said A. Mejia-Manrique",
+   "Andrew Dixon",
+   "Satya N. V. Kalluri",
+   "Lihang Zhou"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-04",
+  "doi": "10.1016/j.rse.2026.115801",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115801",
+  "abstract": "Passive microwave sounders provide critical observations of atmospheric temperature and moisture for weather forecasting and climate applications. Recent advances in CubeSat-based microwave sounders offer the potential for much higher temporal sampling, but their retrieval performance relative to established operational systems need to be characterized. In this study, a unified multilayer perceptron (MLP) retrieval framework was developed to retrieve atmospheric temperature and water vapor mixing ratio profiles from Advanced Technology Microwave Sounder (ATMS) onboard NOAA-20 and SNPP, the NASA TROPICS (Time-Resolved Observations of Precipitation Structure and Storm Intensity with a Constellation of Small sats) mission, and the commercial Tomorrow.io Microwave Sounder (TMS) constellation. By applying a consistent MLP model trained with ERA5 data across all sensors, this work enables a controlled cross-sensor comparison independent of retrieval methodology. Results show that the MLP retrieval performs robustly across all sounders. ATMS provides the highest overall accuracy and strongest inter-platform consistency, while the CubeSat sounders, particularly TMS-2 through TMS-6, demonstrate strong internal consistency and competitive retrieval performance. For temperature retrievals, mean biases are within ±0.5 K over ocean and ±1 K over land, and RMSE differences between ATMS and TMS are about 0.2–0.3 K over ocean and 0.6–0.8 K over land. For water vapor mixing ratio, mean biases are within ±0.3 g/kg, and RMSE differences between ATMS and TMS are about 0.1–0.2 g/kg over ocean and 0.2–0.5 g/kg over land within 1000–700 hPa. Independent evaluation using radiosonde observations supports the conclusions from the ERA5-based intercomparison, with temperature RMSE differences of 0.4–1 K and water vapor RMSE differences of 0.3–0.5 g/kg between ATMS and CubeSat sounders. The MLP water vapor retrievals show a systematic dry bias compared with radiosonde measurements, partly inherited from the ERA5 training target, as similar dry biases are found in the ERA5–radiosonde comparison. Additional analyses show that the MLP model effectively accounts for limb-related effects in temperature retrievals and is robust to the choice of training period. Compared with the NOAA operational Microwave Integrated Retrieval System (MiRS), the MLP approach reduces RMSE by up to 0.7 K for temperature and 0.3 g/kg for water vapor. These results demonstrate that, using the proposed MLP retrieval method, CubeSat microwave sounders can achieve retrieval performance approaching that of traditional operational systems while providing substantially enhanced temporal sampling. The unified MLP framework offers a computationally efficient and consistent approach for atmospheric profile retrieval across heterogeneous microwave sounding systems.",
+  "citation_count": 0,
+  "concepts": [
+   "Radiosonde",
+   "Environmental science",
+   "Meteorology"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7242560952",
+  "title": "Photon recollision probability in canopy radiative transfer: point-wise, scattering-order, and effective formulations",
+  "authors": [
+   "Peiqi Yang",
+   "Yingjie Wang",
+   "Dalei Han",
+   "Hongliang Fang",
+   "Wenjie Fan",
+   "Wouter Verhoef"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-04",
+  "doi": "10.1016/j.rse.2026.115806",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115806",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Radiative transfer",
+   "Scattering",
+   "Physics"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7242619655",
+  "title": "Canopy occlusion weakens anisotropy of artificial light at night: Evidence from multi-angle UAV observations and semi-empirical modeling",
+  "authors": [
+   "李津津",
+   "Zhuosen Wang",
+   "Gabriela Schaepman‐Strub",
+   "Ji Wu",
+   "Xi Li"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-04",
+  "doi": "10.1016/j.rse.2026.115808",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115808",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Anisotropy",
+   "Canopy"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7242643585",
+  "title": "GOAT: Group Orchestration and Authoring Tool for Dynamic Dance Ensembles",
+  "authors": [
+   "Yongwoo Lee",
+   "Sohyun Park",
+   "Seonguk Moon",
+   "Jungdam Won"
+  ],
+  "venue": "ACM Transactions on Graphics",
+  "venue_short": "TOG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-04",
+  "doi": "10.1145/3872756",
+  "pdf": null,
+  "url": "https://doi.org/10.1145/3872756",
+  "abstract": "Group dance is a performance genre featuring intricate formations, synchronized choreography, and seamless transitions. Despite advancements in generative AI for single-performer motions, authoring group dances remains time-consuming and labor-intensive due to a lack of specialized tools. We introduce GOAT (Group Orchestration and Authoring Tool for Dynamic Dance Ensembles), a system that streamlines group dance creation and modulation with intuitive interfaces for professional and amateur choreographers. GOAT enables efficient authoring of complex group dances and provides 2D and 3D visualizations, offering a practical alternative to existing workflows relying on recorded videos. Its effectiveness is demonstrated through examples with 5 to 40 performers and validated via a usability test showing an average authoring speedup of 2 times for a 20-performer group performance task. The source code is available at https://y0ngw00.github.io/goat/.",
+  "citation_count": 0,
+  "concepts": [
+   "Orchestration",
+   "Dance",
+   "Workflow"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7242372494",
   "title": "Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity",
   "authors": [
@@ -61,186 +222,32 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.06159v1",
-  "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+  "id": "openalex:W7154502741",
+  "title": "Image-to-Image Translation Framework Embedded with Rotation Symmetry Priors",
   "authors": [
-   "Chenhui Dong",
-   "Zhipeng Wang",
-   "Haozhe Xu",
-   "Wenhao Feng",
-   "Yifei Zhao",
-   "Yanmin Zhou",
-   "Bin He"
+   "Feiyu Tan",
+   "Heran Yang",
+   "Qihong Duan",
+   "Kai Ye",
+   "Qi Xie",
+   "Deyu Meng"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
   "year": 2026,
   "date": "2026-12-03",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.06159v1",
-  "url": "https://arxiv.org/abs/2612.06159v1",
-  "abstract": "Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. This paper presents RoboMo, a condition-driven framework for whole-body motion generation and control. RoboMo employs modality-specific representations to extract semantic information from text and hierarchical temporal features from music. These representations guide a latent-space conditional diffusion model to denoise Gaussian noise and generate latent motion sequences. To support long-horizon generation, a motion masking mechanism unifies conditional motion generation and motion prediction. Building on this mechanism, semantic decomposition breaks long textual instructions into local semantic segments and generates corresponding motion segments, while context-conditioned motion prediction generates smooth transitions between consecutive segments. However, kinematic plausibility alone does not guarantee stable physical execution. To address this issue, we construct a differentiable robot world model guided by a motion tracking policy to perform dynamical rollouts of generated motions. The resulting tracking errors are backpropagated through the differentiable model to guide the generated motion distribution toward dynamically feasible regions. Extensive experiments on text-driven motion generation and music-driven dance generation demonstrate that RoboMo generates diverse, long-horizon whole-body motions. Simulation and real-world results further show that the proposed motion-tracking-policy-guided physical feedback optimization improves the physical executability of generated motions. Project website:https://Robo-Mo.github.io.",
-  "citation_count": 0,
+  "doi": "10.1109/tpami.2026.3760310",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3760310",
+  "abstract": "Image-to-image translation (I2I) is a fundamental task in computer vision, focused on mapping an input image from a source domain to a corresponding image in a target domain while preserving domain-invariant features and adapting domain-specific attributes. Despite the remarkable success of deep learning-based I2I approaches, the lack of paired data and the unsupervised learning framework still hinder their effectiveness. In this work, we address the challenge by incorporating transformation symmetry priors into image-to-image translation networks. Specifically, we introduce rotation group equivariant convolutions to achieve a rotation equivariant I2I framework-a novel contribution, to the best of our knowledge, along this research direction. This design ensures the preservation of rotation symmetry, one of the most intrinsic and domain-invariant properties of natural and scientific images, throughout the network. Furthermore, we conduct a systematic study on image symmetry priors on real datasets and propose a novel transformation learnable equivariant convolution (TL-Conv) that adaptively learns transformation groups, enhancing symmetry preservation across diverse datasets. We also provide a theoretical analysis of the equivariance error of TL-Conv, proving that it maintains exact equivariance in continuous domains and providing a bound for the error in discrete cases. Through extensive experiments across a range of I2I tasks, we validate the effectiveness and superior performance of our approach, highlighting the potential of equivariant networks in enhancing generation quality and its broad applicability. Our code is available at https://github.com/tanfy929/Equivariant-I2I.",
+  "citation_count": 1,
   "concepts": [
-   "cs.RO"
+   "Equivariant map",
+   "Prior probability",
+   "Rotation (mathematics)"
   ],
-  "arxiv_id": "2612.06159v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.06155v1",
-  "title": "Preference-guided Pareto enhancement for complementary low-light object detection",
-  "authors": [
-   "Augustina C. Amakor",
-   "Sebastian Peitz"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.06155v1",
-  "url": "https://arxiv.org/abs/2612.06155v1",
-  "abstract": "Low-light image enhancement usually produces single enhanced images, although different enhancement trade-offs may preserve complementary object information. We propose a detector-aware multiobjective framework that formulates a lightweight zero-reference light- and contrast-enhancement (LE-CE) network as a six-objective problem and uses preference-guided Pareto exploration to generate multiple representations of the same low-light image. Rather than combining the objectives through fixed scalarization and varying only the target exposure, as in the matched multi-exposure baseline, our framework retains the objectives separately and varies their prioritization while preserving detection as a common objective across representations. We additionally introduce a validation-guided procedure for selecting a compact, dataset-specific subset of the Pareto representations. Experiments on ExDark, DarkFace, and LLVIP show that the Pareto family achieves higher beyond-Raw and family-exclusive object recovery than the Exposure family and produces higher fused YOLO11n $\\mathrm{mAP}_{50}$ and $\\mathrm{mAP}_{50:95}$, while evaluation with RT-DETR-L further shows that the representations retain utility beyond the detector architecture used to guide enhancement. Although improvements over Raw-only detection are dataset-dependent, the results demonstrate that preference-directed multiobjective enhancement provides complementary object information for low-light object detection.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.LG"
-  ],
-  "arxiv_id": "2612.06155v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.06109v1",
-  "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
-  "authors": [
-   "Sihang Zhao",
-   "Chengjie Jiang",
-   "Jing Li",
-   "Yunqi Zhou",
-   "Jiafeng Yan",
-   "Jonathan Li"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.06109v1",
-  "url": "https://arxiv.org/abs/2612.06109v1",
-  "abstract": "Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vision encoder, reducing the cost of downstream reasoning while leaving the visual encoding stage intact. Pruning at an intermediate vision encoder layer could further reduce this cost, but removing tokens at this stage may disrupt subsequent feature interactions. To investigate this issue, we conduct a layer-wise group-removal analysis and make three observations: (1) text-vision relevance alone can overlook visual groups whose removal substantially affects subsequent feature encoding; (2) these removal-sensitive groups often correspond to task-relevant visual regions; and (3) their relative removal sensitivity is consistent across layers. Motivated by these findings, we propose RSPrune, a training-free method for removal-sensitivity-guided visual token pruning at an intermediate ViT layer. RSPrune simulates group removal to estimate query-conditioned removal sensitivity, which guides token selection. We further formulate fixed-budget selection as a spatially constrained evidence coverage problem that jointly preserves semantic relevance and removal-sensitive contextual information. Compared with unpruned Qwen3-VL-8B, RSPrune improves average accuracy across three datasets from 41.6% to 47.1%. On XLRS-Bench, it prunes 80% of visual tokens, achieving a 6.43x inference speedup and reducing FLOPs by 55.8% relative to the same baseline.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.06109v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.06068v1",
-  "title": "Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing",
-  "authors": [
-   "Lina Jarboui",
-   "Daniele Picone"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.06068v1",
-  "url": "https://arxiv.org/abs/2612.06068v1",
-  "abstract": "Overall classification accuracy of land-cover maps provides little information about the reliability of individual pixel predictions. Standard conformal prediction provides marginal coverage, but coverage can be substantially lower for mixed pixels and rare classes in hyperspectral scenes. Prediction sets alone provide limited insight into the conditions associated with classification uncertainty. We propose a framework that employs spectral unmixing to enhance both the calibration and the diagnosis of classification uncertainty. Abundance entropy defines the calibration groups and, when enough labels are available, class membership refines them. Under random sampling of labeled pixels, we establish group-conditional coverage guarantees without requiring spatial independence. We adapt finite-population conformal inference to these groups and derive a bound on the joint probability of classification error and absence of a warning. A pixel is labeled reliable when its prediction set contains only the mapped class, and flagged for review otherwise. Each flagged pixel receives a diagnostic category by relating classification difficulty to abundance entropy, pixel brightness, and ensemble disagreement. Experiments on four hyperspectral scenes, with and without auxiliary LiDAR features, show that entropy-informed calibration improves coverage balance with limited increases in prediction-set size, and that class-entropy calibration further improves coverage of rare classes when sufficient calibration labels are available. The diagnosis maps concentrate most classification errors within a minority of evaluated pixels. By complementing overall accuracy with calibrated prediction sets and diagnostic information, the framework provides a basis for pixel-level reliability assessment and targeted map validation in hyperspectral remote sensing.",
-  "citation_count": 0,
-  "concepts": [
-   "eess.IV"
-  ],
-  "arxiv_id": "2612.06068v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.06007v1",
-  "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
-  "authors": [
-   "Lin Sha",
-   "Qinghai Miao",
-   "Min Huang",
-   "Wei Ji",
-   "Chaoyang Zhao",
-   "Haiyun Guo",
-   "Jinqiao Wang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.06007v1",
-  "url": "https://arxiv.org/abs/2612.06007v1",
-  "abstract": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate source patches around them. To address this challenge, we introduce DriveZip, a geometry- and semantics-guided compression framework that operates within the vision transformer to reduce computation in subsequent visual blocks and the language model. For representative selection, DriveZip combines predicted actor and road support with visual diversity to prioritize driving-relevant regions while maintaining visual coverage. To construct informative representations around the selected tokens, it complements image-plane proximity with predicted relative depth for patch grouping and learns aggregation weights under the trajectory planning objective. At 10% post-compression token retention, DriveZip achieves the lowest average collision rates among the evaluated compression methods on both nuScenes planners. On NAVSIM, it achieves a Predictive Driver Model Score of 87.55, exceeding the strongest compression baseline by 3.28 points and retaining 95.2% of the uncompressed planner's score. On the evaluated NeuroNCAP rollouts, DriveZip obtains mean and macro scores of 2.22 and 2.07, compared with 2.14 and 2.02 for the uncompressed planner. Alongside these planning results, DriveZip delivers end-to-end speedups of $1.32$--$1.64\\times$ across four inference configurations, including $1.40\\times$ under SGLang compared with $1.18\\times$ for the fastest compression baseline.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.AI"
-  ],
-  "arxiv_id": "2612.06007v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.05922v1",
-  "title": "Similarity-covariant SimGaussDerResNets for joint generalization over scales and image orientations",
-  "authors": [
-   "Andrzej Perzanowski",
-   "Tony Lindeberg"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.05922v1",
-  "url": "https://arxiv.org/abs/2612.05922v1",
-  "abstract": "Regular non-covariant deep networks often fail to recognise objects at scales and for orientations that are not spanned by the training data. Here, we introduce provably similarity-covariant Gaussian derivative residual networks (SimGaussDerResNets) and show that they allow for generalization to previously unseen scales and image orientations. The network architecture combines scale-normalised and steerable Gaussian derivative layers across multiple scale and orientation channels with shared weights, with combined orientation pooling and scale pooling over the channels to obtain provably invariant responses with respect to the tasks of image classification or object detection. According to the continuous formulation, the architecture is provably both covariant and invariant under (direct) similarity transformations, whereas the proposed discrete implementation provides approximations in these respects. To improve the computational efficiency of deep networks based on Gaussian derivative layers, we here introduce spatial subsampling stages between the residual blocks, in a manner inspired by the notion of hybrid pyramids. By experiments on the existing rescaled Fashion-MNIST, CIFAR-10 and STL-10 datasets, we demonstrate that this has only minor influence on the scale generalization properties. The composed network is then evaluated on a newly introduced variant of the Fashion-MNIST dataset, with copies of its test set created to systematically cover objects of different sizes and orientations that have not been seen during training, and with a much denser sampling of the image orientations than considered in previous similarity-covariant networks. On this benchmark, the SimGaussDerResNets achieve good accuracy, as well as quite strong scale and orientation generalization and selection properties.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.LG"
-  ],
-  "arxiv_id": "2612.05922v1",
-  "source": "arxiv",
+  "source": "openalex",
   "topics": [
    "计算机视觉",
    "机器学习"
