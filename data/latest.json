@@ -1,5 +1,70 @@
 [
  {
+  "id": "openalex:W7243967277",
+  "title": "Physics-aware parameter-token learning for single-source domain generalization in SAR ship semantic segmentation",
+  "authors": [
+   "Xiaowo Xu",
+   "Xiaoling Zhang",
+   "Shunjun Wei",
+   "Jun Shi",
+   "Wensi Zhang",
+   "Yunqi Wang",
+   "Tianwen Zhang",
+   "Tianjiao Zeng"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-05",
+  "doi": "10.1016/j.isprsjprs.2026.11.010",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.010",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Segmentation"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7243868956",
+  "title": "Memory-Guided Completion Network for Incomplete-Modality Text-Based Person Re-Identification",
+  "authors": [
+   "Yixiu Liu",
+   "Qiang Chen",
+   "Shaoxiong Zhang",
+   "Chenggang Yan",
+   "Yunhong Wang"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-05",
+  "doi": "10.1007/s11263-026-03141-2",
+  "pdf": null,
+  "url": "https://doi.org/10.1007/s11263-026-03141-2",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Discriminative model",
+   "Computer science",
+   "Feature (linguistics)"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7153199618",
   "title": "Optimal estimation of far-red sun-induced chlorophyll fluorescence from high altitude airborne observations",
   "authors": [
@@ -54,7 +119,7 @@
   "doi": "10.1016/j.rse.2026.115801",
   "pdf": null,
   "url": "https://doi.org/10.1016/j.rse.2026.115801",
-  "abstract": "Passive microwave sounders provide critical observations of atmospheric temperature and moisture for weather forecasting and climate applications. Recent advances in CubeSat-based microwave sounders offer the potential for much higher temporal sampling, but their retrieval performance relative to established operational systems need to be characterized. In this study, a unified multilayer perceptron (MLP) retrieval framework was developed to retrieve atmospheric temperature and water vapor mixing ratio profiles from Advanced Technology Microwave Sounder (ATMS) onboard NOAA-20 and SNPP, the NASA TROPICS (Time-Resolved Observations of Precipitation Structure and Storm Intensity with a Constellation of Small sats) mission, and the commercial Tomorrow.io Microwave Sounder (TMS) constellation. By applying a consistent MLP model trained with ERA5 data across all sensors, this work enables a controlled cross-sensor comparison independent of retrieval methodology. Results show that the MLP retrieval performs robustly across all sounders. ATMS provides the highest overall accuracy and strongest inter-platform consistency, while the CubeSat sounders, particularly TMS-2 through TMS-6, demonstrate strong internal consistency and competitive retrieval performance. For temperature retrievals, mean biases are within ±0.5 K over ocean and ±1 K over land, and RMSE differences between ATMS and TMS are about 0.2–0.3 K over ocean and 0.6–0.8 K over land. For water vapor mixing ratio, mean biases are within ±0.3 g/kg, and RMSE differences between ATMS and TMS are about 0.1–0.2 g/kg over ocean and 0.2–0.5 g/kg over land within 1000–700 hPa. Independent evaluation using radiosonde observations supports the conclusions from the ERA5-based intercomparison, with temperature RMSE differences of 0.4–1 K and water vapor RMSE differences of 0.3–0.5 g/kg between ATMS and CubeSat sounders. The MLP water vapor retrievals show a systematic dry bias compared with radiosonde measurements, partly inherited from the ERA5 training target, as similar dry biases are found in the ERA5–radiosonde comparison. Additional analyses show that the MLP model effectively accounts for limb-related effects in temperature retrievals and is robust to the choice of training period. Compared with the NOAA operational Microwave Integrated Retrieval System (MiRS), the MLP approach reduces RMSE by up to 0.7 K for temperature and 0.3 g/kg for water vapor. These results demonstrate that, using the proposed MLP retrieval method, CubeSat microwave sounders can achieve retrieval performance approaching that of traditional operational systems while providing substantially enhanced temporal sampling. The unified MLP framework offers a computationally efficient and consistent approach for atmospheric profile retrieval across heterogeneous microwave sounding systems.",
+  "abstract": "CubeSat microwave sounders offer increased temporal sampling of atmospheric temperature and moisture soundings, but their retrieval performance relative to operational microwave sounders requires evaluation. A unified multilayer perceptron (MLP) framework was developed to retrieve atmospheric temperature and water vapor mixing ratio from Advanced Technology Microwave Sounder (ATMS) onboard NOAA-20 and SNPP, NASA TROPICS, and Tomorrow.io Microwave Sounder (TMS) constellation, using sensor-specific models trained against ERA5. The two ATMS achieve highest overall accuracy and show the strongest inter-platform consistency, while the CubeSat sounders, particularly TMS-2 through TMS-6, demonstrate strong internal consistency and competitive retrieval performance. Relative to ERA5, temperature biases are within ±0.5 K over ocean and ± 1 K over land, and TMS-ATMS temperature RMSE differences are about 0.2–0.3 K over ocean and 0.6–0.8 K over land. Water vapor biases are within ±0.3 g/kg, and TMS-ATMS RMSE differences are about 0.1–0.2 g/kg over ocean and 0.2–0.5 g/kg over land within 1000–700 hPa. Evaluation against radiosonde supports the ERA5-based intercomparison, with temperature RMSE differences of 0.4–1 K and water vapor RMSE differences of 0.3–0.5 g/kg between ATMS and CubeSat sounders. The MLP moisture retrievals show a small systematic dry bias relative to radiosonde, which may be partly inherited from the ERA5 training target. A year-long evaluation against radiosondes (September 2024–August 2025) confirms the relative performance of ATMS and TMS-2, with TMS-2 – ATMS RMSE differences of 0.4–0.7 K for temperature and up to 0.4 g/kg for water vapor. Monthly evaluations reveal smaller temperature and normalized water vapor RMSE and TMS-2 – ATMS RMSE difference during June–August. Compared with the Microwave Integrated Retrieval System (MiRS), the MLP reduces RMSE (radiosonde-referenced) by up to 0.7 K for temperature and 0.3 g/kg for water vapor, with the larger improvement under cloudy conditions and largest under rainy conditions. Additional analyses were conducted to assess the physical consistency of MLP retrievals and agreement between radiances simulated from ERA5 and those observed by sounders. Resampling TMS-2 F-band footprints to ATMS V-band footprints reduces temperature layer-weighted RMSE by ~8.5%. These results show that, with the proposed MLP method, CubeSat microwave sounders can achieve retrieval performance approaching that of ATMS. The unified MLP framework offers a computationally efficient and consistent approach for atmospheric profile retrieval across heterogeneous microwave sounding systems.",
   "citation_count": 0,
   "concepts": [
    "Radiosonde",
@@ -130,122 +195,62 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7242643585",
-  "title": "GOAT: Group Orchestration and Authoring Tool for Dynamic Dance Ensembles",
+  "id": "openalex:W7242579337",
+  "title": "Causal Information Minimization for Robust Multi-View Clustering",
   "authors": [
-   "Yongwoo Lee",
-   "Sohyun Park",
-   "Seonguk Moon",
-   "Jungdam Won"
+   "Shanghui Deng",
+   "Xiao Zheng",
+   "Chang Tang",
+   "Yuanyuan Liu",
+   "Kun Sun",
+   "Jianhuan Zhuo",
+   "Jihong Zhang",
+   "Xinwang Liu"
   ],
-  "venue": "ACM Transactions on Graphics",
-  "venue_short": "TOG",
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
   "venue_type": "journal",
   "year": 2026,
   "date": "2026-12-04",
-  "doi": "10.1145/3872756",
+  "doi": "10.1109/tpami.2026.3760628",
   "pdf": null,
-  "url": "https://doi.org/10.1145/3872756",
-  "abstract": "Group dance is a performance genre featuring intricate formations, synchronized choreography, and seamless transitions. Despite advancements in generative AI for single-performer motions, authoring group dances remains time-consuming and labor-intensive due to a lack of specialized tools. We introduce GOAT (Group Orchestration and Authoring Tool for Dynamic Dance Ensembles), a system that streamlines group dance creation and modulation with intuitive interfaces for professional and amateur choreographers. GOAT enables efficient authoring of complex group dances and provides 2D and 3D visualizations, offering a practical alternative to existing workflows relying on recorded videos. Its effectiveness is demonstrated through examples with 5 to 40 performers and validated via a usability test showing an average authoring speedup of 2 times for a 20-performer group performance task. The source code is available at https://y0ngw00.github.io/goat/.",
-  "citation_count": 0,
-  "concepts": [
-   "Orchestration",
-   "Dance",
-   "Workflow"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242372494",
-  "title": "Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity",
-  "authors": [
-   "Jiawei Chen",
-   "Ítalo Moletto‐Lobos",
-   "Belen Franch",
-   "Stefano Mariani",
-   "Chiara Corbari"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": "10.1016/j.isprsjprs.2026.11.041",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.041",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Field (mathematics)",
-   "Mathematics",
-   "Ranking (information retrieval)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242529177",
-  "title": "Activation-based examples for explainability in semantic segmentation of SAR imagery",
-  "authors": [
-   "Janes Luc Sanne",
-   "Ronny Hänsch"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": "10.1016/j.isprsjprs.2026.11.019",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626005757/pdf",
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.019",
-  "abstract": "Explaining deep neural networks for dense prediction tasks in Earth observation remains challenging due to limited model faithfulness and weak spatial grounding of many existing explainability methods. This work proposes an activation-based, retrieval-driven explanation framework that explains predictions by retrieving reference regions that induce similar internal activations as a given query. The approach directly operates in the model’s feature space and does not rely on surrogate models or post-hoc approximations, yielding inherently model-faithful, example-based explanations. The framework is evaluated on semantic segmentation of synthetic aperture radar imagery using a U-Net architecture through qualitative inspection and quantitative experiments. Results demonstrate high correctness, robustness under input perturbations, and consistent behavior across network layers, with central layers exhibiting particularly stable and transferable representations. The proposed method provides an intuitive and adaptable tool for interpreting deep neural networks in Earth observation applications. The code is publicly available at https://github.com/JeanAnNess/ActivationExamples_SARSeg .",
-  "citation_count": 0,
+  "url": "https://doi.org/10.1109/tpami.2026.3760628",
+  "abstract": "Multi-view clustering (MVC) has long embraced the elegant paradigm of maximizing cross-view consistency to uncover the latent, intrinsic semantic structures of data. However, this uncritical reliance on consistency harbors a critical vulnerability, as models easily succumb to spurious consistency driven by view-shared redundancies (e.g., backgrounds or styles) and sample-level outliers, which act as confounding factors that severely distort the intrinsic clustering space. To address this fundamental flaw, we propose Causal Information Minimization for MVC, dubbed CIMMVC, a novel framework that tackles this challenge from the perspective of causal deconfounding. The proposed method achieves dual robustness through a synergistic two-level intervention mechanism. At the feature level, guided by the information-theoretic prior that spurious confounders exhibit lower complexity than core semantics, we introduce a rate-distortion bottleneck. This bottleneck explicitly restricts the information capacity to capture and causally mitigate systematic redundancies, thereby purifying the latent representations and forcing the model to focus on essential semantics. At the distribution level, traditional self-training clustering typically relies on forward KL divergence, whose mass-covering property tends to prioritize distribution coverage, making it sensitive to pseudo-label noise and ambiguous boundary samples. To overcome this limitation, we integrate an $\\alpha$-divergence alignment mechanism. By leveraging the intrinsic mode-seeking property of $\\alpha$-divergence, the mechanism safely suppresses erroneous pseudo-labels and ignores heavy-tailed noise, thereby ensuring highly stable optimization. Extensive experiments on multiple benchmark datasets demonstrate that by severing the backdoor paths of spurious consistency, CIMMVC achieves highly compact and semantically pure clustering partitions, establishing state-of-the-art performance.",
+  "citation_count": 1,
   "concepts": [
    "Computer science",
-   "Segmentation",
-   "Robustness (evolution)"
+   "Cluster analysis",
+   "Minification"
   ],
   "source": "openalex",
   "topics": [
-   "遥感",
    "计算机视觉",
    "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7154502741",
-  "title": "Image-to-Image Translation Framework Embedded with Rotation Symmetry Priors",
+  "id": "openalex:W7242612437",
+  "title": "Scalable Anchor Graph Clustering with Size-Constrained Assignments",
   "authors": [
-   "Feiyu Tan",
-   "Heran Yang",
-   "Qihong Duan",
-   "Kai Ye",
-   "Qi Xie",
-   "Deyu Meng"
+   "Mingyu Zhao",
+   "Feiping Nie",
+   "Xuelong Li"
   ],
   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
   "venue_short": "TPAMI",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-03",
-  "doi": "10.1109/tpami.2026.3760310",
+  "date": "2026-12-04",
+  "doi": "10.1109/tpami.2026.3760644",
   "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3760310",
-  "abstract": "Image-to-image translation (I2I) is a fundamental task in computer vision, focused on mapping an input image from a source domain to a corresponding image in a target domain while preserving domain-invariant features and adapting domain-specific attributes. Despite the remarkable success of deep learning-based I2I approaches, the lack of paired data and the unsupervised learning framework still hinder their effectiveness. In this work, we address the challenge by incorporating transformation symmetry priors into image-to-image translation networks. Specifically, we introduce rotation group equivariant convolutions to achieve a rotation equivariant I2I framework-a novel contribution, to the best of our knowledge, along this research direction. This design ensures the preservation of rotation symmetry, one of the most intrinsic and domain-invariant properties of natural and scientific images, throughout the network. Furthermore, we conduct a systematic study on image symmetry priors on real datasets and propose a novel transformation learnable equivariant convolution (TL-Conv) that adaptively learns transformation groups, enhancing symmetry preservation across diverse datasets. We also provide a theoretical analysis of the equivariance error of TL-Conv, proving that it maintains exact equivariance in continuous domains and providing a bound for the error in discrete cases. Through extensive experiments across a range of I2I tasks, we validate the effectiveness and superior performance of our approach, highlighting the potential of equivariant networks in enhancing generation quality and its broad applicability. Our code is available at https://github.com/tanfy929/Equivariant-I2I.",
-  "citation_count": 1,
+  "url": "https://doi.org/10.1109/tpami.2026.3760644",
+  "abstract": "Spectral clustering is powerful for capturing nonlinear structures but remains impractical for large datasets and offers no mechanism to control cluster sizes, often yielding highly skewed partitions. To address these limitations in a unified manner, we propose SAGC, a scalable anchor graph clustering framework that incorporates explicit cluster sizes directly into the clustering objective. This leads to a discrete assignment subproblem that is efficiently handled through an entropy-regularized optimal transport relaxation, enabling fast and stable Sinkhorn-based optimization while effectively achieving balanced cluster assignments. A sparsified anchor graph further compresses the affinity structure, reducing computational complexity to near-linear in the sample size. The resulting alternating optimization jointly updates indicator matrix, anchor-space embedding, and a global scaling factor, converging rapidly to high-quality cluster partitions. Extensive experiments on benchmark datasets demonstrate that SAGC consistently outperforms state-of-the-art balanced and anchor-based clustering methods in performance and size compliance, while maintaining competitive efficiency and strong robustness.",
+  "citation_count": 0,
   "concepts": [
-   "Equivariant map",
-   "Prior probability",
-   "Rotation (mathematics)"
+   "Computer science",
+   "Cluster analysis",
+   "Scalability"
   ],
   "source": "openalex",
   "topics": [
