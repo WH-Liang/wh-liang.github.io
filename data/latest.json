@@ -1,188 +1,96 @@
 [
  {
-  "id": "arxiv:2612.11516v1",
-  "title": "Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series",
+  "id": "arxiv:2612.13625v1",
+  "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
   "authors": [
-   "Jan Philipps",
-   "Barış Büyüktaş",
-   "Begüm Demir"
+   "Yunqi Zhou",
+   "Chengjie Jiang",
+   "Haowen Zheng",
+   "Xitian Wang",
+   "Shouzheng Xu",
+   "Zexing Long",
+   "Letian Shi",
+   "Xiaofeng Fan",
+   "Jiafeng Yan",
+   "Sihang Zhao",
+   "Chun Yuan",
+   "Jing Li"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.11516v1",
-  "url": "https://arxiv.org/abs/2612.11516v1",
-  "abstract": "Satellite Image Time Series (SITS) provide rich temporal information for a wide range of remote sensing (RS) applications. Although recent Geospatial Foundation Models (GFMs) have demonstrated strong representation learning capabilities through large-scale self-supervised pretraining, their adaptation to SITS remains challenging due to their limited capability to model temporal content. To address this challenge, in this letter, we introduce a novel backbone-agnostic adaptation framework that extends pretrained GFMs to semantic segmentation of SITS. The proposed framework combines a foundation model branch that uses a lightweight temporal adaptation module to extract transferable spatial and spectral features with a temporal modeling branch that captures long-range dependencies. The complementary features extracted by both branches are integrated through a learnable feature fusion module and jointly optimized during fine-tuning. Due to its modular design, the proposed framework can incorporate different pretrained GFMs that process single-date images or SITS. Extensive experiments on the PASTIS and Sen4AgriNet benchmark datasets using three state-of-the-art GFMs demonstrate that the proposed framework consistently improves segmentation performance across different pretrained backbones, while introducing additional computational overhead. The code of the proposed framework is publicly available at https://git.tu-berlin.de/rsim/gfm-rs.",
+  "pdf": "https://arxiv.org/pdf/2612.13625v1",
+  "url": "https://arxiv.org/abs/2612.13625v1",
+  "abstract": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only locating task-relevant regions, but also integrating them according to the intent of the question. Many existing approaches rely on early token pruning or post-hoc test-time refinement, potentially discarding useful evidence before reasoning or introducing additional visual exploration during inference. In this work, we present FOVIS, a new framework that enables native selective computation for ultra-high-resolution remote sensing imagery. Inspired by human foveal vision, FOVIS introduces Foveated Attention, which organizes visual tokens into 2D spatial chunks and focuses computation on a small set of task-relevant ones. At its core, Foveal Routing combines affinity-based scoring for query--chunk relevance estimation with intent-guided scoring to steer attention toward regions emphasized by the question. This gives the model an intrinsic mechanism to couple visual evidence grounding with reasoning. To better evaluate this capability, we introduce R$^3$-VQA, a reasoning-oriented visual question answering benchmark for ultra-high-resolution remote sensing, comprising 2K samples across 5 reasoning types. Built on Qwen3-VL-8B, FOVIS achieves the highest scores on three existing UHR remote sensing benchmarks and R$^3$-VQA, and improves the four-benchmark average by 18.7\\% relative to its base model, while maintaining competitive inference efficiency.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.11516v1",
+  "arxiv_id": "2612.13625v1",
   "source": "arxiv",
   "topics": [
    "遥感",
    "计算机视觉",
-   "机器学习"
+   "多模态"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.11413v1",
-  "title": "Automated Evaluation Framework for Training Remote Sensing Foundation Models",
+  "id": "arxiv:2612.13604v1",
+  "title": "High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings",
   "authors": [
-   "Shivangi Sarkar",
-   "Heidys Cabrera",
-   "Charith Wickrema",
-   "Eliza Mace",
-   "Nicole Lape",
-   "Sravya Kotamraju",
-   "Eric Hughes",
-   "Guido Zarrella"
+   "Jimin Hwang",
+   "Hunsoo Song"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.11413v1",
-  "url": "https://arxiv.org/abs/2612.11413v1",
-  "abstract": "Large-scale remote sensing (RS) foundation model training can consume substantial computational resources before model failures or limits on downstream utility become apparent. We present an in-training evaluation framework that provides periodic checkpoint-level visibility into model behavior throughout training. The framework evaluates intermediate checkpoints, monitors optimization and validation trends across independently seeded runs, and assists with the identification of unstable training behavior. The evaluation pipeline measures representation quality on remote sensing downstream tasks before completion of a full training run. The pipeline features object detection, semantic segmentation, image classification, and reconstruction, including datasets from GEO-Bench, as well as DIOR-R and fMoW. We apply the framework to Vision Transformer models ranging from ViT-B through ViT-G, and to training configurations informed by compute-scaling principles. By coupling training diagnostics with recurring downstream evaluation, the framework helps distinguish promising training configurations from runs that warrant early investigation. This capability supports more informed and efficient comparison of model architectures, token budgets, and dataset choices under data and compute constraints. The proposed approach provides a reusable evaluation capability for improving the reliability, observability, and resource efficiency of remote sensing foundation model development.",
+  "pdf": "https://arxiv.org/pdf/2612.13604v1",
+  "url": "https://arxiv.org/abs/2612.13604v1",
+  "abstract": "Widely available global elevation products such as Copernicus DEM GLO-30 provide broad coverage, but often retain digital surface model (DSM)-like biases over vegetation and built structures, limiting their use as bare-earth digital terrain models (DTMs). This study tests whether geospatial foundation model embeddings can serve as transferable auxiliary context for refining such products, and whether their utility depends on fusion design. Using released AlphaEarth embeddings as the evaluated foundation model representation, we formulate GLO-30-to-terrain refinement as residual learning across 113 areas of interest in the conterminous United States, with a 10 m bare-earth DTM from the U.S. Geological Survey 3D Elevation Program (3DEP) as reference. We compare AlphaEarth with conventional Sentinel-1/2 composites under an AOI-level random split and a Leave-One-Ecoregion-Out (LOEO) geographic transfer protocol, using three matched fusion designs: naive early concatenation, dual-branch bottleneck concatenation, and DualBranch-FiLM, a DEM-centric feature-wise linear modulation architecture that conditions the elevation pathway with auxiliary features. Under DualBranch-FiLM, AlphaEarth reduces random-split RMSE from 2.35 m with Sentinel-1/2 to 1.95 m and lowers LOEO macro-averaged RMSE from 3.14 m to 2.61 m. The same configuration also yields the lowest terrain-derivative errors, indicating that elevation improvements are accompanied by better topographic fidelity. Stratified analyses show that improvements are concentrated in dense-canopy, impervious, and steep-slope regimes, where DSM-like biases are expected to be strongest. These results suggest that AlphaEarth embeddings can support scalable DSM-to-DTM refinement when integrated through a DEM-centric modulation architecture; whether similar benefits extend to other foundation model embeddings remains to be tested.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV",
-   "cs.AI"
+   "cs.CV"
   ],
-  "arxiv_id": "2612.11413v1",
+  "arxiv_id": "2612.13604v1",
   "source": "arxiv",
   "topics": [
    "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.11389v1",
-  "title": "Just Point Transformers",
-  "authors": [
-   "Peng-Shuai Wang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-07",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.11389v1",
-  "url": "https://arxiv.org/abs/2612.11389v1",
-  "abstract": "Point cloud Transformers achieve strong performance but often rely on specialized spatial data structures, sparse convolutions, and multiscale backbones. We present Just Point Transformers (JPT), a flat Transformer backbone with fixed spatial resolution and channel width, built from standard attention and tensor operations. We aggregate local geometry with progressive patch projections and use cross-attention to reduce the number of tokens processed by the Transformer. A single z-order serialization supports both patch projection and attention, while axial 3D rotary positional encoding captures relative geometry without sparse convolutions. We evaluate JPT on indoor and outdoor benchmarks for semantic segmentation, instance segmentation, and object detection. JPT achieves state-of-the-art segmentation performance on larger datasets with tens of thousands of training samples, including Waymo, nuScenes, and Structured3D. It remains competitive on smaller datasets with around 1k training samples, such as ScanNet and ScanNet200. These results demonstrate that a simple 3D Transformer can deliver strong performance across diverse point cloud understanding tasks. Our code and models are available at https://github.com/octree-nn/jpt.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.GR"
-  ],
-  "arxiv_id": "2612.11389v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
    "机器学习",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.11327v1",
-  "title": "Pretrained Vision Transformers for Wood Microscopy via Masked Siamese Networks",
+  "id": "arxiv:2612.13387v1",
+  "title": "CLIC: Closed-Loop Iterative Communications for Split Inference",
   "authors": [
-   "Ryuji Yamaguchi",
-   "Miyuki Matsuo-Ueda",
-   "Suyako Tazuru",
-   "Shuoye Chen"
+   "Reachna Kim",
+   "Amira Dhaouadi",
+   "C{é}dric Adjih",
+   "Pengwenlong Gu",
+   "Nadjib Achir"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.11327v1",
-  "url": "https://arxiv.org/abs/2612.11327v1",
-  "abstract": "Identifying species directly from timber helps verify species declarations in international trade and supports legitimate trade. Yet no dedicated foundation model has been publicly available for light micrographs of wood. Using Masked Siamese Networks (MSN) on approximately 100,000 micrographs, we pretrained a Vision Transformer (ViT-S/16) from scratch (MSN-W) and continued pretraining its ImageNet-pretrained counterpart (MSN-G) to obtain MSN-GW. With all encoders frozen, we compared representations from both models, five general-purpose ViT-S/16 vision foundation models (MoCo v3, MAE, iBOT, MSN-G, DINOv3), and larger encoders (ViT-B/16, ViT-L/16). On XDD_015 (Kyoto University's Xylarium Digital Database), Extreme Low-Shot linear probing used one transverse micrograph per reference tree to classify micrographs from held-out trees of the same taxa. With one reference tree per taxon (73 species-level taxa), MSN-GW achieved 42.26% Top-1 and 84.88% Top-5 Balanced Accuracy. Across sizes, MSN-G ViT-L/16 led general-purpose encoders on both metrics (39.92%, 77.14%). At each shot count (1, 2, 5), MSN-GW led all 20 encoder variants in mean Top-5 Balanced Accuracy. We designed a cross-magnification specimen retrieval task for ArchiWood's Anatomy collection (one correct match among 110 candidate specimens). Six ordered query-gallery magnification pairs (40x, 100x, 200x) per plane (transverse, radial, tangential) yielded 18 equally weighted configurations. MSN-W led all encoders (30.54% Top-1 Accuracy, 54.95% Top-5 Accuracy), exceeding the best general-purpose scores by 14.63 and 20.51 percentage points, respectively. These results suggest wood-specific pretraining benefits both downstream tasks. On Hugging Face, we release the first publicly available weights for vision backbones pretrained on light micrographs of wood via self-supervised learning. https://huggingface.co/mantis-ryuji/woodmicrossl",
+  "pdf": "https://arxiv.org/pdf/2612.13387v1",
+  "url": "https://arxiv.org/abs/2612.13387v1",
+  "abstract": "Split computing divides a neural network model between an edge device and a server, enabling distributed inference using intermediate activations. However, when bandwidth is limited, transmitting the whole feature representation becomes a bottleneck. To address this issue, we propose CLIC, a closed-loop iterative communication framework in which the server progressively requests parts of the representation instead of receiving the complete representation in a single transmission. After each round, the server completes the partially received representation, feeds it to a task model, and decides whether to request additional information or terminate the transmission. This iterative loop (selection, completion, and stopping) is controlled by the server using only the information it has received. CLIC is generic and modular: its components are trained by supervised learning, with training-free alternatives, and do not require end-toend reinforcement learning. We illustrate and analyze its performance on semantic segmentation, showing that CLIC reduces communication costs while preserving most of the task performance of complete transmission. We also study feature compression to further reduce the payload of transmitted representations by an additional factor of 20 to 40. Finally, we demonstrate CLIC in another scenario where vision features are fed as input to a large language model (LLM).",
   "citation_count": 0,
   "concepts": [
-   "cs.LG",
-   "cs.CV"
+   "cs.NI"
   ],
-  "arxiv_id": "2612.11327v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.11273v1",
-  "title": "MVC-EM: Adapting Semantic Segmentation for Multi-View Consistency via LiDAR Geometry and Cross-View Self-Training",
-  "authors": [
-   "Zhijin Cao",
-   "Wenrui Ding",
-   "Zifei Zhang",
-   "Linman Wang",
-   "Guoyuan Li",
-   "Jiarong Lin"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-07",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.11273v1",
-  "url": "https://arxiv.org/abs/2612.11273v1",
-  "abstract": "Vision foundation models such as the DINO series are primarily trained on large-scale 2D image datasets (e.g., ImageNet-1K, LVD-142M). Their feature representations lack explicit 3D geometric constraints, which hinders consistent semantic predictions of the same physical object across viewpoints and limits their applicability to 3D scene perception. To address this limitation, we propose MVC-EM, a self-supervised adaptation framework based on vision-LiDAR fusion. The proposed method formulates multi-view scene adaptation as an Expectation-Maximization (EM) process. By jointly updating 3D semantic votes and 2D pseudo-labels, it alternately optimizes scene semantic estimates and model parameters to improve the consistency and accuracy of cross-view segmentation in the absence of manual annotations. Experiments on ScanNet show that MVC-EM reduces the mean cross-view projection errors by 11.1%, and improves the 2D semantic segmentation mIoU from 61.9% to 64.3%. Qualitative results on real-world data captured with FAST-LIVO further demonstrate enhanced consistency of semantic predictions for the same physical object across different viewpoints.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.11273v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.11157v1",
-  "title": "FuseBack: Fusion-to-Encoder Feedback for RGB-IR Object Detection",
-  "authors": [
-   "Xianhui Liu",
-   "Kunyu Peng",
-   "Siqi Jiang",
-   "Qingzhuo Wang",
-   "Hanli Wang",
-   "Rui Feng"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-07",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.11157v1",
-  "url": "https://arxiv.org/abs/2612.11157v1",
-  "abstract": "RGB-infrared (RGB-IR) object detection enables robust perception under adverse illumination by leveraging the complementary properties of visible and thermal imagery. However, existing methods largely follow one-way feed-forward pipelines, in which fused multimodal semantics are used only for downstream detection and never refine the upstream modality-specific representations. Degraded features therefore persist uncorrected and carry spectral noise and background clutter into fusion as cross-modal interference. We propose FuseBack, a feedback-driven framework that establishes an explicit fusion-to-encoder feedback path: the fused semantics obtained at one pyramid level are fed back as a top-down corrective signal that guides modality-specific feature extraction at the next level, within a single forward pass. A Spectro-Semantic Purifier (SSP) suppresses spectral noise and background clutter before fusion, and a Modality-Decoupled Fusion Feedback (MDFF) module fuses decoupled shared and specific representations and routes the fused consensus back to recalibrate the modality-specific encoders. To stress-test fusion on tiny targets, we further introduce UAV2UAV, the first large-scale geometrically aligned RGB-IR air-to-air benchmark for multi-rotor UAV detection, with 11,203 aligned pairs spanning day-night conditions and every target under 5% of the image area. FuseBack achieves state-of-the-art results on LLVIP and UAV2UAV and the best mAP@50 on FLIR, generalizes to one-stage, two-stage, and transformer-based detectors, and measurably raises the target-to-background distinctiveness of the features it refines.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.11157v1",
+  "arxiv_id": "2612.13387v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -192,29 +100,60 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.11081v1",
-  "title": "SHARD: Sub-Transformer Harnessing for Adaptive Resource-Aware Deployment",
+  "id": "arxiv:2612.13333v1",
+  "title": "Exposure-Conditioned Depth-Free Space-Variant Defocus Augmentation for Single Domain-Generalized Detection",
   "authors": [
-   "Sudaksh Kalra",
-   "Rob Bieman",
-   "Dolly Sapra"
+   "Linh Trinh",
+   "Siegfried Mercelis",
+   "Ali Anwar"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.11081v1",
-  "url": "https://arxiv.org/abs/2612.11081v1",
-  "abstract": "Edge AI systems must deliver on-device inference under strict latency, energy, and memory constraints while adapting to dynamically varying resource budgets at runtime. Vision Transformers (ViTs) achieve state-of-the-art accuracy, but their fixed compute and memory demands hinder edge deployment. We propose SHARD, a sub-transformer harnessing framework that converts a pretrained ViT into a hierarchy of nested sub-transformers for resource-aware adaptive inference. SHARD introduces Head-Aware Sharding, which preserves all attention heads while proportionally scaling their embedding subspaces, maximizing parameter sharing without accuracy degradation. A complementary Delta Runtime Manager enables low-overhead transitions between configurations via incremental parameter loading. On NVIDIA Jetson Orin, SHARD achieves up to 2x faster inference and 65% lower energy per inference than existing approaches, while achieving a more favorable accuracy-FLOPs Pareto frontier.",
+  "pdf": "https://arxiv.org/pdf/2612.13333v1",
+  "url": "https://arxiv.org/abs/2612.13333v1",
+  "abstract": "Single-source domain generalization for object detection (S-DGOD) assumes only a single source domain available for training and therefore relies heavily on data augmentation to diversify the training distribution and generalize to unseen shifts. Existing methods effectively diversify source images by modifying individual appearance factors, but they generally treat these factors as independent post-processing effects. This can be limiting because visual variations in real images may be jointly determined by interacting camera processes rather than generated in isolation. In this study, we address this gap by proposing a forward imaging-based augmentation framework that generates source variations through coupled optical, sensor, and rendering stages. Specifically, we introduce depth-free space-variant defocus (DFSVD) to model spatially varying optical integration as exposure without requiring depth information. The resulting exposure is then passed to the exposure-conditioned sensor model that samples Poisson--Gaussian noise conditionally, followed by an ISP that maps the augmented signal back to image space. By varying acquisition conditions, the proposed framework produces capture-consistent augmentations that expand the effective source distribution. Extensive experiments on three common DGOD benchmarks show that our method consistently improves out-of-domain robustness, highlighting the sustainability of the augmentation paradigm for DGOD.",
   "citation_count": 0,
   "concepts": [
-   "cs.LG",
-   "cs.AI",
    "cs.CV"
   ],
-  "arxiv_id": "2612.11081v1",
+  "arxiv_id": "2612.13333v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.13078v1",
+  "title": "BiggerGeoSound: Scaling and Rethinking Bioacoustic Cross-View Geo-Localization",
+  "authors": [
+   "Robin-Nico Kampa",
+   "Fabian Deuser",
+   "Konrad Habel",
+   "Anna Bößendörfer",
+   "Tobias Hallmen",
+   "Norbert Oswald"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-08",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.13078v1",
+  "url": "https://arxiv.org/abs/2612.13078v1",
+  "abstract": "Sound carries rich geographic information - acoustic patterns correlate with environments, making audio a natural cue for geo-localization. While this task may never be solved at high precision, deep learning approaches enable soundscape mapping for urban planning, noise monitoring, and biodiversity assessment. To advance sound-driven cross-view geo-localization and soundscape mapping, especially for biodiversity assessment, we introduce the BiggerGeoSound dataset, new continent-aware metrics, and our Spectrum4Geo approach. BiggerGeoSound comprises over 1.47 million recordings totaling more than 14,000 hours of audio, with an emphasis on animal vocalizations drawn from over 1.28 million observations. Our continent-aware metrics reveal continent-level bias in the model's retrieval behavior. This matters for sound-driven geo-localization, where such bias can be amplified by the task's high uncertainty. Spectrum4Geo avoids textual metadata and modality-specific branches by using a shared-weight Vision Transformer trained with contrastive learning to align mel-spectrograms and overhead imagery. Its spectrogram chunking strategy supports variable-length audio in training and evaluation, with the largest retrieval gains on long recordings. Spectrum4Geo achieves state-of-the-art retrieval on GeoSound without metadata and even surpasses metadata-based approaches on SoundingEarth. Altogether, our contributions form a continent-aware framework for sound-driven cross-view geo-localization and large-scale soundscape mapping. We demonstrate its soundscape mapping potential, including a showcase distinguishing acoustically similar sister species, while the metrics provide new insights into geographic bias. Our code, model weights and dataset metadata are publicly available at https://github.com/Strolchii/Spectrum4Geo.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.SD",
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.13078v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -223,34 +162,98 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.11056v1",
-  "title": "GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning",
+  "id": "arxiv:2612.13074v1",
+  "title": "Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror",
   "authors": [
-   "Jinqi Zhang",
-   "Di Zhuang",
-   "Shengren Wang",
-   "Lamei Zhang",
-   "Bin Zou"
+   "Chathushka Ranasinghe",
+   "Charith Premachandra",
+   "U-Xuan Tan"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.11056v1",
-  "url": "https://arxiv.org/abs/2612.11056v1",
-  "abstract": "Synthetic aperture radar (SAR) enables all-weather and day-and-night Earth observation. However, existing SAR change detection (CD) datasets generally lack semantic descriptions, while current change captioning (CC) benchmarks predominantly rely on optical imagery. To address this gap, we construct GloSAR-CDC, a global-scale benchmark for joint SAR CD and CC, comprising 10,898 bitemporal Sentinel-1 image pairs, 54,490 English change captions, and corresponding pixel-level change masks. The dataset covers approximately 78 countries, 334 change scenarios, and six change categories. Furthermore, we propose SARCDC-Net, a unified framework for joint SAR CD and CC. Specifically, its Differential-Amplifier Bidirectional Attention Module (DABAM) integrates frequency-domain change enhancement, differential-amplifier circuit modulation, and bidirectional differential attention to suppress imaging-induced pseudo-changes while preserving genuine surface changes. In addition, its Bidirectional Spatial-Semantic Interaction (BSSI) module enables bidirectional information exchange between the two tasks: spatial change information guides caption generation, while language-derived semantic prototypes refine pixel-level visual representations. Extensive experiments on GloSAR-CDC demonstrate that SARCDC-Net achieves an IoU of 70.83\\% for CD and a CIDEr-D score of 157.17 for CC. These results demonstrate the effectiveness of the proposed framework and the potential of GloSAR-CDC to advance joint change localization and semantic understanding in SAR imagery. The source code and dataset are publicly available at: https://github.com/hitjiao/GloSAR-CDC.",
+  "pdf": "https://arxiv.org/pdf/2612.13074v1",
+  "url": "https://arxiv.org/abs/2612.13074v1",
+  "abstract": "Bio-inspired event cameras offer unique sensing characteristics compared to traditional frame-based cameras, including asynchronous pixel-level sensing, sparse event representation, low latency, and high dynamic range. Among various perception tasks, detecting distant moving objects, such as drones, using a fast steering mirror (FSM) is an emerging research direction. FSM-based optical steering systems offer advantages such as high angular resolution, low jitter, and fast step response, enabling accurate target observation. However, FSM mirror motion with a stationary event camera is equivalent to the ego-motion of a virtual camera. This apparent motion generates events from both static background and independently moving objects. Existing ego-motion compensation methods are mainly based on optimization, which can be computationally expensive, or on sensor-aided approaches such as IMU measurements, which do not exploit the advantages of FSM-based optical steering. In this paper, we propose a real-time FSM-event pipeline for ego-motion compensation and moving object detection under active optical steering. Specifically, we design a nonlinear event warping function for a dual-axis tip-tilt FSM that removes ego-motion from the asynchronous event stream using measured FSM rotation angles. Moving objects are then segmented from the warped events via dynamic thresholding, and clustering. Experimental results on indoor FSM sequences demonstrate that the proposed method achieves pixel-event density and IWE variance comparable to event-only optimization-based methods under different FSM motion, while requiring substantially lower computation and supporting real-time operation. The compensated pipeline also improves moving object detection relative to using uncompensated events, with over 90% fewer background events wrongly classified as moving at higher FSM speeds on our sequences.",
   "citation_count": 0,
   "concepts": [
-   "eess.IV"
+   "cs.CV",
+   "cs.RO",
+   "eess.SY"
   ],
-  "arxiv_id": "2612.11056v1",
+  "arxiv_id": "2612.13074v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.13028v1",
+  "title": "PinMix: Image-Guided Coordinate-based Fusion of Geospatial Foundation Representations",
+  "authors": [
+   "Yuru Jia",
+   "Valerio Marsocci",
+   "Maarten Vergauwen",
+   "Andrea Nascetti"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-08",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.13028v1",
+  "url": "https://arxiv.org/abs/2612.13028v1",
+  "abstract": "Pretrained geospatial representations are increasingly accessible, whether extracted from foundation models or distributed as precomputed Earth embeddings. Developed from diverse observations and learning objectives, these representations offer different views of the same landscape. Combining them offers an opportunity to bring together information that no single representation captures equally well, but how to best harness their distinct strengths for downstream tasks remains an open question. We introduce PinMix, a lightweight coordinate-based framework that approaches the fusion of complementary representations as an image-guided readout at each queried location. Guided by fine-grained spatial cues and pretrained feature context, PinMix jointly attends to nearby tokens across heterogeneous representations, learning both where to read and which sources to draw from at queried locations. Across seven dense-prediction benchmarks, PinMix consistently improves over individual representations and outperforms established fusion methods. In particular, it improves crop-mapping mIoU on PASTIS-HD by 17.3% and reduces canopy-height MAE on Open-Canopy-Small by 15.2% relative to feature concatenation, with approximately 0.26 M trainable parameters. Beyond these benchmarks, we extend this fusion to change detection without requiring paired pre- and post-event high-resolution imagery, and demonstrate strong generalization to unseen events. Together, these findings indicate that the proposed lightweight fusion can make effective use of the growing ecosystem of pretrained geospatial representations, unlocking their combined value across diverse tasks and observation settings. Code is available at https://github.com/yurujaja/pinmix.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.13028v1",
   "source": "arxiv",
   "topics": [
    "遥感",
    "计算机视觉",
-   "多模态"
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.12912v1",
+  "title": "VGGT-$Δ$: 3D Change Detection Made Easy",
+  "authors": [
+   "Elías Masquil",
+   "Roger Marí",
+   "Luca Savant Aira",
+   "Thibaud Ehret",
+   "Nicolás Violante",
+   "Pablo Musé",
+   "Gabriele Facciolo"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-08",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.12912v1",
+  "url": "https://arxiv.org/abs/2612.12912v1",
+  "abstract": "We introduce the VGGT-$Δ$ model, a simple yet effective method for detecting changes between two unposed RGB images. VGGT-$Δ$ achieves state-of-the-art performance across change-detection benchmarks and localizes the detected changes in both 2D and 3D. We leverage the geometry and visual representations from a frozen foundation model, and train lightweight feature adapters to transform single-image and joint pair features into a change-detection representation. We further improve this representation by incorporating explicit geometry-aligned feature differences and additional scalar cues that capture geometric and feature consistency. A trainable Dense Prediction Transformer (DPT) decoder combines these signals to predict change masks for both views. Our model is trained using only change-mask supervision from entirely synthetic datasets: KC-3D and a novel dataset we introduce, KC-3D-Hard, covering object removal, movement, replacement, and hinged-door motion. VGGT-$Δ$ surpasses the previous state-of-the-art, SceneDiff, across pairwise and multi-view benchmarks. It achieves 86.4 AP50 on RC-3D (+21.1 points), 49.3%/38.3% foreground IoU on SceneDiff's varied/kitchen subsets (+10.2/+17.5 points), and 49.9% mean-image IoU on PASLCD (+2.6 points). Code, model checkpoints, and the KC-3D-Hard dataset will be available at https://centreborelli.github.io/vggt-delta",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.12912v1",
+  "source": "arxiv",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  }
