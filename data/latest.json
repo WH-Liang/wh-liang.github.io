@@ -1,204 +1,217 @@
 [
  {
-  "id": "openalex:W7249507268",
-  "title": "Editorial Board",
-  "authors": [],
+  "id": "openalex:W7250275598",
+  "title": "Insights from SIF-MIP Phase 2: Diagnosing solar-induced fluorescence biases in terrestrial biosphere models",
+  "authors": [
+   "Haoran Liu",
+   "Min Chen",
+   "Rong Li",
+   "Camille Abadie",
+   "Cédric Bacour",
+   "D. R. Bowling",
+   "Natalie Douglas",
+   "Dalei Hao",
+   "Jennifer Johnson",
+   "Tomomichi Kato",
+   "Troy S. Magney",
+   "Fabienne Maignan",
+   "Tatsuya Miyauchi",
+   "Catherine Morfopoulos",
+   "Alexander Norton",
+   "Zoe Pierrat",
+   "Tristan L. Quaife",
+   "Mingjie Shi",
+   "Zengjing Song",
+   "Bob Su",
+   "Yun Wang",
+   "Mousong Wu",
+   "Xi Yang",
+   "Yelu Zeng",
+   "Yijian Zeng",
+   "Yongguang Zhang",
+   "Huajie Zhu",
+   "N. Parazoo"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1016/j.rse.2026.115809",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115809",
+  "abstract": "Solar-induced chlorophyll fluorescence (SIF) is widely used to inform the biophysics and ecophysiology of photosynthetic light reactions, but its canopy-scale signal integrates both leaf-scale fluorescence yield and canopy radiative-transfer processes. SIF simulated by terrestrial biosphere models (TBMs) diverges widely among models and from observations, yet whether these errors arise mainly from leaf-level representation or from canopy upscaling remains unresolved. Under the SIF Model Intercomparison Project (SIF-MIP) Phase 2, we benchmark nine baseline models against tower-based SIF at three evergreen needleleaf forest sites in North America. We decompose simulated SIF biases into absorbed photosynthetically active radiation (APAR) and fluorescence light-use efficiency (LUEf = SIF/APAR). At US-NR1, where leaf-level yield measurements are available, we further separate LUEf into leaf fluorescence yield (ΦF) and an effective canopy upscaling factor (ε). Across the three sites, the LUEf bias magnitude (mean absolute logarithmic bias 0.66) exceeded that of APAR (0.30). At US-NR1, the ε bias magnitude (0.55) exceeded that of ΦF (0.28). Since ε also reflects how ΦF is aggregated within the canopy and how well the leaf-level measurements represent the canopy, this result is therefore diagnostic. Because the SIF bias is largely shared across models rather than random, multi-model ensemble averaging does not substantially reduce it. Separate calibration case studies with BEPS and ORCHIDEE reduce the mean absolute normalized SIF bias across sites, but the gains depend on the model, site, and variable. These results indicate that using simulated SIF to infer leaf-level light-reaction physiology or terrestrial photosynthesis requires careful evaluation of how TBMs scale fluorescence from the leaf to the canopy. Future intercomparisons should therefore prioritize controlled experiments with common canopy-structure inputs and harmonized SIF and APAR conventions.",
+  "citation_count": 0,
+  "concepts": [
+   "Biosphere",
+   "Chlorophyll fluorescence",
+   "Canopy"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250199693",
+  "title": "UAV detection of complex interference using infrared DoFP imagery with Polar-Extract Attention Networks",
+  "authors": [
+   "乔新博 Qiao Xinbo",
+   "Weifeng Wang",
+   "Yongqiang Zhao",
+   "Nashwa El-Bendary",
+   "Mohamed Reda"
+  ],
   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
   "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-09",
-  "doi": "10.1016/s0924-2716(26)00618-0",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006180/pdf",
-  "url": "https://doi.org/10.1016/s0924-2716(26)00618-0",
+  "date": "2026-12-10",
+  "doi": "10.1016/j.isprsjprs.2026.11.044",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.044",
   "abstract": null,
   "citation_count": 0,
-  "concepts": [],
+  "concepts": [
+   "Computer science",
+   "Polarization (electrochemistry)",
+   "Artificial intelligence"
+  ],
   "source": "openalex",
-  "topics": [],
+  "topics": [
+   "计算机视觉"
+  ],
   "is_own": false
  },
  {
-  "id": "openalex:W7249418013",
-  "title": "Mitigating spatial non-stationarity in crop yield modeling: a process-based regionalization framework using multi-source geospatial data",
+  "id": "openalex:W7250202849",
+  "title": "An enhanced waveform decomposition method for small-footprint LiDAR based on feature modeling",
   "authors": [
-   "Dehao Zhao",
-   "Jiaxiang Li",
-   "Xiaoliang Lu",
-   "Juan Han"
+   "Hui Shao",
+   "Linlin Deng",
+   "Hui Dai",
+   "Yuwei Chen",
+   "Cheng Wang",
+   "Changhui Jiang",
+   "Manman Wang",
+   "Tao Hong",
+   "Xiao Yu"
   ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-09",
-  "doi": "10.1080/15481603.2026.2773160",
+  "date": "2026-12-10",
+  "doi": "10.1016/j.isprsjprs.2026.11.050",
   "pdf": null,
-  "url": "https://doi.org/10.1080/15481603.2026.2773160",
-  "abstract": "Large-scale crop yield estimation is often constrained by spatial non-stationarity. To capture regional differences in crop–environment response relationships, this study developed a process-based regionalization framework using county-level data from 14 major winter wheat-producing provinces in China during 2008–2018. Conventional, geographic, attribute-based, and process-based regionalization were compared against a global-model baseline using four learners and four feature sets, with predictive performance evaluated through year-by-year forward validation for 2014–2018. Both feature expansion and regionalized modeling improved prediction, with the advantages of process-based regionalization most pronounced under low-dimensional feature conditions. Relative to the global model, process-based regionalization achieved the largest reduction in root mean square error (RMSE) in all 16 learner–feature-set combinations and the lowest residual spatial autocorrelation in 15 combinations. When predictions were pooled across the four learners, RMSE decreased by 17.4%, 13.5%, 8.9%, and 4.6% under the climate, climate–vegetation, climate–vegetation–soil, and full feature sets, respectively. For predictions pooled across the four learners, process-based regionalization with the full feature set achieved the highest accuracy, with an R² of 0.845 and an RMSE of 625.2 kg ha⁻¹. In contrast, attribute-based regionalization produced the greatest between-region differences in attribute space but the weakest predictive gains, indicating that attribute homogeneity does not equate to process homogeneity. Using four process-based regions derived from random forest and climate features as a representative case, interpretability analysis revealed regional differences in the timing and direction of climate contributions, including negative contributions of grain-filling temperature and heading-stage precipitation, and generally positive contributions of overwintering temperature. These findings indicate that process-based regionalization helps mitigate spatial non-stationarity in large-scale yield modeling, offers a promising approach for regions lacking high-quality auxiliary data, and provides a basis for regional climate risk analysis and adaptation management.",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.050",
+  "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "Geospatial analysis",
-   "Mean squared error",
-   "Spatial analysis"
-  ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7249431922",
-  "title": "OI-EnFusion: an optimal interpolation-based framework for enhancing spatiotemporal resolution of land surface temperature",
-  "authors": [
-   "Qiancheng Wei",
-   "Xiujuan Li",
-   "Yuanliang Cheng",
-   "Lei Lei",
-   "Xingxing Zhang",
-   "Li Ni",
-   "Zhaoliang LI",
-   "Hua Wu"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-09",
-  "doi": "10.1080/15481603.2026.2768584",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2768584?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2768584",
-  "abstract": "Land surface temperature (LST) with fine spatial and temporal resolution is essential for environmental and ecological applications. However, existing LST products are constrained by the trade-off between spatial detail and temporal frequency. Spatial downscaling and spatiotemporal fusion provide two complementary pathways for alleviating this limitation, but their estimates exhibit distinct and spatially varying errors because they rely on different information sources and assumptions. Existing hybrid methods generally combine these estimates through empirical, multilevel, or iteratively optimized weighting schemes, without explicitly representing their spatial error dependence. To address this limitation, we propose an optimal interpolation–based ensemble framework, termed OI-EnFusion, which treats the LST estimates derived from spatial downscaling and spatiotemporal fusion as two candidate fields and combines them through pixel-level weights determined from their spatial error co-correlation. This error-driven formulation provides a statistically interpretable mechanism for integrating complementary spatial and temporal information. OI-EnFusion was evaluated in six study areas in northern and southern China using both real and simulated coarse-resolution LST data. Compared with representative downscaling, spatiotemporal fusion, hybrid, and weighting-based methods, OI-EnFusion improved upon the two candidate estimates under real satellite observations and showed more consistent advantages over the comparison methods in the controlled simulation experiments. In the simulated-data experiments, OI-EnFusion achieved a mean root mean square error (RMSE) of 0.957 K, representing reductions of 26.4% and 32.1% relative to Random Forests (RF) and the Spatial and Temporal Adaptive Reflectance Fusion Model (STARFM), respectively, and slightly outperforming the equal-weight baseline (0.967 K). OI-EnFusion also maintained competitive performance across different land-cover types and showed relatively low sensitivity to base-date selection, with RMSE values of 0.94–1.23 K, Pearson correlation coefficient (R) values of 0.92–0.95, and structural similarity index (SSIM) values of 0.79–0.86 across the six base dates. These results demonstrate that incorporating spatial error relationships into the integration of spatial downscaling and spatiotemporal fusion estimates can improve pixel-level fusion and provide an effective approach for fine-resolution LST reconstruction.",
-  "citation_count": 0,
-  "concepts": [
-   "Weighting",
-   "Downscaling",
-   "Remote sensing"
+   "Waveform",
+   "Initialization",
+   "Robustness (evolution)"
   ],
   "source": "openalex",
   "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.15425v1",
-  "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
-  "authors": [
-   "Alaa Daoud",
-   "Hiba Alqasir",
-   "Corentin Bunel",
-   "Maxime Gueriau"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-09",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.15425v1",
-  "url": "https://arxiv.org/abs/2612.15425v1",
-  "abstract": "Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box proposals, necessitating filtering techniques to optimize classical metrics such as precision and recall. Traditional methods utilize Non-Maximum Suppression (NMS) to filter out the less accurate proposals, while others such as Weighted Boxes Fusion (WBF), employ static confidence-weighted averaging to fuse bounding boxes of certain similarity. This work introduces an adaptive multi-agent framework for bounding-box fusion that reformulates the fusion process as a decentralized coordination problem. Within the proposed framework, each bounding box is represented by an autonomous agent that interacts with neighbouring agents through configurable coordination mechanisms. The framework supports multiple interaction models, including decentralized weighted fusion, auction-based competition, adaptive multi-round negotiation, and incremental fusion, providing a unified environment for investigating different coordination behaviours. The framework is evaluated on the COCO validation benchmark using twenty-one heterogeneous object detector outputs and the standard COCO evaluation protocol. Experimental results show that the decentralized implementation reproduces the performance of the original WBF algorithm while enabling alternative coordination strategies with different precision-recall and computational trade-offs. Additional experiments analyse the influence of cooperation, negotiation parameters, execution time, and statistical stability through bootstrap evaluation. This work demonstrates the feasibility of applying Multi-Agent Systems to bounding-box fusion and provides a modular, reproducible experimental framework for studying decentralized coordination mechanisms in object detection.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.MA"
-  ],
-  "arxiv_id": "2612.15425v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.15206v1",
-  "title": "H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization",
-  "authors": [
-   "Bo Lv",
-   "Le Wu",
-   "Xinwang Xiao",
-   "Guoqi Wang",
-   "Yingying Zhu"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-09",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.15206v1",
-  "url": "https://arxiv.org/abs/2612.15206v1",
-  "abstract": "Cross-View Object Geo-Localization (CVOGL) aims to localize a query-specified target by establishing object-level correspondence between the query target and its corresponding instance in a geo-referenced reference image. Existing methods usually represent object locations with horizontal bounding boxes (HBBs). However, many objects in remote sensing images exhibit diverse geometric layouts, for which HBBs provide limited geometric representations and often fail to accurately capture object locations and spatial extents, thereby restricting localization precision. Furthermore, due to the high annotation cost of oriented bounding boxes (OBBs) and segmentation masks, existing CVOGL datasets and methods remain predominantly focused on HBB-based localization. To address this gap, we formulate HBB-to-OBB CVOGL, a weakly supervised localization task that aims to learn OBB representations across views using only HBB annotations. To facilitate research on this problem and support standardized evaluation, we construct the CVROGL dataset and establish a corresponding benchmark. We further propose H2RBoxGeo, a weakly supervised framework for learning OBB localization from HBB-only supervision. Extensive experiments on CVROGL show that, despite using only HBB annotations, H2RBoxGeo learns effective OBB representations and achieves state-of-the-art performance across most OBB localization metrics, demonstrating that accurate localization can be achieved under low-cost HBB supervision.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.15206v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.15134v1",
-  "title": "Scorer-Constrained Residual Feature Adaptation for LiDAR Out-of-Distribution Detection",
-  "authors": [
-   "Yuxing Liu",
-   "Yong Liu"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-09",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.15134v1",
-  "url": "https://arxiv.org/abs/2612.15134v1",
-  "abstract": "Point-wise 3D LiDAR out-of-distribution (OOD) detection identifies unknown hazards for safe autonomous driving, yet improving pretrained detectors without degrading semantic segmentation or duplicating feature extraction remains challenging. Freezing the backbone and semantic head preserves semantics, but leaves adaptation facing sensing-induced geometric incompleteness and covariate shortcuts from biased synthetic Outlier Exposure (OE). We propose Residual Feature Adaptation (RFA), a scorer-constrained framework that also freezes the OOD scorer, refining anomaly detection solely via zero-initialized feature residuals at the scorer's input. RFA couples a Context Adapter---aggregating multi-scale 3D context via parallel dilated sparse convolutions---with Debiased OE, which uses range-aware placement, distance scaling, and reflectance resampling to suppress spatial and attribute shortcuts. Across NDP and LIDO, RFA adds only 0.27--0.35\\,M parameters with strictly zero semantic degradation ($Δ\\mathrm{mIoU}=0.00$), reducing STU test FPR@95 by 43.9\\% (to 1.85\\%) and 33.3\\% (to 22.87\\%) to achieve state-of-the-art FPR@95 on STU alongside consistent gains on SemanticKITTI-OOD.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.LG"
-  ],
-  "arxiv_id": "2612.15134v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.15021v1",
-  "title": "LesionTrace: A Weakly-Supervised Lesion-Grounded Change Detection for Disease Activity Monitoring in Longitudinal Retinal Imaging",
+  "id": "openalex:W7250204622",
+  "title": "Tracing the Great Wall from satellite imagery: A skeleton-guided dual-task framework for linear remains extraction",
   "authors": [
-   "Marzieh Oghbaie",
-   "José Morano",
-   "Taha Emre",
-   "Botond Fazekas",
-   "Günther Weigert",
-   "Wolf Bühl",
-   "Stefan Sacu",
-   "Hrvoje Bogunović"
+   "Jiazheng Jiang",
+   "Daoyuan Zheng",
+   "Shunli Wang",
+   "Mingyao Ai",
+   "Pengcheng Zhao",
+   "Zhipeng Chen",
+   "Qingwu Hu"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-09",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.15021v1",
-  "url": "https://arxiv.org/abs/2612.15021v1",
-  "abstract": "Longitudinal retinal monitoring requires identifying where pathological changes occur and how they evolve across visits. Existing approaches either rely on costly pixel-level lesion annotations or formulate change detection as a pair-level classification task. The latter uses only coarse labels as supervision, while the underlying progression is driven by fine-grained spatial lesion changes, creating a supervision gap. Moreover, post-hoc explanations of such models provide limited insight into which lesions persist, resolve, or newly appear between visits. We propose LesionTrace, a weakly supervised framework for lesion-guided change detection in longitudinal retinal optical coherence tomography(OCT). LesionTrace predicts the direction of disease activity change while providing clinically meaningful maps that visualize lesion evolution. By combining pseudo-lesion supervision with a directional learning objective, LesionTrace encourages the model to focus on disease-related structural changes rather than clinically irrelevant image differences. These components enable LesionTrace to localize lesion regions at each visit and decompose lesion evolution into content changes within persistent lesions and extent changes corresponding to newly appearing or resolving lesions. LesionTrace is trained on longitudinal neovascular age-related macular degeneration(nAMD) data using pair-level change labels. For spatial evaluation, LesionTrace is assessed on per-visit lesion localization and pair-level lesion-change localization, demonstrating generalization to an unseen nAMD patient population and an unseen retinal disease. Compared with post-hoc explanations, LesionTrace improved change-localization AUPRC by 12.4 percentage points and visit-level lesion-localisation AUPRC by 37.3 percentage points.",
+  "date": "2026-12-10",
+  "doi": "10.1016/j.isprsjprs.2026.11.049",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.049",
+  "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "Remote sensing",
+   "Satellite",
+   "Tracing"
   ],
-  "arxiv_id": "2612.15021v1",
-  "source": "arxiv",
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250275633",
+  "title": "SFRNet: A spatial-frequency refinement network for photovoltaic extraction from remote sensing imagery",
+  "authors": [
+   "Hu Yang",
+   "Fengyu Chen",
+   "Yizhuo Meng",
+   "Xi Wang",
+   "Linguang Miao",
+   "Zhen Zhang",
+   "Wen Zhang",
+   "Linyi Li"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1016/j.isprsjprs.2026.12.013",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.013",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Remote sensing",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250199669",
+  "title": "Mowing date estimation from Harmonized Landsat-Sentinel-2 time series in semi-arid temperate steppe using deep learning",
+  "authors": [
+   "Wei Lu",
+   "Dafang Zhuang",
+   "Batu nacun"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1016/j.jag.2026.105694",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105694",
+  "abstract": "Hay-making grasslands buffer seasonal mismatches between forage supply and livestock demand in northern China. Estimation of mowing dates is crucial for evaluating forage quality and sustainable vegetation recovery. However, the short mowing windows, natural senescence, and cloud cover complicate regional mowing-date estimation. We evaluated regression from Harmonized Landsat and Sentinel-2 (HLS) time series in Xilingol League, China. Six reflectance bands at 65 regularized 3-day steps were used to compare random forest, a one-dimensional convolutional neural network (1D-CNN), long short-term memory (LSTM), InceptionTime, and Light Inception with boosTing tEchnique (LITE) under spatial transfer across a meadow-to-typical-steppe gradient. Image-interpreted dates from HLS and daily 3-m PlanetScope time series supported transfer evaluation and two held-out tests. LITE and InceptionTime generally outperformed the other models, although neither was uniformly superior. On the held-out HLS tile, LITE achieved R 2 = 0.75 ± 0.03 and Mean Absolute Error (MAE) = 3.33 ± 0.16 days across three trials; its PlanetScope-referenced MAE was 3.17 days. LITE processed 10,000 pixels in 28.88 ms, offering the most favorable balance of transfer stability, test accuracy, and efficiency. SHapley Additive exPlanations (SHAP) emphasized red, near-infrared, and short-wave-infrared observations near mowing. The results support regional estimation of single-cut mowing dates in semi-arid temperate steppes, while transfer across years remains untested.",
+  "citation_count": 0,
+  "concepts": [
+   "Temperate climate",
+   "Estimation",
+   "Environmental science"
+  ],
+  "source": "openalex",
   "topics": [
    "遥感",
    "计算机视觉",
@@ -207,34 +220,67 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.14936v1",
-  "title": "Learning Solver-State Score Corrections for Hyperspectral Image Restoration",
+  "id": "openalex:W7250218663",
+  "title": "Understanding the rhythm of metro ridership from the built environment using time-embedded geovisual explainable AI",
   "authors": [
-   "Yukun Cui",
-   "Jiangshe Zhang",
-   "Shuang Xu",
-   "Lilun Deng",
-   "Haowen Bai",
-   "Tao Feng",
-   "Haotong Qin",
-   "Konrad Schindler",
-   "Zixiang Zhao"
+   "Yongheng Feng",
+   "Peng Luo",
+   "Chuan Chen",
+   "Qingyu Wang",
+   "Yeming Lao",
+   "Lingbo Liu",
+   "Tengfei Huang",
+   "Jiaying Xue",
+   "Liqiu Meng"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-09",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.14936v1",
-  "url": "https://arxiv.org/abs/2612.14936v1",
-  "abstract": "Hyperspectral image restoration aims to suppress noise or enhance spatial resolution while preserving spectral information. Model-based methods formulate restoration as an optimization problem that combines data fidelity with priors such as low rank and local smoothness. Specifically, these priors encode common structures across scenes, leaving scene-specific prior modeling a challenge. However, solving these optimization problems iteratively produces intermediate estimates that reflect the observed scene, offering an opportunity to learn scene-specific statistical corrections that complement the generic priors. To this end, we propose a self-supervised score-correction framework within the alternating direction method of multipliers (ADMM). Starting from the optimal state-regression predictor, we derive an additive score correction to the proximal input while retaining the original structural regularization. Two correction branches learn this update at test time without clean training targets. The Coarse Correction Branch approximates the score correction from uncorrected ADMM states. However, applying this correction can shift the distribution of subsequent proximal inputs away from the training distribution. Therefore, the Residual Correction Branch learns the remaining correction from states generated with the coarse branch. During reconstruction, both branches process the same proximal input, and their corrections are added before the proximal update. Our theoretical analysis further establishes sufficient conditions for bounded ADMM trajectory deviations under changes in correction outputs. Experiments on unguided hyperspectral denoising and panchromatic-guided joint denoising and super-resolution demonstrate competitive performance.",
+  "date": "2026-12-10",
+  "doi": "10.1016/j.jag.2026.105720",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105720",
+  "abstract": "Metro ridership reflects the temporal rhythm of collective mobility, while its relationship with the built environment is often nonlinear, spatially heterogeneous, and temporally dynamic. Although machine-learning models can capture these complex relationships, their black-box nature limits their value for urban planning. Explainable artificial intelligence (XAI) provides feature-level interpretation, but conventional XAI analyses often lack explicit spatial and temporal context, and many existing studies examine different intraday periods using separately fitted models. To address these limitations, we propose Time-embedded geovisual XAI (GeoVisX), a unified analytical framework implemented through year-specific explainable models. Within each annual model, hour-of-day and day-of-week are embedded together with built environment variables, avoiding separate model fitting for predefined intraday periods such as morning peak, off-peak, and evening peak. The resulting SHAP contributions are jointly projected onto metro-station space and hourly–weekly timelines, enabling the nonlinear mechanisms linking the built environment and metro ridership to be interpreted across spatial and temporal dimensions. Using mobile signaling data from Tianjin for selected weeks in 2023, 2024, and 2025, the framework reveals pronounced intraday rhythms, spatially differentiated built environment effects, and interannual changes in variable contributions. The results also show that temporal and built environment variables provide complementary predictive information and that geographically distant stations may exhibit similar ridership-generating mechanisms. These findings demonstrate the value of integrating temporally embedded XAI with geovisual analytics for mechanism-oriented and spatially and temporally differentiated metro planning.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "Built environment",
+   "Computer science",
+   "Analytics"
   ],
-  "arxiv_id": "2612.14936v1",
-  "source": "arxiv",
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250224935",
+  "title": "Joint segmentation and corner learning for building footprint vectorization from high-resolution remote sensing imagery",
+  "authors": [
+   "Huaigang Huang",
+   "Ruisheng Wang",
+   "Kun Zhou",
+   "Jinpeng Lei",
+   "Zhentao Wu"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1016/j.jag.2026.105711",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226006278/pdf",
+  "url": "https://doi.org/10.1016/j.jag.2026.105711",
+  "abstract": "Accurate vector building footprints derived from high-resolution Earth observation (EO) imagery are fundamental to urban mapping, change monitoring, and disaster assessment. However, complex roof geometries, shadows, occlusions, and background clutter make reliable extraction difficult. Mask-based methods often produce jagged boundaries and redundant vertices after vectorization, whereas vector-based methods typically rely on multi-stage pipelines that accumulate errors. To address these limitations, we propose the Segmentation–Corner Vectorization Network ( SCVNet ), a concise framework for building footprint extraction. First, a DINOv3 -based asymmetric-scale encoder–decoder upsamples the input tensor before feature encoding to preserve fine spatial details and restores the original resolution in the decoder. Second, a dual-decoder framework jointly learns semantic segmentation and corner detection, enabling complementary semantic–geometric supervision. Finally, a semantics-enhanced mask–corner matching strategy supplements, assigns, and orders corners under mask guidance to generate regularized vector footprints. Among the DINOv3 -pretrained backbones, ConvNeXt - L with smaller inputs offers a favorable accuracy–speed balance, whereas ViT - L with enlarged inputs produces higher-quality polygons at greater computational cost.",
+  "citation_count": 0,
+  "concepts": [
+   "Vectorization (mathematics)",
+   "Computer science",
+   "Segmentation"
+  ],
+  "source": "openalex",
   "topics": [
    "遥感",
    "计算机视觉",
