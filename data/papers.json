@@ -1,5 +1,372 @@
 [
  {
+  "id": "openalex:W7153041463",
+  "title": "Fractional water detection with VIIRS and deep learning to enhance global flood mapping",
+  "authors": [
+   "Alex Saunders",
+   "Jonathan Giezendanner",
+   "Beth Tellman",
+   "D. A. Slayback",
+   "Frederick S. Policelli",
+   "Rui Zhang",
+   "Rohit Mukherjee"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.rse.2026.115826",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115826",
+  "abstract": null,
+  "citation_count": 1,
+  "concepts": [
+   "Visible Infrared Imaging Radiometer Suite",
+   "Flood myth",
+   "Moderate-resolution imaging spectroradiometer"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250330629",
+  "title": "A machine learning framework for linking in situ pigment measurements to satellite ocean color imagery: mapping phytoplankton functional groups in the Bohai and Yellow Seas of China",
+  "authors": [
+   "Yueqi Wang",
+   "Yujue Wang",
+   "Wang De",
+   "Meng Gao",
+   "Dongyan Liu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.isprsjprs.2026.12.006",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.006",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Ocean color",
+   "Satellite"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250347968",
+  "title": "Towards clean maps: timestamp-free moving object detection in mobile LiDAR point clouds via parallel-vector-field",
+  "authors": [
+   "Zhipeng Luo",
+   "Jonathan Li",
+   "Yiping Chen",
+   "Pengxin Chen",
+   "Hongxin Yang",
+   "Zhehao Wang"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.isprsjprs.2026.12.004",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.004",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Point cloud",
+   "Computer science",
+   "Object detection"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250405543",
+  "title": "From optical phenological trajectories to topological reconstruction: A sample-efficient framework for long-term rice cropping system mapping",
+  "authors": [
+   "Xinyu Zhang",
+   "Qiong Hu",
+   "Zhiwen Cai",
+   "Juan Carlos Laso Bayas",
+   "Jingya Yang",
+   "Haodong Wei",
+   "谭杰扬 TAN Jieyang",
+   "Zicheng Liu",
+   "Minli XU",
+   "Qian Song",
+   "Liangzhi You",
+   "Baodong Xu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.isprsjprs.2026.12.012",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.012",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Phenology",
+   "Topology (electrical circuits)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250410640",
+  "title": "PhysTID: Physically-Motivated Spatio-Temporal Infrastructure Disaster Assessment from multi-temporal remote sensing imagery",
+  "authors": [
+   "Yidan Zhang",
+   "Tianqi Wang",
+   "Yingchao Feng",
+   "Xianghao Zhang",
+   "Wenhui Diao",
+   "Ning Li",
+   "Yu Liu",
+   "Chi Zhang"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.isprsjprs.2026.11.043",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.043",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Computer science",
+   "Environmental science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7167731063",
+  "title": "Improving satellite-based vegetation monitoring: A novel machine learning-based framework for unmixing Sun-Induced Fluorescence",
+  "authors": [
+   "Mohammed Hajaldaw",
+   "Dainius Masiliū̄nas",
+   "Na Wang",
+   "C. Camino",
+   "Lammert Kooistra"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.jag.2026.105699",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105699",
+  "abstract": "Sun-Induced Fluorescence (SIF) serves as a promising proxy for photosynthesis, facilitating the monitoring of plant health and agricultural productivity. In recent decades, remote sensing has been increasingly used to monitor SIF at various scales, with satellite-based research primarily conducted using atmospheric chemistry satellites that have accidental SIF retrieval capabilities. However, the limited spatial resolution of these satellites makes it difficult to attribute observed SIF signals to specific vegetation types. This study aims to improve satellite-based vegetation monitoring by introducing a novel machine learning-based framework that utilizes finer spatial resolution satellite data and vegetation fraction maps to unmix SIF signals, thereby generating vegetation-specific SIF emission maps. The methodology involves training a random forest model on satellite data from the DLR Earth Sensing Imaging Spectrometer (DESIS) to predict fractional SIF values across three different vegetation classes (Crops, Mixed Vegetation, and Trees). Model performance is then evaluated using HyPlant airborne data acquired in 2020 and 2023, with the data aggregated to 30 m, 60 m, and 300 m to assess spatial scale dependency. The results show that the proposed framework can estimate vegetation-specific SIF emissions from DESIS data, with close agreement between reconstructed and retrieved SIF ( R 2 = 0.97, NRMSE = 3.23%). Furthermore, the evaluation with HyPlant data showed close agreement across the tested spatial scales and observation years ( R 2 > 0.87 , NRMSE < 10 % ). These results suggest potential for cross-sensor SIF unmixing without requiring sensor-specific model retraining. Future studies could explore the application of the proposed framework to SIF products from the upcoming Fluorescence EXplorer (FLEX) mission.",
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Vegetation (pathology)",
+   "Environmental science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250375489",
+  "title": "Quantifying mass wasting of retrogressive thaw slumps along the Qinghai–Tibet engineering corridor",
+  "authors": [
+   "Chen Gong",
+   "Youhua Ran",
+   "Lin Liu"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.jag.2026.105728",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105728",
+  "abstract": "The activity of retrogressive thaw slumps (RTSs) has increased significantly under climate warming. Quantifying RTS mass wasting is essential for assessing its effects on ecohydrology, carbon mobilisation and geohazards. However, most existing remote-sensing approaches focus on two-dimensional areal mapping, whereas regional-scale quantification of RTS volumetric dynamics remains challenging. In this study, we propose a multi-sensor framework that integrates annual PlanetScope mapping with SAMLoRA, Sentinel-1 SBAS-InSAR and ICESat-2-controlled ZY-3 stereo DSM differencing to characterise RTS three-dimensional evolution. Applying the framework along the Qinghai–Tibet Engineering Corridor showed that annual RTS count rose from 905 to 1,090, while cumulative disturbed area increased by 60.76% between 2019 and 2025. Freeze-thaw deformation within mapped RTS footprints had a mean relative vertical trend of − 4.63 ± 1.31 mm yr⁻ 1 . Across the Beiluhe hotspot, cumulative volume loss was 20.66 ± 2.30 million m 3 . Median object volume loss was 7,533 m 3 , and the largest 5% contributed 43.33% of the total volume loss. Area-volume allometric scaling followed a power-law relationship, indicating that larger areas of surface lowering were generally associated with greater thermokarst subsidence. By separating boundary change, deformation and volume loss, the framework identifies mass-wasting hotspots and supports regional assessment of sediment and carbon mobilisation and targeted monitoring of permafrost infrastructure.",
+  "citation_count": 0,
+  "concepts": [
+   "Mass wasting",
+   "Permafrost",
+   "Volume (thermodynamics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250398053",
+  "title": "Coverage diagnostics and target recalibration of forest biomass prediction intervals under spatial transfer",
+  "authors": [
+   "LiWei Deng",
+   "Lu Wang",
+   "Zhufang Kuang"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.jag.2026.105729",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105729",
+  "abstract": "Forest biomass prediction intervals are routinely transferred to regions where their coverage has never been checked, yet it is unclear why they fail there and whether a different interval construction can prevent it. Applicability diagnostics flag unfamiliar environments but do not test coverage, and conformal studies rarely separate point-prediction error from the choice of interval construction. We held fitted random forests and data partitions fixed and varied only the interval construction in leave-one-domain-out transfers across 570 NEON plots (11 ecological domains, Sentinel-1/2 predictors), then repeated it on 50,428 FIA plots with inventory predictors. Transfer compressed predictions toward the source mean: domain mean error decreased with domain mean biomass (split-half Spearman ρ about − 0.9 in NEON; −0.55 in FIA). No construction removed the resulting deficits. Original-scale and square-root calibration left high-biomass forests undercovered (Pacific Northwest domain 48–62%), whereas log-scale calibration extended failure to low-biomass forests (Nevada 20%) without repairing the high-biomass end. Feature-space diagnostics detected only failures in novel domains: under log-scale intervals the dissimilarity index forecast coverage best, whereas under original-scale intervals no DI/AOA summary beat the predicted mean and the best forecast missed the high-biomass deficit. Airborne canopy height narrowed intervals but left the weakest domain at 59% coverage. In that domain, ten target labels restored nominal coverage at about three times the source width on original and square-root scales and 28 times on the log scale. Transferred biomass intervals therefore require local validation, and interval construction should be reported and tested as a substantive modelling choice.",
+  "citation_count": 0,
+  "concepts": [
+   "Statistics",
+   "Biomass (ecology)",
+   "Calibration"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250411347",
+  "title": "Performance and limitations of hyperspectral data for chlorophyll-a retrieval with random forest modeling across optical water types",
+  "authors": [
+   "Bruno Rech",
+   "Cláudio Clemente Faria Barbosa",
+   "Astrid U. Bracher",
+   "Júlio César Pimenta dos Santos",
+   "Áurea Maria Ciotti"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.jag.2026.105730",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105730",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Random forest",
+   "Hyperspectral imaging",
+   "Remote sensing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250370161",
+  "title": "Satellite LAI priors in Sentinel-2 crop leaf chlorophyll retrieval: product-dependent effects and strategy-dependent error propagation",
+  "authors": [
+   "杨世林",
+   "Jia Sun",
+   "Yanqin Zhu",
+   "Hu Zhang",
+   "Jiachen Li",
+   "Tao Cheng",
+   "Dong Li",
+   "Shaoqiang Wang",
+   "Shuo Shi",
+   "Han Ma",
+   "Lunche Wang"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1080/15481603.2026.2772142",
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2772142?needAccess=true",
+  "url": "https://doi.org/10.1080/15481603.2026.2772142",
+  "abstract": "Accurate retrieval of crop leaf chlorophyll content (LCC) from Sentinel-2 remains challenging because similar canopy reflectance can arise from different combinations of leaf biochemical and canopy structural properties. Although satellite-derived leaf area index (LAI) has been used as structural prior information in previous LCC retrieval studies and global LCC products, its role is often treated as fixed auxiliary information. Less attention has been paid to how differences among satellite LAI products and prior integration strategies affect the inversion solution space and propagate into LCC retrieval errors. This is particularly important for field-scale Sentinel-2 applications, where high-resolution and coarse-resolution LAI products may differ in their spatial and temporal compatibility with Sentinel-2 observations and in their product-specific value characteristics. To address this issue, we incorporated seven satellite LAI products, including two high-resolution products (HiGLASS and SL2P) and five coarse-resolution products (MODIS, VIIRS, PROBA-V, GLASS-500m, and GLASS-250m), into a PROSAIL-based inversion framework and evaluated them across three in-situ crop datasets using three integration strategies: Spectral–LAI matching, LAI–Spectral matching, and Cost-function constraint. The lowest pooled RMSE point estimate was obtained with GLASS-250m under Spectral–LAI matching, which reduced pooled RMSE from 16.82 μg/cm2 under the no-prior baseline to 12.95 μg/cm2. Across products, Spectral–LAI matching yielded RMSE values of 12.95–15.60 μg/cm2, achieved the lowest product-averaged RMSE, and showed the strongest overall robustness. Overall, under the predominantly winter wheat and relatively homogeneous cropland conditions examined here, satellite LAI priors improved LCC retrieval most effectively when the prior product was compatible with the structural state represented by the Sentinel-2 inversion and incorporated in a way that limited prior-error propagation.",
+  "citation_count": 0,
+  "concepts": [
+   "Leaf area index",
+   "Mean squared error",
+   "Canopy"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7134976066",
+  "title": "ENIGMA-360: An Ego-Exo Dataset for Human Behavior Understanding in Industrial Scenarios",
+  "authors": [
+   "Francesco Ragusa",
+   "Rosario Leonardi",
+   "Michele Mazzamuto",
+   "Daniele Di Mauro",
+   "Camillo Quattrocchi",
+   "Alessandro Passanisi",
+   "Irene D'Ambra",
+   "Antonino Furnari",
+   "Giovanni Maria Farinella"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1007/s11263-026-03135-0",
+  "pdf": null,
+  "url": "https://doi.org/10.1007/s11263-026-03135-0",
+  "abstract": null,
+  "citation_count": 5,
+  "concepts": [
+   "Endocentric and exocentric",
+   "Computer science",
+   "Baseline (sea)"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7250275598",
   "title": "Insights from SIF-MIP Phase 2: Diagnosing solar-induced fluorescence biases in terrestrial biosphere models",
   "authors": [
@@ -346,6 +713,37 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7242691488",
+  "title": "Towards vision-language model for remote sensing image segmentation: a review and evaluation",
+  "authors": [
+   "Boyi Li",
+   "Ce Zhang",
+   "Richard M. Timmerman"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1080/15481603.2026.2775157",
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2775157?needAccess=true",
+  "url": "https://doi.org/10.1080/15481603.2026.2775157",
+  "abstract": "Vision-language models (VLMs) have demonstrated remarkable capability in integrating visual and textual modalities for holistic scene understanding, achieving significant success in the natural image domain. Recently, increasing efforts have extended VLMs to remote sensing (RS), particularly for image segmentation tasks. However, transferring VLMs from natural images to RS scenarios remains challenging due to substantial domain discrepancies. Despite growing interest, a systematic and comprehensive review of VLM-based remote sensing image segmentation (RSIS) is still lacking. In this paper, we present the first dedicated survey and comparative study on VLM-based RSIS. We provide an overview of the historical development and research landscape, followed by a unified taxonomy covering task formulations, learning and supervision paradigms, model architectures, and adaptation and optimization strategies, along with a comprehensive summary of available datasets and benchmarks. Furthermore, we introduce RSISBench, a large-scale benchmark comprising 10 datasets, and conduct a systematic evaluation of 10 representative VLM-based RSIS models under three perspectives: semantic generalization, geospatial generalization, and task generalization. Our empirical analysis reveals several key findings: (1) current models exhibit severe performance degradation when generalizing to novel categories, indicating limited zero-shot capability; (2) model performance degrades significantly in complex real-world scenarios (e.g. disaster scenario), indicating limited robustness under challenging geospatial conditions; (3) models trained for referring expression segmentation show limited transferability to open-vocabulary segmentation, suggesting a limited cross-task transferability. Based on these findings, we identify major challenges in semantic generalization, geospatial application, and task unification, and outline promising directions for future research. To the best of our knowledge, this is the first survey dedicated exclusively to this emerging area, and we hope it will facilitate further advances in both methodology and real-world applications of VLMs for RS.",
+  "citation_count": 0,
+  "concepts": [
+   "Geospatial analysis",
+   "Computer science",
+   "Transferability"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7250226677",
   "title": "Direct and indirect impacts of urbanization on vegetation dynamics in an arid oasis city: a zonal assessment framework",
   "authors": [
@@ -365,9 +763,9 @@
   "year": 2026,
   "date": "2026-12-10",
   "doi": "10.1080/15481603.2026.2767971",
-  "pdf": null,
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2767971?needAccess=true",
   "url": "https://doi.org/10.1080/15481603.2026.2767971",
-  "abstract": null,
+  "abstract": "Built-up areas are embedded within broader oasis and desert landscapes with contrasting vegetation baselines and environmental constraints in arid oasis cities. Whole area assessment may mask spatial differences in vegetation responses and hinder separation of direct land replacement from indirect regulatory responses. A zonal assessment framework was developed for Urumqi to quantify the direct impact, estimated indirect response, and compensation effect of urbanization on vegetation greenness and productivity during 1990–2024. Urban expansion intensity (UEI), enhanced vegetation index (EVI), and net primary productivity (NPP) represented urbanization intensity, vegetation greenness, and productivity. The study area was divided into core, expansion, transition, and edge zones based on UEI distance decay, with the edge zone retained mainly as an oasis and desert background reference. Extreme gradient boosting (XGBoost) and Shapley additive explanations (SHAP) were applied for 2000, 2010, and 2020 to identify factors associated with estimated indirect responses. Results showed that (1) impervious surface area increased from 445.49 to 1096.63 km2, whereas stable pixels accounted for 67.63% of EVI pixels and 61.03% of NPP pixels, indicating a nonsynchronous pattern between rapid urban expansion and vegetation change. (2) Direct impacts were consistently negative and strongest in the core zone, with mean values across eight selected years of −0.393 for EVI and −0.415 for NPP, and weakened sharply outward. Estimated indirect responses were more heterogeneous: negative EVI responses persisted in the expansion and transition zones, whereas core zone responses and relative EVI magnitudes were sensitive to endmember selection. (3) EVI compensation remained predominantly negative, whereas NPP compensation was sensitive to denominator treatment. Explanatory factors varied among representative years, with vegetation background more important in 2000 and 2010 and hydrothermal factors more consistently important in 2020. These findings reveal spatially differentiated urbanization effects on vegetation and provide a basis for ecological management in arid oasis cities.",
   "citation_count": 0,
   "concepts": [
    "Urbanization",
@@ -399,7 +797,7 @@
   "doi": "10.1080/15481603.2026.2772153",
   "pdf": null,
   "url": "https://doi.org/10.1080/15481603.2026.2772153",
-  "abstract": null,
+  "abstract": "Intertidal topography is critical for coastal evolution and ecological assessment, yet high-precision, physically self-consistent continuous monitoring remains challenging. Here, we propose a dynamic reconstruction framework for tidal flat topography that fuses inundation frequency correction and physical constraints. To address the tidal sampling bias caused by satellite overpasses, we introduced the FES2022b model to establish a probability density function (PDF) matching mechanism, which matches the tidal distribution characteristics of time-series satellite imagery with actual conditions. Results demonstrate that this method improves the consistency of multi-temporal inundation frequencies, increasing the coefficient of determination R2 of adjacent periods from 0.75–0.83 to 0.86–0.93. Building upon this, we utilized high-precision ICESat-2 photon point clouds as the elevation control datum for model training, and proposed a lightweight multi-scale coordinate attention network with geophysical and geometric constraints (LMCA-GCNet). This network couples the physical laws of tidal boundaries and natural slopes to rectify unnatural topographic discontinuities and tidal creek disconnections. Independent multi-region validations against held-out ICESat-2 tracks and wide-swath SWOT interferometric radar observations demonstrate that at a 10 m resolution, the elevation inversion of LMCA-GCNet achieves a root mean square error (RMSE) of 0.25–0.38 m and an R2 of 0.81–0.87. Time-series evolution analysis reveals that against the backdrop of regional human activities and frequent storm events, the tidal flat area in the study region decreased by a cumulative 12.7 km2, shifting the trend from stability to erosion. Furthermore, substrate responses vary significantly; mangrove tidal flats demonstrate strong accretion-promoting resilience, yielding a net accretion of 1.34 × 106 m3 in northern Tieshangang Bay. Conversely, open mudflats and loose sandy beaches face erosion and degradation, with net erosion reaching 1.13 × 106 m3 in Guanzhai Sea and 1.75 × 106 m3 on the eastern side of Beiligang, respectively. Therefore, the dynamic reconstruction framework established in this study can provide data and methodological support for coastal dynamic monitoring.",
   "citation_count": 0,
   "concepts": [
    "Altimeter",
@@ -408,7 +806,8 @@
   ],
   "source": "openalex",
   "topics": [
-   "计算机视觉"
+   "计算机视觉",
+   "三维与几何"
   ],
   "is_own": false
  },
@@ -430,9 +829,9 @@
   "year": 2026,
   "date": "2026-12-10",
   "doi": "10.1080/15481603.2026.2766651",
-  "pdf": null,
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2766651?needAccess=true",
   "url": "https://doi.org/10.1080/15481603.2026.2766651",
-  "abstract": null,
+  "abstract": "Accurate, high spatio-temporal atmospheric methane (CH4) data are essential for carbon cycle understanding and emission mitigation. Satellite observations provide valuable CH4 measurements, but suffer from extensive spatial gaps and uneven spatiotemporal coverage. Current machine learning gap-filling methods often struggle to adequately capture spatio-temporal patterns, especially under data imbalance and regional heterogeneity, reducing accuracy. This study proposes a “zoning optimization–data augmentation–seamless estimation” framework for generating spatiotemporally continuous column-averaged dry-air mole fraction (XCH4) data. First, we perform regional partitioning using Geographically Weighted Regression (GWR) and the K-means algorithm. Subsequently, an improved Generative Adversarial Network (GAN) incorporating temporal encoding is employed for data augmentation, followed by XCH4 estimation using the LightGBM model. Based on the framework, we obtain a daily full-coverage XCH4 product over China from 2018 to 2023 at 0.1° × 0.1° resolution, using observations from the Greenhouse Gases Observing Satellite (GOSAT) and the Sentinel-5 Precursor TROPOspheric Monitoring Instrument (TROPOMI-S5P), and multi-source auxiliary data. Results demonstrate that the proposed framework significantly enhances model adaptability to complex spatiotemporal patterns. Validation shows excellent performance: cross-validation yields RMSE = 5.340 ppb and R2 = 0.967. Ground-based validation using the Total Carbon Column Observing Network (TCCON) gives R2 = 0.78 and RMSE = 13.95 ppb. It substantially outperforms global models, especially over the Tibetan Plateau and northwest China. The derived dataset reveals an annual XCH4 increase of 10.29 ppb over 2018–2023, with higher concentrations in eastern China and during autumn. This gap-free product offers reliable support for emission monitoring and carbon cycle studies.",
   "citation_count": 0,
   "concepts": [
    "Environmental science",
@@ -440,7 +839,248 @@
    "Climatology"
   ],
   "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250343649",
+  "title": "Surface and subsurface ecohydrological response pathways to open-pit and underground mining in drylands",
+  "authors": [
+   "Yi Su",
+   "Jing Li",
+   "Boyan Li",
+   "Hui Dang",
+   "Yue Zheng",
+   "Ya Zhang",
+   "Hanbing Xia",
+   "Chunyue Zhang",
+   "Qi Feng"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1080/15481603.2026.2773802",
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2773802?needAccess=true",
+  "url": "https://doi.org/10.1080/15481603.2026.2773802",
+  "abstract": "Mining activities are intensifying eco-hydrological pressures in drylands, yet how different extraction modes affect surface vegetation and groundwater remains poorly understood. Across a representative dryland region in northern China, we reconstruct 25 years of open-pit and underground mining expansion and integrate the inventory with groundwater storage anomalies (GWSA), vegetation observations, and a difference-in-differences strategy to isolate mining-induced eco-hydrological impacts. Open-pit mining advances through mobile excavation fronts, while vegetation shows a persistent negative response (ATT = −0.015; 95% confidence interval (CI): −0.024 to −0.006). Its GWSA response was significantly negative (ATT = −10.98 mm; CI: −19.95 to −2.02), despite uncertain post-treatment estimates. In contrast, underground mining shows relatively fixed surface footprints and exhibits clear surface-subsurface decoupling: vegetation greenness increases after mining onset (ATT = 0.005; CI: 0.001 to 0.008), whereas GWSA declines significantly (ATT = −12.97 mm; CI: −21.41 to −4.52), with the decline becoming progressively stronger after approximately five to six years. Responses also vary across temporal cohorts and climatic conditions, with later mining cohorts showing more negative groundwater responses and wetter conditions associated with less favorable vegetation and groundwater responses, particularly under underground mining. Sensitivity analyses yielded consistent effect directions across alternative specifications. These findings reveal extraction-mode-specific and temporally asynchronous eco-hydrological responses in dryland mining landscapes, particularly the coexistence of apparent vegetation greening and groundwater decline under underground mining. Therefore, vegetation greenness alone is insufficient for evaluating mine restoration, highlighting the need to incorporate groundwater security into restoration assessments.",
+  "citation_count": 0,
+  "concepts": [
+   "Vegetation (pathology)",
+   "Groundwater",
+   "Environmental science"
+  ],
+  "source": "openalex",
   "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250377774",
+  "title": "Super-resolution of remote sensing images using gated multi-scale feedforward attention network for coastal applications",
+  "authors": [
+   "Jingwen Gu",
+   "Yuqi Du",
+   "Lizhen Lu",
+   "Jiewei Chen",
+   "Yunci Xu"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1080/15481603.2026.2772948",
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2772948?needAccess=true",
+  "url": "https://doi.org/10.1080/15481603.2026.2772948",
+  "abstract": "Accurate identification of coastal cage and raft aquaculture (CRA) from medium-resolution satellite imagery remains challenging. This is because CRA facilities are often composed of diverse materials and arranged in different spatial patterns, while their spectral and spatial characteristics are further affected by optically complex coastal waters, turbidity, sun glint, and mixed-pixel effects. Super-resolution technology offers a promising solution to address this challenge by enhancing the spatial resolution of input imagery for improved CRA detection. We propose a novel super-resolution model termed gated multi-scale feedforward attention network (GMSFAN), built upon a hybrid attention transformer (HAT) baseline. GMSFAN integrates three key components to enhance feature extraction for super-resolution reconstruction in coastal regions: a gated multi-scale feedforward layer (GMSFL) for multi-channel and multi-scale features, a top-k token selective attention (TTSA) module for selecting the most relevant features, and a global context attention (GCA) module for aggregating global contextual information. The proposed model employs a progressive training strategy with pretraining on the AID dataset, retraining on our constructed CRA-GE and fine-tuning on our real-world CRA-S2 dataset, respectively. The results show that GMSFAN outperforms nine state-of-the-art super-resolution models, achieving average gains in PSNR, SSIM and LPIPS of 0.74 dB, 0.0317 and 0.0089, respectively, over the second-best performer. The robustness of our proposed model is further confirmed through visual evaluation using an improved local attribution map enhanced by Gaussian kernel density estimation. GMSFAN's spatial transferability is also validated through experiments on three test sites. The source code is publicly available at https://github.com/patienTnT/GMSFAN/tree/main.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Feed forward",
+   "Robustness (evolution)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W4387389835",
+  "title": "FairVision: Fair Identity Scaling for Equitable Deep Learning in Eye Disease Screening",
+  "authors": [
+   "Yan Luo",
+   "Muhammad Osama Khan",
+   "Yu Tian",
+   "Zehao Dou",
+   "Hao Huang",
+   "Congcong Wen",
+   "Yi Fang",
+   "Mengyu Wang"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1109/tpami.2026.3762017",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3762017",
+  "abstract": "Equity in AI for healthcare is crucial due to its direct impact on human well-being. Despite advancements in two-dimensional (2D) medical imaging fairness, the fairness of 3D models remains underexplored, hindered by the small sizes of three-dimensional (3D) fairness datasets. Since 3D imaging surpasses 2D imaging in clinical diagnosis, it is critical to understand the fairness of these 3D models. To address this research gap, we conduct a comprehensive study on the fairness of 3D medical imaging models across multiple protected attributes. Our investigation spans both 2D and 3D models and evaluates fairness across five architectures on three common eye diseases, revealing significant biases across race, gender, and ethnicity. To alleviate these biases, we propose a novel fair identity scaling (FIS) method that improves both overall performance and fairness, outperforming various state-of-the-art fairness methods. Moreover, we release Harvard-FairVision, a large-scale medical fairness dataset with 30,000 subjects featuring both 2D and 3D imaging data and six demographic identity attributes. Harvard-FairVision provides labels for three major eye disorders affecting about 380 million people worldwide, serving as a valuable resource for both 2D and 3D fairness learning.",
+  "citation_count": 46,
+  "concepts": [
+   "Computer science",
+   "Ethnic group",
+   "Equity (law)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7148954046",
+  "title": "Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models",
+  "authors": [
+   "Xiaosong Jia",
+   "Yuqian Shao",
+   "Zhenjie Yang",
+   "Qifeng Li",
+   "Zhiyuan Zhang",
+   "Junchi Yan"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1109/tpami.2026.3761762",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3761762",
+  "abstract": "With the rise of vision-language models (VLM), their application for autonomous driving (VLM4AD) has gained significant attention. Meanwhile, in autonomous driving, closed-loop evaluation has become widely recognized as a more reliable validation method than open-loop evaluation, as it can evaluate the performance of the model under cumulative errors and out-of-distribution inputs. However, existing VLM4AD benchmarks evaluate the models' scene understanding ability under open-loop, i.e., via static question-answer (QA) dataset. This kind of evaluation fails to assess the VLM's performance under out-of-distribution states rarely appeared in the human collected datasets. To this end, we present Bench2Drive-VL, an extension of Bench2Drive that brings closed-loop evaluation to VLM-based driving, which introduces: (1) DriveCommenter, a closed-loop generator that automatically generates diverse, behavior-grounded question-answer pairs for all driving situations in CARLA-including severe off-route and off-road deviations previously unassessable in simulation. (2) A unified protocol and interface that allows modern VLMs to be directly plugged into the Bench2Drive closed-loop environment to compare with traditional agents. (3) A flexible reasoning and control framework, supporting multi-format visual inputs and configurable graph-based chain-of-thought execution. (4) A complete development ecosystem. Together, these components form a comprehensive closed-loop benchmark for VLM4AD.",
+  "citation_count": 16,
+  "concepts": [
+   "Computer science",
+   "Benchmark (surveying)",
+   "Generator (circuit theory)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250198802",
+  "title": "Label Prompts Graph: Incomplete Multi-view Semi-Supervised Classification with Adaptive Graph Regularization",
+  "authors": [
+   "Tingjin Luo",
+   "Zhangqi Jiang",
+   "XiangYao Li",
+   "Chenping Hou"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1109/tpami.2026.3757651",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3757651",
+  "abstract": "Multi-view semi-supervised classification aims to simultaneously integrate information from multiple views and leverage the extrinsic supervision hidden in the amount of unlabeled data to improve its performance. However, multi-view data often comes with both missing views and labels in practice. Learning for such simultaneous absence of views and labels is crucial but rarely studied. In this paper, we tackle this problem by proposing a novel and unified approach of incomPLete mUlti-view seMi-supervised classification with Adaptive Graphs rEgularization (PULMAGE). To effectively capture local structures, PULMAGE builds a joint learning framework, which integrates anchor-based partial graph construction with two-level robust label propagation by an adaptive p-th root view-based fusion strategy. Furthermore, the enhanced supervision information of label propagation can optimize local similarity structures of data, while refined partial graphs improve the quality of soft labels with a mutually reinforcing cycle. Besides, we develop an efficient iterative algorithm with proven convergence properties to solve the proposed non-convex objective. Extensive experimental results demonstrate the effectiveness of our PULMAGE as compared to state-of-the-art methods, together with its effectiveness in cancer subtypes recognition application. Our code will be available at https://github.com/HorizonAILab/PULMAGE.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Pattern recognition (psychology)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250200384",
+  "title": "Research on Adversarial Defense Algorithm Based on Information Geometry",
+  "authors": [
+   "Tian Wang",
+   "Jiarui Zhang",
+   "Jiacheng Chen",
+   "Aichun Zhu",
+   "Yi Yang",
+   "Baochang Zhang",
+   "Hichem Snoussi",
+   "Jinhu Lü"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1109/tpami.2026.3761932",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3761932",
+  "abstract": "Deep neural networks remain vulnerable to small adversarial perturbations, and adversarial training often improves robustness at the cost of clean accuracy. This paper studies this clean-robust trade-off from the perspective of information geometry. We describe the network representations of natural and adversarial inputs through Gaussian statistical coordinates. We propose IG-AT (Information Geometry-aware Adversarial Training), which uses Lie-algebra coordinates of Gaussian statistics to describe the location and scale of paired natural and adversarial representations. Current attack outcomes determine the contributions of the corresponding geometric terms. Individual classification outcomes differentiate sample weights, while batch-level attack outcomes further adjust the batch-average geometric weight, linking statistical constraints to the current training state. Component ablations, objective comparisons, and evaluations across architectures demonstrate the clean-robust performance of this objective. Evaluations under FGSM, PGD, MIM, and AutoAttack characterize the clean-robust trade-off across the tested datasets and architectures. Local AutoAttack evaluations of existing robust checkpoints adapted on CIFAR-10, CIFAR-100, and ImageNet show consistent improvements in robustness while maintaining competitive clean accuracy.",
+  "citation_count": 0,
+  "concepts": [
+   "Adversarial system",
+   "Computer science",
+   "Algorithm"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250218843",
+  "title": "MonoAGP: Perspective Geometry-Guided Monocular 3D Object Detection",
+  "authors": [
+   "Ruobin Gao",
+   "Yu Zhang",
+   "Yan Zhang",
+   "Jiangfan Zhang",
+   "Zhiguang Shi",
+   "Longguang Wang",
+   "Cheng Wang"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1109/tpami.2026.3759443",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3759443",
+  "abstract": "Monocular 3D object detection suffers from inherent information loss under perspective projection. To investigate why the model does not adequately capture 3D cues from 2D images, we return to the physical essence of imaging-perspective projection. We analytically show that the observable area of an object's Projected Lateral Surface (PLS), which constitutes an important source of depth cues, decreases piecewise linearly as a function of the object's lateral position. Crucially, this PLS attenuation near the principal point provides a physical explanation for part of the degradation. Inspired by this, we propose MonoAGP, a perspective-geometry-driven detector that actively compensates for information attenuation along three axes: Spatial-adaptive Lateral Modulation enhances features by horizontal position; Orientation-aware Dimensional Balancing reweights dimensions by yaw angle; and Depth-adaptive Progressive Partitioning re fines depth bins from coarse to fine. Together, they establish an explicit mapping from physical imaging to feature learning. Experiments on KITTI and Rope3D achieve state-of-the-art, demonstrating that integrating perspective geometry into the attention-mechanism can effectively improve monocular 3D object detection. Code: https://github.com/RuobinGao/MonoAGP.",
+  "citation_count": 0,
+  "concepts": [
+   "Artificial intelligence",
+   "Computer vision",
+   "Perspective (graphical)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
   "is_own": false
  },
  {
@@ -495,7 +1135,7 @@
   "year": 2026,
   "date": "2026-12-10",
   "doi": "10.1145/3872759",
-  "pdf": null,
+  "pdf": "https://dl.acm.org/doi/pdf/10.1145/3872759?download=true",
   "url": "https://doi.org/10.1145/3872759",
   "abstract": "Vertex Block Descent (VBD) is an efficient parallel solver for elastodynamics, but we identify a fundamental bottleneck: pseudo-stiffness, an inherent artifact of treating neighbors as momentarily fixed. While this design enables massive parallelism, it artificially isolates each vertex from its structural connectivity, causing systematic overestimation of local curvature and severe stagnation in low-frequency modes, particularly under high stiffness and resolution. We propose SchurVBD, which reconciles the tension between local parallelism and long-range coordination. Our key insight is that the cooperative elastic response of a vertex’s neighborhood can be analytically condensed into a lightweight Local Schur Complement. SchurVBD retains VBD’s minimalist 3 × 3 architecture yet utilizes this Local Schur Complement to guide the descent. To ensure robustness, we introduce an Additive Correction strategy, where a safety step size calculated from the instantaneous Hessian adaptively scales each update to maintain physical validity. This decoupling of geometric structure from transient material response allows the solver to take more coordinated steps while retaining the local quadratic descent property and practical stability of the VBD framework.",
   "citation_count": 0,
@@ -508,6 +1148,71 @@
   "topics": [
    "计算机视觉"
   ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7166880589",
+  "title": "RhythmJEPA: Rhythm-structured predictive learning for remote photoplethysmography",
+  "authors": [
+   "Ba-Thinh Nguyen",
+   "Huu-Dung Nguyen",
+   "Thi-Duyen Ngo",
+   "Thanh-Ha Le"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1016/j.patcog.2026.115509",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115509",
+  "abstract": null,
+  "citation_count": 1,
+  "concepts": [
+   "Artificial intelligence",
+   "Computer science",
+   "Decodes"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7249669362",
+  "title": "SR-AGENTS: Cognitive decoupling for autonomous scientific equation discovery",
+  "authors": [
+   "Shengwen Zheng",
+   "Liang Bai",
+   "Jiabin Luo",
+   "Hang He",
+   "Yujie Chen",
+   "Haoran Jiang",
+   "Xuanyu Cao",
+   "Zeyuan Wang",
+   "Rui Zhu",
+   "Yanming Guo",
+   "Yufei Guo"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-10",
+  "doi": "10.1016/j.patcog.2026.115512",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115512",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Decoupling (probability)",
+   "Cognition"
+  ],
+  "source": "openalex",
+  "topics": [],
   "is_own": false
  },
  {
@@ -6794,6 +7499,69 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7247653645",
+  "title": "SSG-VPR: Learning global representations with spatial sequence correlation for robust Visual Place Recognition",
+  "authors": [
+   "Fuji Fu",
+   "Jinfu Yang",
+   "Jiaqi Ma",
+   "Marta Sokolowska"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-08",
+  "doi": "10.1016/j.patcog.2026.115489",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115489",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Artificial intelligence",
+   "Computer science",
+   "Sequence (biology)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7248771338",
+  "title": "A Frequency-Inspired Diffusion Framework for Weakly Supervised Semantic Segmentation",
+  "authors": [
+   "Lina Xiong",
+   "Zihang Li",
+   "Hang Yao",
+   "Changqing Yin",
+   "Xiaoqiang Li"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-08",
+  "doi": "10.1016/j.patcog.2026.115449",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115449",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Segmentation"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7248775328",
   "title": "Asymmetric SAI collaborative fusion light-field spatial-angular super-resolution based on EPI linear constraint",
   "authors": [
@@ -8094,6 +8862,70 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7247601172",
+  "title": "RemoteControl: Harmonizing semantics in diffusion transformers for high-fidelity remote sensing image generation",
+  "authors": [
+   "Feng Li",
+   "Yunzhe Cheng",
+   "Jianlong Zhang",
+   "Man Liu",
+   "Haorui Wu",
+   "Shan Zhao",
+   "Zenglin Shi"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-07",
+  "doi": "10.1016/j.patcog.2026.115474",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115474",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Semantics (computer science)",
+   "Feature (linguistics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7247621443",
+  "title": "Low-rank Co-gradient projection for memory-efficient fine-tuning",
+  "authors": [
+   "Yi Liang",
+   "Yichun Qiu",
+   "Yuning Qiu",
+   "Guoxu Zhou",
+   "Shengli Xie"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-07",
+  "doi": "10.1016/j.patcog.2026.115452",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115452",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Subspace topology",
+   "Linear subspace",
+   "Projection (relational algebra)"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7247659955",
   "title": "Observation-referenced diffusion-prior optimization for low-count PET restoration",
   "authors": [
@@ -8219,6 +9051,39 @@
   "source": "openalex",
   "topics": [
    "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7247733049",
+  "title": "FairGDA: Source-free graph domain adaptation for group fairness",
+  "authors": [
+   "Xin Zhang",
+   "Rui Miao",
+   "Xu Shen",
+   "Yili Wang",
+   "Yiwei Dai",
+   "Enyan Dai",
+   "Xin Wang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-07",
+  "doi": "10.1016/j.patcog.2026.115478",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115478",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Theoretical computer science",
+   "Graph"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
   ],
   "is_own": false
  },
@@ -9162,38 +10027,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7242637255",
-  "title": "DBSGNav: Dual-branch semantic Gaussian navigation with near-goal map refinement for instance ImageGoal Navigation",
-  "authors": [
-   "Xiaosa Chang",
-   "Lei Zhu",
-   "Yixiu Liu",
-   "Li Liu",
-   "Xiao Dong",
-   "Huaxiang Zhang"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-04",
-  "doi": "10.1016/j.patcog.2026.115428",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115428",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Gaussian"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7242372494",
   "title": "Cross-country ranking of field yields without target-country yield data using Sentinel-2: Effects of observation timing, spectral index and model complexity",
   "authors": [
@@ -9519,92 +10352,6 @@
    "机器学习",
    "三维与几何"
   ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242137904",
-  "title": "CLaFT-Match: Closed-loop adaptive feedback thresholding for imbalanced semi-supervised learning",
-  "authors": [
-   "Mengzi Tang",
-   "Ahmed Abbas Jaber",
-   "Basheer A. Hassoon",
-   "Jingling Yuan"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": "10.1016/j.patcog.2026.115436",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115436",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Thresholding",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242421736",
-  "title": "Robust covariance-based oversampling strategies for imbalanced classification",
-  "authors": [
-   "Emre Dünder",
-   "Mehmet Ali Cengiz",
-   "Zainab Subhi Mahmood Hawrami",
-   "Abdulmohsen Alharthi"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": "10.1016/j.patcog.2026.115468",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115468",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Oversampling",
-   "Artificial intelligence",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242539113",
-  "title": "Unlocking generality in model merging: Task routing over unified label spaces",
-  "authors": [
-   "Yichu Xu",
-   "Huize Tan",
-   "Xuanyu Chen",
-   "De‐Chuan Zhan"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": "10.1016/j.patcog.2026.115416",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115416",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Generality",
-   "Task (project management)"
-  ],
-  "source": "openalex",
-  "topics": [],
   "is_own": false
  },
  {
@@ -10332,104 +11079,6 @@
    "计算机视觉",
    "机器学习",
    "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242097086",
-  "title": "Towards practical low-light optical flow estimation in dark environments",
-  "authors": [
-   "Sui Lin",
-   "Jinhong He",
-   "Wenchao Jiang",
-   "Chao Huang",
-   "Zhihua Wang",
-   "Qilin Sun"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": "10.1016/j.patcog.2026.115442",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115442",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Pipeline (software)",
-   "Optical flow"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242148028",
-  "title": "Generalizable event-based Gaussian splatting for unstructured scene reconstruction",
-  "authors": [
-   "Daolong Yang",
-   "Haoyuan Liu",
-   "Chengcai Wang",
-   "Zhijun Zhao",
-   "Yaobing Wang",
-   "Kun Xu",
-   "Xilun Ding"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": "10.1016/j.patcog.2026.115398",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115398",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Event (particle physics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242168060",
-  "title": "From pixels to pigments: a physics-informed diffusion framework for scientific mural restoration",
-  "authors": [
-   "Junwei Bai",
-   "Fazhi He",
-   "Chuanlong Ye",
-   "Rubin Fan",
-   "Yupeng Song"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": "10.1016/j.patcog.2026.115507",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115507",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Pixel",
-   "Computer vision",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
   ],
   "is_own": false
  },
@@ -11989,7 +12638,7 @@
   "year": 2026,
   "date": "2026-11-30",
   "doi": "10.1016/j.jag.2026.105666",
-  "pdf": null,
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226005820/pdf",
   "url": "https://doi.org/10.1016/j.jag.2026.105666",
   "abstract": "Field-scale winter-wheat phenology underpins yield forecasting and climate-impact assessment, yet most satellite frameworks target a single stage at regional aggregates. We develop a multi-stage hybrid framework that recovers the timing of eight phenological stages (emergence to maturity) at the field level across the U.S. Hard Red Winter wheat belt, evaluated on 5290 fields (8461 field-years) under leave-one-year-out and leave-one-state-out cross-validation with bootstrap confidence intervals. Operating retrospectively over a complete season, it fuses Harmonized Landsat–Sentinel reflectance, Daymet meteorology, MODIS land-surface temperature and a Wang–Engel–Streck thermal-time predictor, and benchmarks seven machine-learning models under machine-learning-only and physiology-informed strategies. Reproductive transitions reach R 2 = 0.67–0.82 (RMSE 4.6 d–5.9 d); early vegetative stages reach R 2 = 0.33–0.34, and maturity is preliminary on a small cleaned cohort. A per-source ablation shows the thermal-time simulator and the satellite phenometrics dominating at opposite ends of the season, so the two are complementary in the strict sense that each carries the stages the other cannot; meteorology beyond the thermal-time terms adds nothing. Quantifying the ground labels themselves shows the reproductive models operating at 79 %–115 % of the error floor set by the interval between field visits, so they sit at the resolution limit of the reference data, while emergence is never bracketed by a preceding visit in 65 % of field-years. Leave-one-state-out transfer is region-dependent rather than belt-wide, reaching R 2 = −0.18 to 0.59 at the reproductive stages: Colorado is a systematically shifted domain lying outside the calibrated envelope. Code and a de-identified per-field dataset are released.",
   "citation_count": 0,
@@ -13164,74 +13813,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7240065840",
-  "title": "Distilling Video Diffusion Model to Generate 3D Scenes in One Step",
-  "authors": [
-   "Hanyang Wang",
-   "Fangfu Liu",
-   "Yiyang Liu",
-   "Jiawei Chi",
-   "Jiwen Lu",
-   "Jie Zhou",
-   "Yueqi Duan"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-26",
-  "doi": "10.1109/tpami.2026.3757675",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3757675",
-  "abstract": "Recovering 3D scenes from sparse views is a challenging task due to its inherent ill-posed problem. Recent video generative models provide a powerful prior by synthesizing 3D-consistent videos from sparse views, but remain slow and lack explicit 3D constraints, causing inefficiency and geometryinconsistent artifacts. In this paper, we propose VideoScene to distill the video diffusion model to generate 3D scenes in one step, aiming to build an efficient and effective tool to bridge the gap from video to 3D. Based on rendered videos from coarse reconstruction, we design a 3D-aware leap flow distillation with random-noise injection to leap over time-consuming redundant information and train a dynamic denoising policy network to adaptively determine the optimal leap timestep during inference. However, VideoScene still struggles to maintain spatial consistency as 3D reconstruction requires strict geometric correspondence across views, yet the highly unstructured random noise disrupts the formation of such correspondences during diffusion. To address this, we propose VideoScene++, which aims to formulate cross-view point-wise matching as an intrinsic consistency during the entire noising and denoising diffusion process. Specifically, we introduce a Noise-from-Motion (NfM) mechanism that derives data-adaptive structured noise from multi-view images based on geometric correspondences, regularizing the noise sampling within a coherent 3D space. We further present NfM-Diffusion, which predicts such geometry-aware noise during denoising to maintain consistency along the diffusion trajectory. Experiments demonstrate that our VideoScene achieves fast and high-quality 3D scene generation, while VideoScene++ further improves 3D geometric consistency, highlighting its potential as an efficient tool for future video-to-3D applications.",
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer vision",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7240086451",
-  "title": "Information-Shared Transformer for Efficient Image Super-Resolution",
-  "authors": [
-   "Hesong Li",
-   "Ying Fu",
-   "Debin Zhang",
-   "Xin Yuan",
-   "Yong Guo",
-   "Yulun Zhang"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-26",
-  "doi": "10.1109/tpami.2026.3757264",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3757264",
-  "abstract": "Single-image super-resolution (SR) aims to reconstruct high-resolution details from a low-resolution image. Transformer-based methods have achieved great success on SR by using self-attention operations, but the high computational complexity of the self-attention mechanism hinders their application, especially for lightweight models and high-speed applications. In this paper, we propose an efficient SR Transformer architecture, named information-shared Transformer, by increasing feature diversity and sharing channel and spatial information. Firstly, we design a channel-shared gate to enhance the efficiency of feature conversion between self-attention operations. It represents the required nonlinear mapping efficiently via a symmetric double-branch gate structure and channel information sharing. Secondly, we propose spatial-shared embedding to enhance the efficiency of feature embedding for self-attention operations. It embeds patches of different sizes into a token in different self-attention heads, thereby learning multi-scale long-distance dependencies in the image and reducing the computational complexity of self-attention operations by reducing tokens. Experimental results show that with the proposed designs, our information-shared Transformer outperforms state-of-the-art SR methods in different model sizes with higher efficiency. The code and pretrained models will be accessible.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Computer vision"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7158633063",
   "title": "Spectral-temporal patterns of vegetation communities: Identifying where and when biological information emerges in imaging spectroscopy data",
   "authors": [
@@ -13484,110 +14065,6 @@
   "topics": [
    "遥感",
    "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W4414789433",
-  "title": "Shaping Initial State Prevents Modality Competition in Multi-modal Fusion: A Two-stage Scheduling Framework via Fast Partial Information Decomposition",
-  "authors": [
-   "Jiaqi Tang",
-   "Yue Xu",
-   "Yang Liu",
-   "Qingchao Chen"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-25",
-  "doi": "10.1109/tpami.2026.3757056",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3757056",
-  "abstract": "Multimodal fusion often suffers from modality competition during joint training, whereby one modality dominates the learning process and leaves others under-optimized. Most existing methods overlook the critical impact of the model's initial state and address this issue only during joint learning. In this study, we introduce a two-stage training framework that shapes the initial state through unimodal training before joint training. First, we propose Effective Competitive Strength (ECS) to quantify a modality's competitive strength. Under the stated assumptions, our theoretical analysis shows that properly shaping the initial ECS through unimodal training yields an $O(1/K^{2})$ upper bound on test error, compared with the $\\Omega (1/K)$ lower bound when competition occurs, where $K$ denotes the number of classes. Because ECS is intractable in deep networks, we establish a one-sided ECS-mediated lower bound on representation mutual information (MI). We then propose FastPID, an efficient differentiable solver that decomposes the information that two modalities provide about the target into unique, redundant, and synergistic components. A FastPID-based asynchronous controller uses uniqueness to balance Stage I training and synergy to select the transition to Stage II. Across four benchmarks, the framework achieves an unweighted macro-average accuracy of 84.17%, outperforming the strongest baseline by 3.06 percentage points. Controlled experiments further support its use with pretrained encoders, Transformer fusion, and missing or noisy modalities. These results show that shaping the pre-fusion state can mitigate competition in the evaluated settings.",
-  "citation_count": 3,
-  "concepts": [
-   "Computer science",
-   "Scheduling (production processes)",
-   "Asynchronous communication"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7239728521",
-  "title": "Editorial: Introduction to the Special Section on Generative AI in 3-D Vision",
-  "authors": [
-   "Deqing Sun",
-   "Xiangyu Xu",
-   "Siyu Tang",
-   "Angela Dai",
-   "Jiajun Wu",
-   "Katerina Fragkiadaki",
-   "Andrea Tagliasacchi",
-   "Christian Theobalt",
-   "Ming–Hsuan Yang"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-25",
-  "doi": "10.1109/tpami.2026.3747266",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3747266",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Special section",
-   "Computer science",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7239803873",
-  "title": "Narrative Action Evaluation With Contrastive Text Generation",
-  "authors": [
-   "Shiyi Zhang",
-   "Yansong Tang",
-   "Tianrui Zhu",
-   "Sule Bai",
-   "Guangyi Chen",
-   "Lei Chen",
-   "Junle Wang",
-   "Jiwen Lu"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-25",
-  "doi": "10.1109/tpami.2026.3756994",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3756994",
-  "abstract": "This paper investigates an emerging problem called narrative action evaluation (NAE), which aims to generate professional commentary that evaluates the execution of an action. Unlike traditional tasks such as score-based action quality assessment(AQA) and video captioning involving superficial sentences, NAE creates detailed narratives in natural language that describe actions and provide objective evaluations. NAE is a more challenging task as it requires both narrative diversity and evaluation accuracy. Given the success of contrastive learning in AQA, we propose Contrastive Text Generation (CoTG), which enhances the flexibility of text output and the accuracy of score prediction by leveraging random exemplars as references. However, this introduces two critical challenges: (1) the incorporation of exemplar features may interfere with the query feature, and (2) the token inputs from two videos substantially increase computational costs. To mitigate exemplar-induced interference, we propose DPM Mask, which dynamically models highly correlated segments between videos along the temporal dimension to extract relevant information from exemplars. To address the high computational cost of excessive video tokens, we introduce sparsity and ranking constraints in the Q-Former, reducing token volume to only 12.8% of the original while maintaining model performance. To facilitate future research in NAE, we present an expanded and refined version of the MTL-NAE and FineGym-NAE datasets, featuring twice the volume of text annotations alongside improved textual accuracy and diversity. Extensive experiments validate that CoTG significantly improves performance and computational efficiency over previous methods. Our data, code, and models are publicly available at CoTG.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Narrative",
-   "Natural language processing"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
   ],
   "is_own": false
  },
@@ -14038,73 +14515,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7237690420",
-  "title": "GUIDE: Geometric understanding via inferred dynamic extraction for Proposal-Conditioned moving object segmentation in UAV videos",
-  "authors": [
-   "Xu Li",
-   "Xuefeng Guan",
-   "Guohua Gou",
-   "Kunlun Qi",
-   "Chang Liu",
-   "Yaxian Qing",
-   "Huayi Wu"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-22",
-  "doi": "10.1016/j.isprsjprs.2026.11.025",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.025",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Benchmark (surveying)",
-   "Segmentation"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7237701944",
-  "title": "Exploring human–model attention alignment in sentinel-2 land cover classification: a perspective from visual ambiguity interpretability",
-  "authors": [
-   "Longkang Peng",
-   "Xiaolin Zhu",
-   "Xuehong Chen",
-   "Jingcai Guo",
-   "Xiaobei Chen",
-   "Kang Yu",
-   "Yang Chen",
-   "Tao Wei"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-22",
-  "doi": "10.1016/j.isprsjprs.2026.11.024",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.024",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Interpretability",
-   "Ambiguity",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W4416363394",
   "title": "Delineate anything flow: fast, country-level field boundary detection from any source",
   "authors": [
@@ -14160,41 +14570,6 @@
    "Radiance",
    "Algorithm",
    "Remote sensing"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7237335327",
-  "title": "Multi-angular remote sensing-derived directional fractional vegetation cover for improved C-factor estimation in RUSLE modeling",
-  "authors": [
-   "Rui Tan",
-   "Geng Guo",
-   "Yu Tao",
-   "Ying Pan",
-   "Zicheng Liu",
-   "Lin Chen",
-   "Xin Liu",
-   "Jie Lin"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-21",
-  "doi": "10.1016/j.jag.2026.105689",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105689",
-  "abstract": "The cover and management factor ( C -factor) is a crucial parameter influencing the accuracy of soil erosion model estimates. However, conventional approaches often overlook the influence of vegetation vertical structure, particularly understory vegetation, which may lead to biased estimation of erosion severity. To address this issue, a synergistic C -factor estimation framework was developed that integrates multi-angular remote sensing (RS) observations and directional fractional vegetation cover ( DFVC ) to enhance the characterization of vegetation structure and improve C -factor estimation accuracy. The PROSAIL model was used to simulate canopy reflectance under different viewing angles, from which a dataset of multi-angular vegetation indices (VIs) was constructed. Among these VIs, the index most strongly correlated with leaf area index ( LAI ) was selected to develop a progressive “VIs– LAI – DFVC – C -factor” estimation model. The applicability of the method was further evaluated using field measurements collected across different vegetation types and structural conditions. The perpendicular vegetation index ( PVI ) was found to be significantly correlated with LAI and was identified as the optimal feature for LAI retrieval. Among the multi-angular combinations, the three-angle combination of 0°, 36°, and 55° was retained for LAI retrieval and achieved an RMSE of 0.233 and a MAPE of 0.059. Based on the overall evaluation, the 0° + 36° configuration was adopted for final DFVC -based C -factor mapping. The proposed estimation framework demonstrated high reliability ( R 2 = 0.754), with a mean C -factor estimate value of 0.019 in the study area. This study highlights the importance of incorporating vegetation vertical structure information in C -factor estimation and demonstrates that multi-angular RS can offer effective complementary information for characterizing structural features such as canopy gaps and directional occlusion. The proposed framework presents a new approach for quantitative soil erosion monitoring and environmental management.",
-  "citation_count": 0,
-  "concepts": [
-   "Leaf area index",
-   "Vegetation (pathology)",
-   "Enhanced vegetation index"
   ],
   "source": "openalex",
   "topics": [
@@ -14405,68 +14780,6 @@
   ],
   "source": "openalex",
   "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7237188276",
-  "title": "High-resolution benthic composition mapping of Hawaiian coral reefs using imaging spectroscopy",
-  "authors": [
-   "Dominica E. Harrison",
-   "Roberta E. Martin",
-   "Nicholas R. Vaughn",
-   "Gregory P. Asner"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-20",
-  "doi": "10.1016/j.isprsjprs.2026.10.036",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.10.036",
-  "abstract": "Mapping coral reef benthic composition beyond broad coral–algae–sand categories or geomorphic habitat classification remains a persistent challenge in remote sensing because water column and benthic reflectance signals are convolved. Here, we combine airborne imaging spectroscopy, bathymetry, rugosity, and in situ benthic cover data to assess whether spectral variability in higher-order principal components (PCs) captures spatial patterns in benthic composition across two shallow reef embayments of southwest Hawaiʻi Island, USA, Hōnaunau Bay and Pāpā Bay. Spatially explicit principal component analyses of remote sensing reflectance (R rs ) showed that PCs 1–3 explained ≥ 98 % of spectral variance and were significantly associated with both depth (R 2 ≤ 0.63) and benthic composition (R 2 ≤ 0.48), indicating that the two signals were convolved in low order PCs. Beyond PC3, depth relationships declined exponentially (R 2 ≤ 0.10 at PC4), whereas relationships with benthic composition declined linearly (R 2 = 0.22–0.23 at PC4), suggesting that the benthic composition signal is retained in higher-order PCs. Rugosity had weak relationships with all PCs (R 2 ≤ 0.07). We then applied K-means classifiers on PCs 4–7, which produced five spectrally-derived classes reflecting proportional shifts among ten benthic constituents representative of Hawaiian reef assemblages, including dominant coral species, algal groups, and substrate types. In a five-fold cross-validation against held-out annotations, class composition predicted observed composition better than chance at both embayments, although agreement was modest (κ = 0.19 at Hōnaunau and 0.15 at Pāpā). These classes captured spatial gradients of proportional assemblages rather than discrete, dominance-based communities. The modest cross-validation agreement is consistent with classes capturing segments of continuous compositional gradients across a heterogeneous reef mosaic. Independent comparison against eleven underwater 10 by 10 m orthophotomosaics showed agreement with the spectrally-derived classes (Bray–Curtis similarity = 0.72) when categories were aggregated into more broad ecological groupings (live coral, hard substrate/dead coral, sand, algae). By isolating benthic spectral signal from water-column effects in higher-order PCs, this framework captures benthic composition as spatially continuous proportional assemblages, resolving finer ecological detail than dominant-cover classes or geomorphic habitat types. Such maps could support reef management and long-term monitoring.",
-  "citation_count": 0,
-  "concepts": [
-   "Benthic zone",
-   "Reef",
-   "Coral reef"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7237264409",
-  "title": "DySegISW: A temporal deep learning framework for the dynamic segmentation of internal solitary waves from geostationary satellite imagery",
-  "authors": [
-   "Longyu Huang",
-   "Han Han",
-   "Jingsong Yang",
-   "Yu Chai"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-20",
-  "doi": "10.1016/j.isprsjprs.2026.11.014",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.014",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Geostationary orbit",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
   "is_own": false
  },
  {
@@ -14738,41 +15051,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7236239930",
-  "title": "Satellite embedding‑based mapping of grassland mowing frequency and its response to drought in Denmark",
-  "authors": [
-   "Rodolfo Ceriani",
-   "Francesco Pietro Fava",
-   "Michele Meroni",
-   "Mogens Humlekrog Greve",
-   "Lars Uldall-Jessen",
-   "Søren Kolind Hvid",
-   "Diego Ábalos",
-   "Klaus Butterbach‐Bahl",
-   "Jaber Rahimi"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-18",
-  "doi": "10.1016/j.jag.2026.105687",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105687",
-  "abstract": "Mowing frequency is a primary indicator of grassland management intensity, forage productivity, and biogeochemical dynamics. Yet, despite a growing body of literature, operational frameworks capable of mapping cutting regimes at a regional scale remain computationally demanding and lack independent benchmarking. Here, we evaluate the potential of Google AlphaEarth annual satellite embeddings to map grassland mowing frequency across Denmark (2017–2023) at 10-m resolution. Using farmer logs across multiple years (n = 346), Random Forest emerged as the top-performing classifier, achieving an overall accuracy of 0.73 and a macro F1-score of 0.65. Our workflow substantially outperformed the operational Copernicus Land Monitoring Service (CLMS) Grassland Mowing Events (GRAME) benchmark (overall accuracy of 0.24). Latent embedding dimensions strongly correlated with macro-climatic and vegetation drivers (|ρ| > 0.8). Once deployed across the full nation extent, under 6 min of computing time, the model predictions proved ecologically consistent across pedological and agronomic gradients. We further applied Dirichlet regression to quantify how hydrological drought, indexed by a 6-month scale Standardised Precipitation-Evapotranspiration Index (SPEI-6), affects national mowing patterns. The extreme 2018 drought triggered a landscape-wide management de-intensification, shifting the intensive (≥4 cuts) regime into a 2 cuts system. During moderate droughts, regional responses diverged sharply: western regions exhibited agronomic resilience, whereas drier eastern islands repeatedly reverted to lower-intensity management. These results demonstrate that satellite foundation models can underpin scalable, automated agronomic monitoring and reveal grassland management’s acute sensitivity to drought, insights essential for adaptive land-use planning and national-scale environmental reporting.",
-  "citation_count": 0,
-  "concepts": [
-   "Grassland",
-   "Satellite",
-   "Remote sensing"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7236816350",
   "title": "Mapping small water bodies and their dynamics with deep learning: fusion of Sentinel-1 and Sentinel-2 imagery at semi-monthly 10 m spatial resolution",
   "authors": [
@@ -14911,70 +15189,6 @@
   ],
   "source": "openalex",
   "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7235629049",
-  "title": "How should rural residential land in metropolitan suburbs be governed in the future? Evidence from Beijing using RGB-encoded multidimensional drivers and CNN prediction",
-  "authors": [
-   "Zehao Qiao",
-   "Maojun Wang",
-   "Wenyu Xu",
-   "Xuexia Zhang",
-   "Weizhong Liu"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.jag.2026.105680",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105680",
-  "abstract": "Rural residential land in metropolitan suburbs often expands, stabilizes and contracts within the same region, making static zoning inadequate for anticipatory governance. Existing land-use prediction approaches commonly use attribute vectors or remotely sensed image features, limiting their ability to reduce input dimensionality while preserving the spatial structure and combined effects of locational, accessibility and planning-related drivers. This study converts abstract geospatial drivers into red–green–blue (RGB) images and integrates them with convolutional neural network (CNN) models and ensemble prediction. Using suburban Beijing as a case, we evaluated 78 three-driver configurations across five deep-learning architectures, yielding 390 models. The modified VGG16 model achieved a weighted F1 score of 0.749. The optimal configuration combined village size, distance to the city center and expressway accessibility, indicating that rural residential land change is mainly associated with local development inertia, metropolitan gradients and external connectivity. A model using all nine drivers as nine-band input achieved a weighted F1 score of 0.758, compared with 0.749 for the three-driver RGB model; the latter used substantially fewer drivers while retaining higher precision and clearer variable semantics. Under the 2035 planning scenario, 36.57% of valid grids were predicted to increase, 33.90% to remain unchanged, 0.26% to decrease, and 29.27% were identified as uncertainty areas. These areas require flexible planning, dynamic monitoring and the avoidance of premature rigid decisions. By linking Earth Observation-derived land-change data with spatially structured driver representations, the workflow supports the explanation and prediction of land-use transitions and more adaptive governance of metropolitan suburbs.",
-  "citation_count": 0,
-  "concepts": [
-   "Beijing",
-   "Geography",
-   "Metropolitan area"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7235703283",
-  "title": "A spatially and temporally comparable Remote Sensing Ecological Index via de-gradient national PCA for China’s resource-based cities",
-  "authors": [
-   "Yedong Chen",
-   "Rongbing Xu",
-   "Sihao Gu",
-   "Zixuan Li"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1016/j.jag.2026.105679",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226005959/pdf",
-  "url": "https://doi.org/10.1016/j.jag.2026.105679",
-  "abstract": "Tracking the ecological quality of many cities over many years needs a Remote Sensing Ecological Index (RSEI) that stays comparable across space and time, yet standard constructions do not deliver one. A single national principal component analysis (PCA) is dominated by the between-city climate gradient, which loads heat and wetness with the wrong sign and inverts the index. We build a de-gradient national PCA (de-gradient PCA) whose weights come from the within-city component covariance under a fixed global normalization. The resulting index recovers the expected component signs where the single national PCA inverts them. It agrees with MODIS net primary productivity, an external ecological reference (city-mean r = 0.59 ), even after controlling for greenness (partial r = 0.50 ), and its weights are stable to city resampling and to leaving out any representative year. Applied to all 125 prefecture-level resource-based cities of China over 2003–2023, mean RSEI rose from 0.61 to 0.65 ( p < 1 0 − 4 ), with 83% of cities on a rising trend, faster than in 245 non-resource cities. Resource type set the ecological level more than development stage, and 13 cities in the arid northwest and coal belt stayed near 0.30. A spatial Durbin model identifies built-up land as the strongest local pressure and industrial structure as a persistent negative regional spillover; random-forest importance corroborates the built-up ranking.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Geography",
-   "Index (typography)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
   "is_own": false
  },
  {
@@ -16097,70 +16311,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7225756397",
-  "title": "AHI LAI: a seamless 500 m, 4-day leaf area index dataset of the Asia-Pacific region (2015–2025) generated from geostationary Himawari-8/9 observations",
-  "authors": [
-   "Jiakai You",
-   "Yinghui Zhang",
-   "Zhongwen Hu",
-   "Jingzhe Wang",
-   "Guofeng Wu"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-10",
-  "doi": "10.1080/15481603.2026.2756798",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2756798?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2756798",
-  "abstract": "Vegetation plays a critical role in Earth system processes, making the monitoring of vegetation dynamics a fundamental component of global change research. Leaf area index (LAI) acts as a primary indicator for assessing vegetation canopy structure. Optical observations from polar-orbiting satellites often experience data gaps because relatively infrequent observation opportunities can coincide with regional cloud cover. High-frequency measurements from geostationary sensors, including the Himawari-8/9 Advanced Himawari Imager (AHI), increase the probability of capturing valid surface signals during transient cloud-free windows. In this study, a Himawari-MODIS fusion framework integrating polar-orbiting satellite LAI observations with geostationary satellite reflectance data was developed and applied to produce a long-term, spatially seamless and high-temporal-resolution AHI-based LAI dataset for the Asia-Pacific. Biome-specific Random Forest models were trained using filtered MODIS LAI as benchmarks to estimate LAI from AHI data. A modified singular spectrum analysis (mSSA) algorithm with spatiotemporal neighbor selection was implemented to reconstruct missing values. The resulting data were subsequently downscaled utilizing spatial texture patterns derived from MODIS LAI data. This AHI LAI product features a 500 m spatial resolution and a 4-day temporal resolution, spanning from 2015 to 2025. Validation against in situ LAI measurements showed that AHI LAI achieved lower RMSE and MAE than MODIS LAI, with values of 1.781 and 1.423 compared with 2.087 and 1.647 for MODIS LAI, respectively. In cloud-prone regions and complex terrains, the AHI LAI product exhibits smoother temporal profiles and lower data dispersion compared to the MODIS LAI product. Furthermore, the AHI LAI product captures timely vegetation responses to moisture stress during drought events. The AHI LAI product may provide continuous data support for ecological monitoring and vegetation dynamics research in the Asia-Pacific region.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Geostationary orbit",
-   "Environmental science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7225762020",
-  "title": "Retrieval of vegetation leaf equivalent water thickness from GF-5 hyperspectral imagery via physics-guided transfer learning",
-  "authors": [
-   "Mingjie Li",
-   "Wenli Huang",
-   "Tianjie Zhao",
-   "Xijun Wang"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-10",
-  "doi": "10.1080/15481603.2026.2756037",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2756037?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2756037",
-  "abstract": "Vegetation leaf equivalent water thickness (EWT) is an important indicator of plant water status and is relevant to ecological monitoring and vegetation stress assessment. However, hyperspectral retrieval of leaf EWT remains challenging because canopy structural effects and discrepancies between simulated and measured observations can limit model transferability. To address this issue, we developed a physics-guided transfer-learning framework for EWT retrieval using Gaofen-5 Advanced Hyperspectral Imager (GF-5 AHSI) data. A diverse simulation domain was constructed by coupling PROSPECT-D with the 4SAIL and 4-Scale canopy models to represent both relatively homogeneous and structurally complex vegetation. Complementary PCA-derived and physically interpretable spectral features were selected, and four base learners were integrated using out-of-fold stacking. Models were first pretrained on simulated data and subsequently fine-tuned using in-situ observations. Simulation-only pretraining achieved RMSEs of 0.083 kg/m2 on the held-out measured test set and 0.091 kg/m2 on the independent external test set. After fine-tuning, the corresponding RMSEs decreased to 0.056 and 0.071 kg/m2, respectively. Moreover, on the independent external test set, the fine-tuned ensemble reduced RMSE from 0.101 to 0.071 kg/m2 relative to measured-only modeling, further supporting improved transferability. Regional applications over Saihanba and an area within and adjacent to the Northeast China Tiger and Leopard National Park produced spatially coherent EWT patterns, while ensemble model disagreement varied among regions and vegetation types. These results demonstrate that physics-guided simulation pretraining combined with measured-data fine-tuning provides a practical approach for improving the transferability of hyperspectral leaf-EWT retrieval under heterogeneous vegetation conditions.",
-  "citation_count": 0,
-  "concepts": [
-   "Hyperspectral imaging",
-   "Remote sensing",
-   "Vegetation (pathology)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7225761035",
   "title": "Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting",
   "authors": [
@@ -16876,7 +17026,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1145/3842529",
   "abstract": "We present LiveLight, the first diffusion-based framework for real-time streaming video relighting with interactive 3D lighting control. Achieving this is non-trivial, as it requires overcoming three critical challenges: effectively injecting dynamic 3D lighting into a diffusion model, maintaining high-fidelity generation under an extremely low NFE (Number of Function Evaluations) budget for real-time speed, and facilitating continuous streaming for interactive control. To address these pain points, we propose three key designs. First, for accurate lighting injection, we propose a lightweight adapter that feeds Multi-Plane Light Irradiance (MPLI) conditions—depth-aware irradiance maps encoding 3D lighting geometry—directly into the diffusion backbone. Second, to prevent rendering quality degradation at low NFEs towards real-time distillation, we introduce a geometry-guided feedback branch. This training-time constraint leverages a frozen geometry estimator to enforce depth- and normal-consistent relighting, ensuring geometrically plausible shading without adding inference overhead. Finally, to enable streaming interaction, we develop a progressive rolling-window strategy that maintains a denoising ladder of latent chunks at varying noise levels. By propagating intermediate states, this strategy guarantees temporal coherence and supports arbitrarily long video relighting with per-frame reference refresh. Extensive experiments on real-world and synthetic benchmarks demonstrate that LiveLight achieves state-of-the-art relighting quality while running at real-time speed, significantly outperforming offline baselines in temporal stability, lighting controllability, and user preference. To foster real-time interactive relighting research, we will publicly release our models, training data, and synthetic data generator on www.dummy.url.",
-  "citation_count": 16,
+  "citation_count": 18,
   "concepts": [
    "Computer science",
    "Rendering (computer graphics)",
@@ -17091,76 +17241,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7225580986",
-  "title": "An ensemble approach driven by spatial interaction for modelling urban epidemic dynamics",
-  "authors": [
-   "Nuozhou Shen",
-   "Hong Zhang",
-   "Li Dehao",
-   "Haiping Zhang",
-   "Liyang Xiong",
-   "Guoan Tang"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-08",
-  "doi": "10.1080/15481603.2026.2758460",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2758460",
-  "url": "https://doi.org/10.1080/15481603.2026.2758460",
-  "abstract": "Modelling spatial interactions remains a core issue in geographic information science. Faced with the emerging, non-stationary spread of epidemics, the effects and uncertainties of spatial interactions are amplified. Limited by reliance on a single spatial interaction prior, existing models perform well in specific scenarios but suffer from prediction drift across multi-phase epidemics, thereby hindering real-time and dynamic policy adjustments. To address this limitation, we propose an ensemble approach driven by spatial interaction, built upon a foundational metapopulation model. Using the 2022 Shanghai Omicron outbreak as a case study, we evaluated the proposed ensemble model against 14 mechanistic and machine learning baselines. In multi-phase prediction tasks, the proposed ensemble model achieves the best overall performance with mean ranks of 3.25 for RMSE and 4.00 for R2, surpassing all baselines with mean ranks ranging from 5 to 15. Furthermore, it improves mean predictive accuracy by 29% to 72% compared with the non-ensemble models, while reducing the prediction error interval by 10% to 84%. Finally, we generated model-based projections across multiple counterfactual scenarios to explore responses to changes in intervention timing and intensity.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Ensemble forecasting",
-   "Ensemble learning"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7225588079",
-  "title": "A novel satellite embedding-driven SWOT framework for river discharge estimation: a case study of the Yangtze river",
-  "authors": [
-   "Feng Gan",
-   "Kebing Chen",
-   "Yuan Yang",
-   "Guoping Zhang",
-   "Zhuoming Dong",
-   "Jiayi Zhang",
-   "Jianjun Wu",
-   "Ang Yue",
-   "Hui Lu",
-   "Jiaqi Yao"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-08",
-  "doi": "10.1080/15481603.2026.2759390",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2759390?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2759390",
-  "abstract": "Accurate river discharge estimation is essential for water cycle modeling, water hazards prevention, water ecosystem protection and water resource management. However, conventional ground-based gauging networks are often sparsely distributed and insufficient to capture the complex hydrodynamic characteristics within large and heterogeneous river basins. With the rapid advancement of remote sensing technologies, particularly the launch of the Surface Water and Ocean Topography (SWOT) mission, new opportunities have emerged for large-scale and continuous river discharge estimation. In this study, we develop and evaluate a SWOT-based river discharge estimation framework for the Yangtze River by integrating SWOT RiverSP hydraulic observations organized on the SWORD river network with Satellite Embedding V1 data in a random forest model to capture both hydrodynamic and geomorphological characteristics. The framework is evaluated using temporally separated training and testing observations from nine gauging stations along the Yangtze River mainstream, with station-specific nonlinear empirical models used for comparison. The main conclusions are as follows: 1) The random forest model substantially improves discharge estimation relative to the empirical formulation, with a maximum NSE gain of 0.4372 and an NRMSE reduction of up to 0.1175; 2) The model demonstrates reliable performance across the nine gauging stations, with all stations achieving NSE ≥ 0.72 and the overall performance reaching NSE = 0.8910 and NRMSE = 0.0664; 3) The spatially explicit discharge estimates show strong agreement with reach-scale results (correlation ≈ 0.9), indicating that water level exerts primary control on discharge, while channel width and geometry significantly modulate discharge responses in morphologically complex reaches. These results demonstrate the potential of combining SWOT hydraulics with satellite foundation embeddings to improve discharge estimation.",
-  "citation_count": 0,
-  "concepts": [
-   "Discharge",
-   "Environmental science",
-   "Hydrology (agriculture)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7166668838",
   "title": "High-resolution forest height mapping across boreal and temperate forest sites using Hongtu-1 multistatic X-band TomoSAR",
   "authors": [
@@ -17195,36 +17275,6 @@
    "遥感",
    "三维与几何"
   ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7225465665",
-  "title": "The hidden dimension: Resolving the vertical gradients of solar-induced chlorophyll fluorescence emissions and gross primary production in modern maize canopy",
-  "authors": [
-   "Seungjoon Lee",
-   "Luke M. Gregory",
-   "Lianhong Gu",
-   "Christine Yao-Yun Chang",
-   "Michael A. Gore",
-   "Ying Sun"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-07",
-  "doi": "10.1016/j.rse.2026.115763",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115763",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Canopy",
-   "Environmental science",
-   "Chlorophyll fluorescence"
-  ],
-  "source": "openalex",
-  "topics": [],
   "is_own": false
  },
  {
@@ -17503,34 +17553,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W4415307127",
-  "title": "EdgePoint2: Compact Descriptors for Superior Efficiency and Accuracy",
-  "authors": [
-   "Haodi Yao",
-   "Fenghua He",
-   "Ning Hao",
-   "Xie Chen"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-10-28",
-  "doi": "10.1007/s11263-026-03085-7",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03085-7",
-  "abstract": null,
-  "citation_count": 4,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Embedding"
-  ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
   "id": "openalex:W7172305855",
   "title": "Dual Retrieval Queries Fine-Tuning for Composed Image Retrieval",
   "authors": [
@@ -17756,7 +17778,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tgrs.2026.3708162",
   "abstract": "Surface-related multiples remain an obstacle to accurate subsurface imaging across many acquisition settings. Multidimensional deconvolution (MDD) provides an effective framework for retrieving reflection responses while removing surface-related multiples and the source signature. However, practical MDD inversion can be sensitive to acquisition limitations, incomplete illumination, and noise contamination. To improve the stability and accuracy of MDD, we reformulate it within a plug-and-play (PnP) regularization framework. In this approach, an implicit prior, implemented through a denoiser acting as a proximal operator, guides the inversion process. This enables the use of advanced denoisers to suppress incoherent noise while preserving geologically meaningful events, leading to cleaner wavefield retrieval and a more reliable reflection response. Test on a synthetic dataset constructed from drill-bit noise shows that the proposed approach yields cleaner reflection responses and fewer imaging artifacts than standard MDD. Application to the Volve field data further demonstrates the robustness and practical value of the method, indicating its potential for stable and high-fidelity seismic imaging.",
-  "citation_count": 1,
+  "citation_count": 2,
   "concepts": [
    "Deconvolution",
    "Computer science",
@@ -18021,7 +18043,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tgrs.2026.3701819",
   "abstract": "Object detection from aerial platforms under adverse atmospheric conditions, particularly haze, is paramount to robust drone autonomy. Yet, this domain remains largely underexplored, primarily hindered by the absence of specialized benchmarks. To bridge this gap, we presentHazyDet, the first, large-scale benchmark specifically designed for drone-view object detection in hazy conditions. Comprising 383,000 real-world instances derived from both naturally hazy captures and synthetically hazed scenes augmented from clear images, HazyDet provides a challenging and realistic testbed for advancing detection algorithms. To address the severe visual degradation induced by haze, we propose the Depth-Conditioned Detector (DeCoDet), a novel architecture that integrates a Depth-Conditioned Kernel to dynamically modulate feature representations based on depth cues. The practical efficacy and robustness of DeCoDet are further enhanced by its training with a Progressive Domain Fine-Tuning (PDFT) strategy to mitigate synthetic-to-real domain shifts, and a Scale-Invariant Refurbishment Loss (SIRLoss) to ensure resilient learning from potentially noisy depth annotations. Comprehensive empirical validation on HazyDet substantiates the superiority of our unified DeCoDet framework, which achieves state-of-the-art performance, surpassing the closest competitor by a notable +1.0% mAP on challenging real-world hazy test scenarios. Our dataset and toolkit are available at https://github.com/GrokCV/HazyDet.",
-  "citation_count": 77,
+  "citation_count": 80,
   "concepts": [
    "Drone",
    "Benchmark (surveying)",
@@ -20328,7 +20350,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tip.2026.3678087",
   "abstract": "Instruction tuning of Large Vision-language Models (LVLMs) has revolutionized the development of versatile models with zero-shot generalization across a wide range of downstream vision-language tasks. However, the diversity of different training tasks from various sources and formats would lead to inevitable task conflicts, where different tasks conflict for the same set of model parameters, resulting in sub-optimal instruction-following abilities. To address that, we propose the Mixture of Cluster-conditional LoRA Experts (MoCLE), a novel Mixture of Experts (MoE) architecture designed to activate task-customized model parameters based on instruction clusters. A separate universal expert is further incorporated to improve generalization abilities of MoCLE for novel instructions. Extensive experiments on InstructBLIP and LLaVA demonstrate the effectiveness of MoCLE.",
-  "citation_count": 146,
+  "citation_count": 148,
   "concepts": [
    "Cluster (spacecraft)",
    "Computer science",
@@ -20621,7 +20643,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tip.2026.3735628",
   "abstract": "Multimodal Large Language Models (MLLMs), such as GPT4o, have demonstrated strong capabilities in visual reasoning and explanation generation. However, despite these advantages, they face notable challenges in the critical task of Image Forgery Detection and Localization (IFDL), where subtle manipulation traces are often overlooked. Existing IFDL approaches are mostly confined to learning low-level, semantic-agnostic clues, neglecting high-level forensic semantics within forged content, and produce only a single judgment without any reasoning. To address these limitations, we propose ForgeryGPT, a novel framework that advances the IFDL task by capturing high-order forensics knowledge correlations from forged images across diverse linguistic feature spaces, while supporting explainable reasoning and interactive dialogue through a customized Large Language Model (LLM). Specifically, ForgeryGPT enhances traditional LLMs with a Mask-Aware Forgery Extractor, enabling precise excavation of forgery mask information and pixel-level understanding of tampering artifacts. This extractor comprises a Forgery Localization Expert (FL-Expert) and a Mask Encoder. The FL-Expert incorporates an Object-agnostic Forgery Prompt and a Vocabulary-enhanced Vision Encoder to capture multi-scale fine-grained forgery details via cross-modal reasoning, thereby improving tampering localization at the knowledge level. For comprehensive training, beyond standard image-text feature alignment, we construct a Mask-Text Alignment Pre-Training dataset using the generated multi-granularity forged images, enabling accurate alignment of forgery masks in the LLM feature space. Subsequently, a Task-Specific Instruction Tuning dataset is employed to refine detection, localization, and dialogue capabilities, yielding robust performance and interpretable inference in forgery-specific scenarios. Extensive experiments demonstrate that ForgeryGPT substantially outperforms state-of-the-art methods, representing one of the early efforts to integrate the IFDL task with explainable, multi-turn dialogue capabilities, while achieving strong generalization across diverse datasets.",
-  "citation_count": 75,
+  "citation_count": 76,
   "concepts": [
    "Computer science",
    "Image (mathematics)",
@@ -20785,7 +20807,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tip.2026.3730816",
   "abstract": "Video anomaly detection (VAD) is a vital yet complex open-set task in computer vision, commonly tackled through reconstruction-based methods. However, these methods struggle with two key limitations: 1) insufficient robustness in open-set scenarios, where unseen normal motions are frequently misclassified as anomalies, and 2) an overemphasis on, but restricted capacity for, local motion reconstruction, which are inherently difficult to capture accurately due to their diversity. To overcome these challenges, we introduce a novel frequency-guided diffusion model with perturbation training. First, we enhance robustness by training a generator to produce perturbed samples, which are similar to normal samples and target the weakness of the reconstruction model. This training paradigm expands the reconstruction domain of the model, improving its generalization to unseen normal motions. Second, to address the overemphasis on motion details, we employ the 2D Discrete Cosine Transform (DCT) to separate high-frequency (local) and low-frequency (global) motion components. By guiding the diffusion model with observed high-frequency information, we prioritize the reconstruction of low-frequency components, enabling more accurate and robust anomaly detection. Extensive experiments on five widely used VAD datasets demonstrate that our approach surpasses state-of-the-art methods, underscoring its effectiveness in open-set scenarios and diverse motion contexts. Our project website is https://xiaofeng-tan.github.io/projects/FG-Diff.",
-  "citation_count": 8,
+  "citation_count": 9,
   "concepts": [
    "Skeleton (computer programming)",
    "Anomaly detection",

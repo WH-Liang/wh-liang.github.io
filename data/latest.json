@@ -1,150 +1,135 @@
 [
  {
-  "id": "openalex:W7250275598",
-  "title": "Insights from SIF-MIP Phase 2: Diagnosing solar-induced fluorescence biases in terrestrial biosphere models",
+  "id": "openalex:W7153041463",
+  "title": "Fractional water detection with VIIRS and deep learning to enhance global flood mapping",
   "authors": [
-   "Haoran Liu",
-   "Min Chen",
-   "Rong Li",
-   "Camille Abadie",
-   "Cédric Bacour",
-   "D. R. Bowling",
-   "Natalie Douglas",
-   "Dalei Hao",
-   "Jennifer Johnson",
-   "Tomomichi Kato",
-   "Troy S. Magney",
-   "Fabienne Maignan",
-   "Tatsuya Miyauchi",
-   "Catherine Morfopoulos",
-   "Alexander Norton",
-   "Zoe Pierrat",
-   "Tristan L. Quaife",
-   "Mingjie Shi",
-   "Zengjing Song",
-   "Bob Su",
-   "Yun Wang",
-   "Mousong Wu",
-   "Xi Yang",
-   "Yelu Zeng",
-   "Yijian Zeng",
-   "Yongguang Zhang",
-   "Huajie Zhu",
-   "N. Parazoo"
+   "Alex Saunders",
+   "Jonathan Giezendanner",
+   "Beth Tellman",
+   "D. A. Slayback",
+   "Frederick S. Policelli",
+   "Rui Zhang",
+   "Rohit Mukherjee"
   ],
   "venue": "Remote Sensing of Environment",
   "venue_short": "RSE",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.rse.2026.115809",
+  "date": "2026-12-11",
+  "doi": "10.1016/j.rse.2026.115826",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115809",
-  "abstract": "Solar-induced chlorophyll fluorescence (SIF) is widely used to inform the biophysics and ecophysiology of photosynthetic light reactions, but its canopy-scale signal integrates both leaf-scale fluorescence yield and canopy radiative-transfer processes. SIF simulated by terrestrial biosphere models (TBMs) diverges widely among models and from observations, yet whether these errors arise mainly from leaf-level representation or from canopy upscaling remains unresolved. Under the SIF Model Intercomparison Project (SIF-MIP) Phase 2, we benchmark nine baseline models against tower-based SIF at three evergreen needleleaf forest sites in North America. We decompose simulated SIF biases into absorbed photosynthetically active radiation (APAR) and fluorescence light-use efficiency (LUEf = SIF/APAR). At US-NR1, where leaf-level yield measurements are available, we further separate LUEf into leaf fluorescence yield (ΦF) and an effective canopy upscaling factor (ε). Across the three sites, the LUEf bias magnitude (mean absolute logarithmic bias 0.66) exceeded that of APAR (0.30). At US-NR1, the ε bias magnitude (0.55) exceeded that of ΦF (0.28). Since ε also reflects how ΦF is aggregated within the canopy and how well the leaf-level measurements represent the canopy, this result is therefore diagnostic. Because the SIF bias is largely shared across models rather than random, multi-model ensemble averaging does not substantially reduce it. Separate calibration case studies with BEPS and ORCHIDEE reduce the mean absolute normalized SIF bias across sites, but the gains depend on the model, site, and variable. These results indicate that using simulated SIF to infer leaf-level light-reaction physiology or terrestrial photosynthesis requires careful evaluation of how TBMs scale fluorescence from the leaf to the canopy. Future intercomparisons should therefore prioritize controlled experiments with common canopy-structure inputs and harmonized SIF and APAR conventions.",
-  "citation_count": 0,
+  "url": "https://doi.org/10.1016/j.rse.2026.115826",
+  "abstract": null,
+  "citation_count": 1,
   "concepts": [
-   "Biosphere",
-   "Chlorophyll fluorescence",
-   "Canopy"
+   "Visible Infrared Imaging Radiometer Suite",
+   "Flood myth",
+   "Moderate-resolution imaging spectroradiometer"
   ],
   "source": "openalex",
   "topics": [
-   "计算机视觉"
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7250199693",
-  "title": "UAV detection of complex interference using infrared DoFP imagery with Polar-Extract Attention Networks",
+  "id": "openalex:W7250330629",
+  "title": "A machine learning framework for linking in situ pigment measurements to satellite ocean color imagery: mapping phytoplankton functional groups in the Bohai and Yellow Seas of China",
   "authors": [
-   "乔新博 Qiao Xinbo",
-   "Weifeng Wang",
-   "Yongqiang Zhao",
-   "Nashwa El-Bendary",
-   "Mohamed Reda"
+   "Yueqi Wang",
+   "Yujue Wang",
+   "Wang De",
+   "Meng Gao",
+   "Dongyan Liu"
   ],
   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
   "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.isprsjprs.2026.11.044",
+  "date": "2026-12-11",
+  "doi": "10.1016/j.isprsjprs.2026.12.006",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.044",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.006",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
+   "Remote sensing",
+   "Ocean color",
+   "Satellite"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250347968",
+  "title": "Towards clean maps: timestamp-free moving object detection in mobile LiDAR point clouds via parallel-vector-field",
+  "authors": [
+   "Zhipeng Luo",
+   "Jonathan Li",
+   "Yiping Chen",
+   "Pengxin Chen",
+   "Hongxin Yang",
+   "Zhehao Wang"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.isprsjprs.2026.12.004",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.004",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Point cloud",
    "Computer science",
-   "Polarization (electrochemistry)",
-   "Artificial intelligence"
+   "Object detection"
   ],
   "source": "openalex",
   "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250202849",
-  "title": "An enhanced waveform decomposition method for small-footprint LiDAR based on feature modeling",
-  "authors": [
-   "Hui Shao",
-   "Linlin Deng",
-   "Hui Dai",
-   "Yuwei Chen",
-   "Cheng Wang",
-   "Changhui Jiang",
-   "Manman Wang",
-   "Tao Hong",
-   "Xiao Yu"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.isprsjprs.2026.11.050",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.050",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Waveform",
-   "Initialization",
-   "Robustness (evolution)"
-  ],
-  "source": "openalex",
-  "topics": [
+   "计算机视觉",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7250204622",
-  "title": "Tracing the Great Wall from satellite imagery: A skeleton-guided dual-task framework for linear remains extraction",
+  "id": "openalex:W7250405543",
+  "title": "From optical phenological trajectories to topological reconstruction: A sample-efficient framework for long-term rice cropping system mapping",
   "authors": [
-   "Jiazheng Jiang",
-   "Daoyuan Zheng",
-   "Shunli Wang",
-   "Mingyao Ai",
-   "Pengcheng Zhao",
-   "Zhipeng Chen",
-   "Qingwu Hu"
+   "Xinyu Zhang",
+   "Qiong Hu",
+   "Zhiwen Cai",
+   "Juan Carlos Laso Bayas",
+   "Jingya Yang",
+   "Haodong Wei",
+   "谭杰扬 TAN Jieyang",
+   "Zicheng Liu",
+   "Minli XU",
+   "Qian Song",
+   "Liangzhi You",
+   "Baodong Xu"
   ],
   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
   "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.isprsjprs.2026.11.049",
+  "date": "2026-12-11",
+  "doi": "10.1016/j.isprsjprs.2026.12.012",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.049",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.012",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
    "Remote sensing",
-   "Satellite",
-   "Tracing"
+   "Phenology",
+   "Topology (electrical circuits)"
   ],
   "source": "openalex",
   "topics": [
@@ -154,32 +139,32 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7250275633",
-  "title": "SFRNet: A spatial-frequency refinement network for photovoltaic extraction from remote sensing imagery",
+  "id": "openalex:W7250410640",
+  "title": "PhysTID: Physically-Motivated Spatio-Temporal Infrastructure Disaster Assessment from multi-temporal remote sensing imagery",
   "authors": [
-   "Hu Yang",
-   "Fengyu Chen",
-   "Yizhuo Meng",
-   "Xi Wang",
-   "Linguang Miao",
-   "Zhen Zhang",
-   "Wen Zhang",
-   "Linyi Li"
+   "Yidan Zhang",
+   "Tianqi Wang",
+   "Yingchao Feng",
+   "Xianghao Zhang",
+   "Wenhui Diao",
+   "Ning Li",
+   "Yu Liu",
+   "Chi Zhang"
   ],
   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
   "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.isprsjprs.2026.12.013",
+  "date": "2026-12-11",
+  "doi": "10.1016/j.isprsjprs.2026.11.043",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.013",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.043",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
+   "Remote sensing",
    "Computer science",
-   "Remote sensing",
-   "Artificial intelligence"
+   "Environmental science"
   ],
   "source": "openalex",
   "topics": [
@@ -189,26 +174,28 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7250199669",
-  "title": "Mowing date estimation from Harmonized Landsat-Sentinel-2 time series in semi-arid temperate steppe using deep learning",
+  "id": "openalex:W7167731063",
+  "title": "Improving satellite-based vegetation monitoring: A novel machine learning-based framework for unmixing Sun-Induced Fluorescence",
   "authors": [
-   "Wei Lu",
-   "Dafang Zhuang",
-   "Batu nacun"
+   "Mohammed Hajaldaw",
+   "Dainius Masiliū̄nas",
+   "Na Wang",
+   "C. Camino",
+   "Lammert Kooistra"
   ],
   "venue": "International Journal of Applied Earth Observation and Geoinformation",
   "venue_short": "JAG",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.jag.2026.105694",
+  "date": "2026-12-11",
+  "doi": "10.1016/j.jag.2026.105699",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105694",
-  "abstract": "Hay-making grasslands buffer seasonal mismatches between forage supply and livestock demand in northern China. Estimation of mowing dates is crucial for evaluating forage quality and sustainable vegetation recovery. However, the short mowing windows, natural senescence, and cloud cover complicate regional mowing-date estimation. We evaluated regression from Harmonized Landsat and Sentinel-2 (HLS) time series in Xilingol League, China. Six reflectance bands at 65 regularized 3-day steps were used to compare random forest, a one-dimensional convolutional neural network (1D-CNN), long short-term memory (LSTM), InceptionTime, and Light Inception with boosTing tEchnique (LITE) under spatial transfer across a meadow-to-typical-steppe gradient. Image-interpreted dates from HLS and daily 3-m PlanetScope time series supported transfer evaluation and two held-out tests. LITE and InceptionTime generally outperformed the other models, although neither was uniformly superior. On the held-out HLS tile, LITE achieved R 2 = 0.75 ± 0.03 and Mean Absolute Error (MAE) = 3.33 ± 0.16 days across three trials; its PlanetScope-referenced MAE was 3.17 days. LITE processed 10,000 pixels in 28.88 ms, offering the most favorable balance of transfer stability, test accuracy, and efficiency. SHapley Additive exPlanations (SHAP) emphasized red, near-infrared, and short-wave-infrared observations near mowing. The results support regional estimation of single-cut mowing dates in semi-arid temperate steppes, while transfer across years remains untested.",
+  "url": "https://doi.org/10.1016/j.jag.2026.105699",
+  "abstract": "Sun-Induced Fluorescence (SIF) serves as a promising proxy for photosynthesis, facilitating the monitoring of plant health and agricultural productivity. In recent decades, remote sensing has been increasingly used to monitor SIF at various scales, with satellite-based research primarily conducted using atmospheric chemistry satellites that have accidental SIF retrieval capabilities. However, the limited spatial resolution of these satellites makes it difficult to attribute observed SIF signals to specific vegetation types. This study aims to improve satellite-based vegetation monitoring by introducing a novel machine learning-based framework that utilizes finer spatial resolution satellite data and vegetation fraction maps to unmix SIF signals, thereby generating vegetation-specific SIF emission maps. The methodology involves training a random forest model on satellite data from the DLR Earth Sensing Imaging Spectrometer (DESIS) to predict fractional SIF values across three different vegetation classes (Crops, Mixed Vegetation, and Trees). Model performance is then evaluated using HyPlant airborne data acquired in 2020 and 2023, with the data aggregated to 30 m, 60 m, and 300 m to assess spatial scale dependency. The results show that the proposed framework can estimate vegetation-specific SIF emissions from DESIS data, with close agreement between reconstructed and retrieved SIF ( R 2 = 0.97, NRMSE = 3.23%). Furthermore, the evaluation with HyPlant data showed close agreement across the tested spatial scales and observation years ( R 2 > 0.87 , NRMSE < 10 % ). These results suggest potential for cross-sensor SIF unmixing without requiring sensor-specific model retraining. Future studies could explore the application of the proposed framework to SIF products from the upcoming Fluorescence EXplorer (FLEX) mission.",
   "citation_count": 0,
   "concepts": [
-   "Temperate climate",
-   "Estimation",
+   "Remote sensing",
+   "Vegetation (pathology)",
    "Environmental science"
   ],
   "source": "openalex",
@@ -220,71 +207,61 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7250218663",
-  "title": "Understanding the rhythm of metro ridership from the built environment using time-embedded geovisual explainable AI",
+  "id": "openalex:W7250375489",
+  "title": "Quantifying mass wasting of retrogressive thaw slumps along the Qinghai–Tibet engineering corridor",
   "authors": [
-   "Yongheng Feng",
-   "Peng Luo",
-   "Chuan Chen",
-   "Qingyu Wang",
-   "Yeming Lao",
-   "Lingbo Liu",
-   "Tengfei Huang",
-   "Jiaying Xue",
-   "Liqiu Meng"
+   "Chen Gong",
+   "Youhua Ran",
+   "Lin Liu"
   ],
   "venue": "International Journal of Applied Earth Observation and Geoinformation",
   "venue_short": "JAG",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.jag.2026.105720",
+  "date": "2026-12-11",
+  "doi": "10.1016/j.jag.2026.105728",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105720",
-  "abstract": "Metro ridership reflects the temporal rhythm of collective mobility, while its relationship with the built environment is often nonlinear, spatially heterogeneous, and temporally dynamic. Although machine-learning models can capture these complex relationships, their black-box nature limits their value for urban planning. Explainable artificial intelligence (XAI) provides feature-level interpretation, but conventional XAI analyses often lack explicit spatial and temporal context, and many existing studies examine different intraday periods using separately fitted models. To address these limitations, we propose Time-embedded geovisual XAI (GeoVisX), a unified analytical framework implemented through year-specific explainable models. Within each annual model, hour-of-day and day-of-week are embedded together with built environment variables, avoiding separate model fitting for predefined intraday periods such as morning peak, off-peak, and evening peak. The resulting SHAP contributions are jointly projected onto metro-station space and hourly–weekly timelines, enabling the nonlinear mechanisms linking the built environment and metro ridership to be interpreted across spatial and temporal dimensions. Using mobile signaling data from Tianjin for selected weeks in 2023, 2024, and 2025, the framework reveals pronounced intraday rhythms, spatially differentiated built environment effects, and interannual changes in variable contributions. The results also show that temporal and built environment variables provide complementary predictive information and that geographically distant stations may exhibit similar ridership-generating mechanisms. These findings demonstrate the value of integrating temporally embedded XAI with geovisual analytics for mechanism-oriented and spatially and temporally differentiated metro planning.",
+  "url": "https://doi.org/10.1016/j.jag.2026.105728",
+  "abstract": "The activity of retrogressive thaw slumps (RTSs) has increased significantly under climate warming. Quantifying RTS mass wasting is essential for assessing its effects on ecohydrology, carbon mobilisation and geohazards. However, most existing remote-sensing approaches focus on two-dimensional areal mapping, whereas regional-scale quantification of RTS volumetric dynamics remains challenging. In this study, we propose a multi-sensor framework that integrates annual PlanetScope mapping with SAMLoRA, Sentinel-1 SBAS-InSAR and ICESat-2-controlled ZY-3 stereo DSM differencing to characterise RTS three-dimensional evolution. Applying the framework along the Qinghai–Tibet Engineering Corridor showed that annual RTS count rose from 905 to 1,090, while cumulative disturbed area increased by 60.76% between 2019 and 2025. Freeze-thaw deformation within mapped RTS footprints had a mean relative vertical trend of − 4.63 ± 1.31 mm yr⁻ 1 . Across the Beiluhe hotspot, cumulative volume loss was 20.66 ± 2.30 million m 3 . Median object volume loss was 7,533 m 3 , and the largest 5% contributed 43.33% of the total volume loss. Area-volume allometric scaling followed a power-law relationship, indicating that larger areas of surface lowering were generally associated with greater thermokarst subsidence. By separating boundary change, deformation and volume loss, the framework identifies mass-wasting hotspots and supports regional assessment of sediment and carbon mobilisation and targeted monitoring of permafrost infrastructure.",
   "citation_count": 0,
   "concepts": [
-   "Built environment",
-   "Computer science",
-   "Analytics"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250224935",
-  "title": "Joint segmentation and corner learning for building footprint vectorization from high-resolution remote sensing imagery",
-  "authors": [
-   "Huaigang Huang",
-   "Ruisheng Wang",
-   "Kun Zhou",
-   "Jinpeng Lei",
-   "Zhentao Wu"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.jag.2026.105711",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226006278/pdf",
-  "url": "https://doi.org/10.1016/j.jag.2026.105711",
-  "abstract": "Accurate vector building footprints derived from high-resolution Earth observation (EO) imagery are fundamental to urban mapping, change monitoring, and disaster assessment. However, complex roof geometries, shadows, occlusions, and background clutter make reliable extraction difficult. Mask-based methods often produce jagged boundaries and redundant vertices after vectorization, whereas vector-based methods typically rely on multi-stage pipelines that accumulate errors. To address these limitations, we propose the Segmentation–Corner Vectorization Network ( SCVNet ), a concise framework for building footprint extraction. First, a DINOv3 -based asymmetric-scale encoder–decoder upsamples the input tensor before feature encoding to preserve fine spatial details and restores the original resolution in the decoder. Second, a dual-decoder framework jointly learns semantic segmentation and corner detection, enabling complementary semantic–geometric supervision. Finally, a semantics-enhanced mask–corner matching strategy supplements, assigns, and orders corners under mask guidance to generate regularized vector footprints. Among the DINOv3 -pretrained backbones, ConvNeXt - L with smaller inputs offers a favorable accuracy–speed balance, whereas ViT - L with enlarged inputs produces higher-quality polygons at greater computational cost.",
-  "citation_count": 0,
-  "concepts": [
-   "Vectorization (mathematics)",
-   "Computer science",
-   "Segmentation"
+   "Mass wasting",
+   "Permafrost",
+   "Volume (thermodynamics)"
   ],
   "source": "openalex",
   "topics": [
    "遥感",
-   "计算机视觉",
-   "机器学习"
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250398053",
+  "title": "Coverage diagnostics and target recalibration of forest biomass prediction intervals under spatial transfer",
+  "authors": [
+   "LiWei Deng",
+   "Lu Wang",
+   "Zhufang Kuang"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-11",
+  "doi": "10.1016/j.jag.2026.105729",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105729",
+  "abstract": "Forest biomass prediction intervals are routinely transferred to regions where their coverage has never been checked, yet it is unclear why they fail there and whether a different interval construction can prevent it. Applicability diagnostics flag unfamiliar environments but do not test coverage, and conformal studies rarely separate point-prediction error from the choice of interval construction. We held fitted random forests and data partitions fixed and varied only the interval construction in leave-one-domain-out transfers across 570 NEON plots (11 ecological domains, Sentinel-1/2 predictors), then repeated it on 50,428 FIA plots with inventory predictors. Transfer compressed predictions toward the source mean: domain mean error decreased with domain mean biomass (split-half Spearman ρ about − 0.9 in NEON; −0.55 in FIA). No construction removed the resulting deficits. Original-scale and square-root calibration left high-biomass forests undercovered (Pacific Northwest domain 48–62%), whereas log-scale calibration extended failure to low-biomass forests (Nevada 20%) without repairing the high-biomass end. Feature-space diagnostics detected only failures in novel domains: under log-scale intervals the dissimilarity index forecast coverage best, whereas under original-scale intervals no DI/AOA summary beat the predicted mean and the best forecast missed the high-biomass deficit. Airborne canopy height narrowed intervals but left the weakest domain at 59% coverage. In that domain, ten target labels restored nominal coverage at about three times the source width on original and square-root scales and 28 times on the log scale. Transferred biomass intervals therefore require local validation, and interval construction should be reported and tested as a substantive modelling choice.",
+  "citation_count": 0,
+  "concepts": [
+   "Statistics",
+   "Biomass (ecology)",
+   "Calibration"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
   ],
   "is_own": false
  }
