@@ -1,5 +1,103 @@
 [
  {
+  "id": "openalex:W7139919494",
+  "title": "Multi-modal building change detection for large-scale small changes: Benchmark and baseline",
+  "authors": [
+   "Ye Wang",
+   "Wei Lu",
+   "Zhihui You",
+   "Keyan Chen",
+   "Tongfei Liu",
+   "Kaiyu Li",
+   "Hongruixuan Chen",
+   "Qingling Shu",
+   "Feifei Sang",
+   "Sibao Chen"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-12",
+  "doi": "10.1016/j.isprsjprs.2026.11.052",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.052",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Change detection",
+   "Benchmark (surveying)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250718220",
+  "title": "A dual-reference dynamic fitting sea target transformation (DSTT) method for spaceborne one-dimensional L-band microwave interferometric radiometer",
+  "authors": [
+   "Bingxu Li",
+   "Hao Liu",
+   "Xing Tong",
+   "Donghao Han",
+   "Cheng Zhang"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-12",
+  "doi": "10.1080/15481603.2026.2775695",
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2775695?needAccess=true",
+  "url": "https://doi.org/10.1080/15481603.2026.2775695",
+  "abstract": "Spaceborne one-dimensional L-band microwave interferometric radiometers provide wide-swath ocean brightness temperature (TB) observations, but their reconstruction accuracy is limited by ill-posed inversion, antenna-pattern uncertainty, and Faraday-rotation-induced TB variability. For Microwave Imager Combined Active and Passive (MICAP) onboard the Chinese Ocean Salinity Mission (COSM), conventional fixed reference target transformation is insufficient because a fixed ocean reference scene cannot represent the global antenna-frame TB distribution under varying ionospheric conditions. Here, we propose a dual-reference dynamic fitting sea target transformation (DSTT) method, which dynamically combines two stable ocean reference regions from the Northern and Southern Hemispheres to construct a synthetic reference scene for each target observation. In MICAP L-radiometer ideal simulation, DSTT reduces the average single-polarization TB RMSE by approximately 42% and the polarization-averaged TB RMSE by 40% compared with STT. For MICAP in-orbit observations, DSTT reduces the corresponding RMSEs by approximately 25% and 20%, respectively. These results show that DSTT improves the representativeness of the differential reference region, reduces the residual visibility entering the ill-posed inversion, and provides a robust reconstruction approach with lower reconstruction errors for spaceborne one-dimensional L-band microwave interferometric radiometers.",
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Radiometer",
+   "Transformation (genetics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250730615",
+  "title": "Scene Structure Guidance Network: Unfolding Graph Partitioning into Spatial Feature Learning",
+  "authors": [
+   "Jisu Shin",
+   "Seunghyun Shin",
+   "Hae‐Gon Jeon"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-12",
+  "doi": "10.1007/s11263-026-03159-6",
+  "pdf": null,
+  "url": "https://doi.org/10.1007/s11263-026-03159-6",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Embedding",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7153041463",
   "title": "Fractional water detection with VIIRS and deep learning to enhance global flood mapping",
   "authors": [
@@ -170,98 +268,6 @@
   "topics": [
    "遥感",
    "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7167731063",
-  "title": "Improving satellite-based vegetation monitoring: A novel machine learning-based framework for unmixing Sun-Induced Fluorescence",
-  "authors": [
-   "Mohammed Hajaldaw",
-   "Dainius Masiliū̄nas",
-   "Na Wang",
-   "C. Camino",
-   "Lammert Kooistra"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-11",
-  "doi": "10.1016/j.jag.2026.105699",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105699",
-  "abstract": "Sun-Induced Fluorescence (SIF) serves as a promising proxy for photosynthesis, facilitating the monitoring of plant health and agricultural productivity. In recent decades, remote sensing has been increasingly used to monitor SIF at various scales, with satellite-based research primarily conducted using atmospheric chemistry satellites that have accidental SIF retrieval capabilities. However, the limited spatial resolution of these satellites makes it difficult to attribute observed SIF signals to specific vegetation types. This study aims to improve satellite-based vegetation monitoring by introducing a novel machine learning-based framework that utilizes finer spatial resolution satellite data and vegetation fraction maps to unmix SIF signals, thereby generating vegetation-specific SIF emission maps. The methodology involves training a random forest model on satellite data from the DLR Earth Sensing Imaging Spectrometer (DESIS) to predict fractional SIF values across three different vegetation classes (Crops, Mixed Vegetation, and Trees). Model performance is then evaluated using HyPlant airborne data acquired in 2020 and 2023, with the data aggregated to 30 m, 60 m, and 300 m to assess spatial scale dependency. The results show that the proposed framework can estimate vegetation-specific SIF emissions from DESIS data, with close agreement between reconstructed and retrieved SIF ( R 2 = 0.97, NRMSE = 3.23%). Furthermore, the evaluation with HyPlant data showed close agreement across the tested spatial scales and observation years ( R 2 > 0.87 , NRMSE < 10 % ). These results suggest potential for cross-sensor SIF unmixing without requiring sensor-specific model retraining. Future studies could explore the application of the proposed framework to SIF products from the upcoming Fluorescence EXplorer (FLEX) mission.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Vegetation (pathology)",
-   "Environmental science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250375489",
-  "title": "Quantifying mass wasting of retrogressive thaw slumps along the Qinghai–Tibet engineering corridor",
-  "authors": [
-   "Chen Gong",
-   "Youhua Ran",
-   "Lin Liu"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-11",
-  "doi": "10.1016/j.jag.2026.105728",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105728",
-  "abstract": "The activity of retrogressive thaw slumps (RTSs) has increased significantly under climate warming. Quantifying RTS mass wasting is essential for assessing its effects on ecohydrology, carbon mobilisation and geohazards. However, most existing remote-sensing approaches focus on two-dimensional areal mapping, whereas regional-scale quantification of RTS volumetric dynamics remains challenging. In this study, we propose a multi-sensor framework that integrates annual PlanetScope mapping with SAMLoRA, Sentinel-1 SBAS-InSAR and ICESat-2-controlled ZY-3 stereo DSM differencing to characterise RTS three-dimensional evolution. Applying the framework along the Qinghai–Tibet Engineering Corridor showed that annual RTS count rose from 905 to 1,090, while cumulative disturbed area increased by 60.76% between 2019 and 2025. Freeze-thaw deformation within mapped RTS footprints had a mean relative vertical trend of − 4.63 ± 1.31 mm yr⁻ 1 . Across the Beiluhe hotspot, cumulative volume loss was 20.66 ± 2.30 million m 3 . Median object volume loss was 7,533 m 3 , and the largest 5% contributed 43.33% of the total volume loss. Area-volume allometric scaling followed a power-law relationship, indicating that larger areas of surface lowering were generally associated with greater thermokarst subsidence. By separating boundary change, deformation and volume loss, the framework identifies mass-wasting hotspots and supports regional assessment of sediment and carbon mobilisation and targeted monitoring of permafrost infrastructure.",
-  "citation_count": 0,
-  "concepts": [
-   "Mass wasting",
-   "Permafrost",
-   "Volume (thermodynamics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250398053",
-  "title": "Coverage diagnostics and target recalibration of forest biomass prediction intervals under spatial transfer",
-  "authors": [
-   "LiWei Deng",
-   "Lu Wang",
-   "Zhufang Kuang"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-11",
-  "doi": "10.1016/j.jag.2026.105729",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105729",
-  "abstract": "Forest biomass prediction intervals are routinely transferred to regions where their coverage has never been checked, yet it is unclear why they fail there and whether a different interval construction can prevent it. Applicability diagnostics flag unfamiliar environments but do not test coverage, and conformal studies rarely separate point-prediction error from the choice of interval construction. We held fitted random forests and data partitions fixed and varied only the interval construction in leave-one-domain-out transfers across 570 NEON plots (11 ecological domains, Sentinel-1/2 predictors), then repeated it on 50,428 FIA plots with inventory predictors. Transfer compressed predictions toward the source mean: domain mean error decreased with domain mean biomass (split-half Spearman ρ about − 0.9 in NEON; −0.55 in FIA). No construction removed the resulting deficits. Original-scale and square-root calibration left high-biomass forests undercovered (Pacific Northwest domain 48–62%), whereas log-scale calibration extended failure to low-biomass forests (Nevada 20%) without repairing the high-biomass end. Feature-space diagnostics detected only failures in novel domains: under log-scale intervals the dissimilarity index forecast coverage best, whereas under original-scale intervals no DI/AOA summary beat the predicted mean and the best forecast missed the high-biomass deficit. Airborne canopy height narrowed intervals but left the weakest domain at 59% coverage. In that domain, ten target labels restored nominal coverage at about three times the source width on original and square-root scales and 28 times on the log scale. Transferred biomass intervals therefore require local validation, and interval construction should be reported and tested as a substantive modelling choice.",
-  "citation_count": 0,
-  "concepts": [
-   "Statistics",
-   "Biomass (ecology)",
-   "Calibration"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
   ],
   "is_own": false
  }
