@@ -1,5 +1,107 @@
 [
  {
+  "id": "openalex:W7250977918",
+  "title": "Satellite remote sensing of global net surface radiation and its components: Methods, validations, products, and applications",
+  "authors": [
+   "Bo‐Hui Tang",
+   "Huanyu Zhang",
+   "Yun Jiang",
+   "志伟 何",
+   "Y F Li",
+   "Wei Dong Fu",
+   "Lijia Cheng",
+   "Menglin Si"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-13",
+  "doi": "10.1016/j.rse.2026.115825",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115825",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Shortwave",
+   "Environmental science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7251311327",
+  "title": "Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis",
+  "authors": [
+   "Bruno Kadafi Cárdenas Morales",
+   "Saríah Fanny Oré Gálvez",
+   "Walter Victor Castro Aponte",
+   "Rubén Ñaupari Molina",
+   "Solón Dante Carhuallanqui Ibarra",
+   "C. H. W. Barnes",
+   "Juan Carlos Terres León",
+   "Diego Fernando Ducart",
+   "Henry Sanchez Cornejo",
+   "Luis De Los Santos Valladares"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-13",
+  "doi": "10.1016/j.jag.2026.105719",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105719",
+  "abstract": "Andean dry forests are highly fragmented and climatically variable ecosystems, yet their patch-level temporal dynamics remain poorly understood. We assessed vegetation change across 152 dry-forest patches in Huanta, Peru, using 12 semiannual Sentinel-2 observations from 2018 to 2024 and four vegetation indices (NDVI, SAVI, MSAVI, and EVI). We integrated patch-level Sen slopes, population and spatial-block inference, linear mixed-effects models, semiannual vegetation contrast analysis, patch-level clustering, and spatially validated machine learning. Although individual Mann–Kendall tests provided little evidence of significant patch-level trends after multiple-testing correction, 71–75% of patches exhibited negative Sen slopes across indices, and population-level bootstrap inference supported a consistent directional shift toward decline. Mixed-effects models provided complementary evidence of negative temporal effects after accounting for seasonality, semiannual precipitation, and patch-level environmental covariates. The strongest signal involved seasonal dynamics: 92–96% of patches showed declining calendar-based semiannual vegetation contrasts, with negative mean and median trends remaining robust under 2-, 3-, and 4-km spatial-block resampling, although this pattern was strongly sensitive to the inclusion of 2023. Clustering identified two descriptive patch typologies, separating relatively stable/lower-variability patches from declining/higher-variability patches. Temporally matched precipitation analyses revealed an exploratory, non-monotonic pattern of precipitation–vegetation associations across semiannual lags. Spatial cross-validation substantially reduced machine-learning performance relative to random partitioning, but Random Forest retained modest predictive skill for SAVI, MSAVI, and EVI (mean spatial R 2 = 0.161–0.174); held-out permutation importance consistently identified elevation as the strongest predictive contributor. These results reveal that Andean dry-forest change is expressed through both a population-level shift in vegetation trajectories and a spatially robust but temporally sensitive contraction of semiannual spectral contrasts, while remaining heterogeneous among forest patches. The study provides a reproducible patch-level framework for detecting and spatially validating subtle vegetation change in fragmented dryland landscapes.",
+  "citation_count": 0,
+  "concepts": [
+   "Vegetation (pathology)",
+   "Climate change",
+   "Population"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7251279397",
+  "title": "SAR-X: Spatial-Aware Regression for Generic Object Keypoint Localization",
+  "authors": [
+   "Dongkai Wang",
+   "Jiang Duan",
+   "Liangjian Wen",
+   "Rui Zhao",
+   "Shiliang Steven Zhang"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-13",
+  "doi": "10.1007/s11263-026-03150-1",
+  "pdf": null,
+  "url": "https://doi.org/10.1007/s11263-026-03150-1",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Artificial intelligence",
+   "Robustness (evolution)",
+   "Pattern recognition (psychology)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7139919494",
   "title": "Multi-modal building change detection for large-scale small changes: Benchmark and baseline",
   "authors": [
@@ -33,6 +135,37 @@
   "topics": [
    "遥感",
    "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250734427",
+  "title": "A vegetation-snow model to map meter-scale snow depth in interior Alaska",
+  "authors": [
+   "Caiyun Zhang",
+   "Thomas Alexander Douglas",
+   "David Brodylo",
+   "Dragos Vas",
+   "Lauren Bosche"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-12",
+  "doi": "10.1016/j.isprsjprs.2026.12.005",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.005",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Snow",
+   "Data assimilation",
+   "Downscaling"
+  ],
+  "source": "openalex",
+  "topics": [
+   "三维与几何"
   ],
   "is_own": false
  },
@@ -128,146 +261,6 @@
   "topics": [
    "计算机视觉",
    "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250330629",
-  "title": "A machine learning framework for linking in situ pigment measurements to satellite ocean color imagery: mapping phytoplankton functional groups in the Bohai and Yellow Seas of China",
-  "authors": [
-   "Yueqi Wang",
-   "Yujue Wang",
-   "Wang De",
-   "Meng Gao",
-   "Dongyan Liu"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-11",
-  "doi": "10.1016/j.isprsjprs.2026.12.006",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.006",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Ocean color",
-   "Satellite"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250347968",
-  "title": "Towards clean maps: timestamp-free moving object detection in mobile LiDAR point clouds via parallel-vector-field",
-  "authors": [
-   "Zhipeng Luo",
-   "Jonathan Li",
-   "Yiping Chen",
-   "Pengxin Chen",
-   "Hongxin Yang",
-   "Zhehao Wang"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-11",
-  "doi": "10.1016/j.isprsjprs.2026.12.004",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.004",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Point cloud",
-   "Computer science",
-   "Object detection"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250405543",
-  "title": "From optical phenological trajectories to topological reconstruction: A sample-efficient framework for long-term rice cropping system mapping",
-  "authors": [
-   "Xinyu Zhang",
-   "Qiong Hu",
-   "Zhiwen Cai",
-   "Juan Carlos Laso Bayas",
-   "Jingya Yang",
-   "Haodong Wei",
-   "谭杰扬 TAN Jieyang",
-   "Zicheng Liu",
-   "Minli XU",
-   "Qian Song",
-   "Liangzhi You",
-   "Baodong Xu"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-11",
-  "doi": "10.1016/j.isprsjprs.2026.12.012",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.012",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Phenology",
-   "Topology (electrical circuits)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250410640",
-  "title": "PhysTID: Physically-Motivated Spatio-Temporal Infrastructure Disaster Assessment from multi-temporal remote sensing imagery",
-  "authors": [
-   "Yidan Zhang",
-   "Tianqi Wang",
-   "Yingchao Feng",
-   "Xianghao Zhang",
-   "Wenhui Diao",
-   "Ning Li",
-   "Yu Liu",
-   "Chi Zhang"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-11",
-  "doi": "10.1016/j.isprsjprs.2026.11.043",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.043",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Computer science",
-   "Environmental science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
   ],
   "is_own": false
  }
