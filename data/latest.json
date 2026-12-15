@@ -1,31 +1,28 @@
 [
  {
-  "id": "openalex:W7250977918",
-  "title": "Satellite remote sensing of global net surface radiation and its components: Methods, validations, products, and applications",
+  "id": "openalex:W7251598185",
+  "title": "Quantifying morphology-associated building-shade surface thermal contrasts across 430 cities worldwide",
   "authors": [
-   "Bo‐Hui Tang",
-   "Huanyu Zhang",
-   "Yun Jiang",
-   "志伟 何",
-   "Y F Li",
-   "Wei Dong Fu",
-   "Lijia Cheng",
-   "Menglin Si"
+   "Yixuan Wang",
+   "Xuecao Li",
+   "Hantian Wu",
+   "Mengqing Geng",
+   "Bingfang Wu"
   ],
   "venue": "Remote Sensing of Environment",
   "venue_short": "RSE",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-13",
-  "doi": "10.1016/j.rse.2026.115825",
+  "date": "2026-12-14",
+  "doi": "10.1016/j.rse.2026.115827",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115825",
+  "url": "https://doi.org/10.1016/j.rse.2026.115827",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
    "Remote sensing",
-   "Shortwave",
-   "Environmental science"
+   "Environmental science",
+   "Thermal"
   ],
   "source": "openalex",
   "topics": [
@@ -34,66 +31,32 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7251311327",
-  "title": "Hidden vegetation decline and semiannual contrast contraction in Andean dry forests: A patch-level analysis",
+  "id": "openalex:W7153983360",
+  "title": "Towards lifelong aerial autonomy: Geometric memory management for continual visual place recognition in dynamic environments",
   "authors": [
-   "Bruno Kadafi Cárdenas Morales",
-   "Saríah Fanny Oré Gálvez",
-   "Walter Victor Castro Aponte",
-   "Rubén Ñaupari Molina",
-   "Solón Dante Carhuallanqui Ibarra",
-   "C. H. W. Barnes",
-   "Juan Carlos Terres León",
-   "Diego Fernando Ducart",
-   "Henry Sanchez Cornejo",
-   "Luis De Los Santos Valladares"
+   "Xingyu Shao",
+   "Zhiqiang Yan",
+   "Liangzheng Sun",
+   "Mengfan He",
+   "Chao Chen",
+   "Jinhui Zhang",
+   "Chunyu Li",
+   "Ziyang Meng"
   ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-13",
-  "doi": "10.1016/j.jag.2026.105719",
+  "date": "2026-12-14",
+  "doi": "10.1016/j.isprsjprs.2026.11.045",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105719",
-  "abstract": "Andean dry forests are highly fragmented and climatically variable ecosystems, yet their patch-level temporal dynamics remain poorly understood. We assessed vegetation change across 152 dry-forest patches in Huanta, Peru, using 12 semiannual Sentinel-2 observations from 2018 to 2024 and four vegetation indices (NDVI, SAVI, MSAVI, and EVI). We integrated patch-level Sen slopes, population and spatial-block inference, linear mixed-effects models, semiannual vegetation contrast analysis, patch-level clustering, and spatially validated machine learning. Although individual Mann–Kendall tests provided little evidence of significant patch-level trends after multiple-testing correction, 71–75% of patches exhibited negative Sen slopes across indices, and population-level bootstrap inference supported a consistent directional shift toward decline. Mixed-effects models provided complementary evidence of negative temporal effects after accounting for seasonality, semiannual precipitation, and patch-level environmental covariates. The strongest signal involved seasonal dynamics: 92–96% of patches showed declining calendar-based semiannual vegetation contrasts, with negative mean and median trends remaining robust under 2-, 3-, and 4-km spatial-block resampling, although this pattern was strongly sensitive to the inclusion of 2023. Clustering identified two descriptive patch typologies, separating relatively stable/lower-variability patches from declining/higher-variability patches. Temporally matched precipitation analyses revealed an exploratory, non-monotonic pattern of precipitation–vegetation associations across semiannual lags. Spatial cross-validation substantially reduced machine-learning performance relative to random partitioning, but Random Forest retained modest predictive skill for SAVI, MSAVI, and EVI (mean spatial R 2 = 0.161–0.174); held-out permutation importance consistently identified elevation as the strongest predictive contributor. These results reveal that Andean dry-forest change is expressed through both a population-level shift in vegetation trajectories and a spatially robust but temporally sensitive contraction of semiannual spectral contrasts, while remaining heterogeneous among forest patches. The study provides a reproducible patch-level framework for detecting and spatially validating subtle vegetation change in fragmented dryland landscapes.",
-  "citation_count": 0,
-  "concepts": [
-   "Vegetation (pathology)",
-   "Climate change",
-   "Population"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7251279397",
-  "title": "SAR-X: Spatial-Aware Regression for Generic Object Keypoint Localization",
-  "authors": [
-   "Dongkai Wang",
-   "Jiang Duan",
-   "Liangjian Wen",
-   "Rui Zhao",
-   "Shiliang Steven Zhang"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-13",
-  "doi": "10.1007/s11263-026-03150-1",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03150-1",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.045",
   "abstract": null,
-  "citation_count": 0,
+  "citation_count": 1,
   "concepts": [
-   "Artificial intelligence",
-   "Robustness (evolution)",
-   "Pattern recognition (psychology)"
+   "Computer science",
+   "Forgetting",
+   "Robustness (evolution)"
   ],
   "source": "openalex",
   "topics": [
@@ -102,164 +65,197 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7139919494",
-  "title": "Multi-modal building change detection for large-scale small changes: Benchmark and baseline",
+  "id": "openalex:W7251556464",
+  "title": "Multimodal fusion of SAR imagery and radio frequency kinematics: a Bayesian framework for robust vessel-iceberg discrimination",
   "authors": [
-   "Ye Wang",
-   "Wei Lu",
-   "Zhihui You",
-   "Keyan Chen",
-   "Tongfei Liu",
-   "Kaiyu Li",
-   "Hongruixuan Chen",
-   "Qingling Shu",
-   "Feifei Sang",
-   "Sibao Chen"
+   "Kevin Wells",
+   "Vasit Sagan",
+   "Felipe A. Lopes",
+   "Bishal Roy"
   ],
   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
   "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-12",
-  "doi": "10.1016/j.isprsjprs.2026.11.052",
+  "date": "2026-12-14",
+  "doi": "10.1016/j.isprsjprs.2026.12.029",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.052",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.029",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
    "Computer science",
-   "Change detection",
-   "Benchmark (surveying)"
+   "Artificial intelligence",
+   "Computer vision"
   ],
   "source": "openalex",
   "topics": [
    "遥感",
-   "计算机视觉"
+   "计算机视觉",
+   "多模态"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7250734427",
-  "title": "A vegetation-snow model to map meter-scale snow depth in interior Alaska",
+  "id": "openalex:W7251565876",
+  "title": "A topology-aware detection framework for accuracy-anomalous images in satellite image blocks",
   "authors": [
-   "Caiyun Zhang",
-   "Thomas Alexander Douglas",
-   "David Brodylo",
-   "Dragos Vas",
-   "Lauren Bosche"
+   "Yan Zhao",
+   "Yingdong Pi",
+   "Mi Wang",
+   "Deren Li",
+   "Haiming Zhang",
+   "Xin Li"
   ],
   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
   "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-12",
-  "doi": "10.1016/j.isprsjprs.2026.12.005",
+  "date": "2026-12-14",
+  "doi": "10.1016/j.isprsjprs.2026.12.009",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.005",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.009",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "Snow",
-   "Data assimilation",
-   "Downscaling"
+   "Computer science",
+   "Reference frame",
+   "Anomaly detection"
   ],
   "source": "openalex",
   "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7251987086",
+  "title": "Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching",
+  "authors": [
+   "Wei Ma",
+   "Long Chen",
+   "Jianping Pan",
+   "Liang Ge",
+   "Qingquan Li"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-14",
+  "doi": "10.1016/j.isprsjprs.2026.12.007",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.007",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Joint (building)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7250718220",
-  "title": "A dual-reference dynamic fitting sea target transformation (DSTT) method for spaceborne one-dimensional L-band microwave interferometric radiometer",
+  "id": "openalex:W7252299318",
+  "title": "A multi-parameter collaborative sampling framework for representative ground observations at satellite pixel scales",
   "authors": [
-   "Bingxu Li",
-   "Hao Liu",
-   "Xing Tong",
-   "Donghao Han",
-   "Cheng Zhang"
+   "Xiaodan Wu",
+   "Xianglei Du",
+   "Jian Zhao",
+   "Jianguang Wen",
+   "Qicheng Zeng",
+   "Yukun Li",
+   "Gaofei Yin",
+   "Xiaojun Li",
+   "Qing Xiao"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-14",
+  "doi": "10.1016/j.isprsjprs.2026.12.023",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.023",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Satellite",
+   "Pixel"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252135751",
+  "title": "Exploring complementarity towards enhanced remote sensing foundation models",
+  "authors": [
+   "Davide Piccinini",
+   "Andrea Bordone Molini",
+   "Diego Valsesia",
+   "Enrico Magli"
   ],
   "venue": "GIScience & Remote Sensing",
   "venue_short": "GISci. Remote Sens.",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-12",
-  "doi": "10.1080/15481603.2026.2775695",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2775695?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2775695",
-  "abstract": "Spaceborne one-dimensional L-band microwave interferometric radiometers provide wide-swath ocean brightness temperature (TB) observations, but their reconstruction accuracy is limited by ill-posed inversion, antenna-pattern uncertainty, and Faraday-rotation-induced TB variability. For Microwave Imager Combined Active and Passive (MICAP) onboard the Chinese Ocean Salinity Mission (COSM), conventional fixed reference target transformation is insufficient because a fixed ocean reference scene cannot represent the global antenna-frame TB distribution under varying ionospheric conditions. Here, we propose a dual-reference dynamic fitting sea target transformation (DSTT) method, which dynamically combines two stable ocean reference regions from the Northern and Southern Hemispheres to construct a synthetic reference scene for each target observation. In MICAP L-radiometer ideal simulation, DSTT reduces the average single-polarization TB RMSE by approximately 42% and the polarization-averaged TB RMSE by 40% compared with STT. For MICAP in-orbit observations, DSTT reduces the corresponding RMSEs by approximately 25% and 20%, respectively. These results show that DSTT improves the representativeness of the differential reference region, reduces the residual visibility entering the ill-posed inversion, and provides a robust reconstruction approach with lower reconstruction errors for spaceborne one-dimensional L-band microwave interferometric radiometers.",
+  "date": "2026-12-14",
+  "doi": "10.1080/15481603.2026.2775164",
+  "pdf": null,
+  "url": "https://doi.org/10.1080/15481603.2026.2775164",
+  "abstract": "Foundation models are rapidly becoming central to remote sensing, driven by the pursuit of general representations that transfer across sensors and tasks. However, the large variety of sensors, modalities, spatial and temporal resolutions, data mixtures, and pretraining objectives makes the design of a single truly foundational model challenging. Different design choices produce distinct inductive biases, representation geometries, and failure modes, and there is not yet a catch-all solution, even among the best-performing remote sensing foundation models (RSFMs). This raises two related questions: whether current RSFMs encode genuinely complementary information, and whether such complementarity can be identified and exploited to improve downstream performance beyond the capabilities of any individual model. In this paper, we analyze four state-of-the-art RSFMs—DOFA, TerraMind, Prithvi, and RemoteCLIP—which span sensor-flexible spectral modeling, multimodal masked pretraining, spatio-temporal reconstruction, and vision-language contrastive learning. We first study their predictions on image classification and semantic segmentation and interpret the Jaccard distance between RSFM failure sets as a Complementarity Index (CI), an error-based measure of model complementarity. This analysis reveals diverse prediction failures across multiple model pairs. We further quantify the similarity of embeddings produced by different frozen backbones using centered kernel alignment (CKA), which uncovers high dissimilarity between representations of certain model pairs. Finally, we show that oracle selection reveals large headroom for model pairs. Based on this evidence, we design a scalable mixer that performs inter-model fusion at the backbone representation level while keeping all pretrained encoders frozen. The mixer spatially aligns heterogeneous single- or multi-scale feature maps, normalizes cross-model scale and shift, and learns per-pixel gates that adaptively weight each backbone before a lightweight projection consolidates the result into a fixed-width representation for a task-specific decoder. We evaluate pairwise and three-model fusion on six benchmarks covering multispectral, SAR, RGB, and bi-temporal imagery and spanning scene classification, semantic segmentation, and change detection. On each benchmark, at least one learned pair improves upon the strongest single-model baseline, and at least one learned triplet improves upon the strongest learned pair. The largest improvements frequently involve configurations containing at least one strong individual backbone and additional models with different pretraining characteristics, consistent with the potential benefit of complementary representations; importantly, even weaker standalone models can improve stronger ones when their representations are sufficiently distinct. Finally, fusion gains correlate with both higher CI and lower CKA, suggesting that error diversity and embedding similarity can guide model selection before exhaustive fusion experiments. An architectural ablation further shows that explicit localized gating is generally more effective than simple concatenation or generic cross-model attention mechanisms. These results show that current RSFMs are better viewed as a complementary ecosystem than as candidates for a single universal backbone, and that adaptive backbone-level mixing provides a practical way to overcome limitations imposed by individual architectures and pretraining procedures without retraining large encoders from scratch.",
   "citation_count": 0,
   "concepts": [
-   "Remote sensing",
-   "Radiometer",
-   "Transformation (genetics)"
+   "Jaccard index",
+   "Complementarity (molecular biology)",
+   "Computer science"
   ],
   "source": "openalex",
   "topics": [
    "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250730615",
-  "title": "Scene Structure Guidance Network: Unfolding Graph Partitioning into Spatial Feature Learning",
-  "authors": [
-   "Jisu Shin",
-   "Seunghyun Shin",
-   "Hae‐Gon Jeon"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-12",
-  "doi": "10.1007/s11263-026-03159-6",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03159-6",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Embedding",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
+   "计算机视觉",
    "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7153041463",
-  "title": "Fractional water detection with VIIRS and deep learning to enhance global flood mapping",
+  "id": "openalex:W7252080563",
+  "title": "Correction to “A Time-Consistency Curriculum for Learning From Instance-Dependent Noisy Labels”",
   "authors": [
-   "Alex Saunders",
-   "Jonathan Giezendanner",
-   "Beth Tellman",
-   "D. A. Slayback",
-   "Frederick S. Policelli",
-   "Rui Zhang",
-   "Rohit Mukherjee"
+   "Songhua Wu",
+   "Tianyi Zhou",
+   "Yuxuan Du",
+   "Jun Yu",
+   "Bo Han",
+   "Tongliang Liu"
   ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-11",
-  "doi": "10.1016/j.rse.2026.115826",
+  "date": "2026-12-14",
+  "doi": "10.1109/tpami.2026.3744167",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115826",
+  "url": "https://doi.org/10.1109/tpami.2026.3744167",
   "abstract": null,
-  "citation_count": 1,
+  "citation_count": 0,
   "concepts": [
-   "Visible Infrared Imaging Radiometer Suite",
-   "Flood myth",
-   "Moderate-resolution imaging spectroradiometer"
+   "Computer science",
+   "Artificial intelligence",
+   "Curriculum"
   ],
   "source": "openalex",
   "topics": [
-   "计算机视觉",
    "机器学习"
   ],
   "is_own": false
