@@ -1,194 +1,238 @@
 [
  {
-  "id": "openalex:W7251598185",
-  "title": "Quantifying morphology-associated building-shade surface thermal contrasts across 430 cities worldwide",
+  "id": "openalex:W7167594637",
+  "title": "Mapping within-crown orchard leaf chlorophyll content from UAV hyperspectral imagery: a lab-to-UAV transfer framework combining spectral invariants and physical/empirical models",
   "authors": [
-   "Yixuan Wang",
-   "Xuecao Li",
-   "Hantian Wu",
-   "Mengqing Geng",
-   "Bingfang Wu"
+   "Nathan Sikora",
+   "Sylvain Jay",
+   "Karine R. M. Adeline"
   ],
   "venue": "Remote Sensing of Environment",
   "venue_short": "RSE",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.rse.2026.115827",
+  "date": "2026-12-15",
+  "doi": "10.1016/j.rse.2026.115824",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115827",
-  "abstract": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115824",
+  "abstract": "Leaf chlorophyll content (Cab) is a key indicator of photosynthetic activity and nutritional stress in orchard trees, yet its pixelwise retrieval from centimetric UAV hyperspectral imagery remains challenging due to the strong illumination heterogeneity induced by canopy structure and sun-sensor geometry. A lab-to-UAV transfer framework was therefore developed to estimate within-crown Cab from UAV imagery of apricot and peach trees. First, a physical method (PROSPECT-D inversion) and an empirical one (Partial Least Squares Regression, PLSR) were evaluated on leaf-scale laboratory measurements. An exhaustive search over 820 spectral subdomains (400–800 nm) identified the 700–750 nm red-edge region as optimal for both, yielding RMSE of 3.5 and 2.8 µg·cm⁻² for PROSPECT-D and PLSR, respectively. These models were then applied to an independent UAV dataset acquired at 1.35 cm resolution in June and September 2024. Applied directly to top-of-canopy reflectance, both methods failed (RMSE ≥ 16.1 µg·cm⁻²). The physically-based illumination correction of Ihalainen et al. (2023), based on spectral invariant theory, was therefore applied. Combined with the optimal subdomain, it reduced RMSE to 4.2 and 4.8 µg·cm⁻², approaching laboratory-scale accuracy. Beyond tree-averaged estimates, the framework also substantially improved within-crown Cab distributions: the mean Wasserstein distance between UAV-derived and ground-measured distributions decreased from 14.8 to 4.3 µg·cm⁻² for PROSPECT-D and from 44.3 to 4.8 µg·cm⁻² for PLSR. Consistent performance was observed across acquisitions with contrasting solar illumination and across cultivars over two orchards, supporting the framework's suitability for multi-temporal orchard monitoring.",
   "citation_count": 0,
   "concepts": [
+   "Hyperspectral imaging",
    "Remote sensing",
-   "Environmental science",
-   "Thermal"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7153983360",
-  "title": "Towards lifelong aerial autonomy: Geometric memory management for continual visual place recognition in dynamic environments",
-  "authors": [
-   "Xingyu Shao",
-   "Zhiqiang Yan",
-   "Liangzheng Sun",
-   "Mengfan He",
-   "Chao Chen",
-   "Jinhui Zhang",
-   "Chunyu Li",
-   "Ziyang Meng"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.isprsjprs.2026.11.045",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.045",
-  "abstract": null,
-  "citation_count": 1,
-  "concepts": [
-   "Computer science",
-   "Forgetting",
-   "Robustness (evolution)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7251556464",
-  "title": "Multimodal fusion of SAR imagery and radio frequency kinematics: a Bayesian framework for robust vessel-iceberg discrimination",
-  "authors": [
-   "Kevin Wells",
-   "Vasit Sagan",
-   "Felipe A. Lopes",
-   "Bishal Roy"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.isprsjprs.2026.12.029",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.029",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Computer vision"
+   "Mean squared error"
   ],
   "source": "openalex",
   "topics": [
    "遥感",
    "计算机视觉",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7251565876",
-  "title": "A topology-aware detection framework for accuracy-anomalous images in satellite image blocks",
-  "authors": [
-   "Yan Zhao",
-   "Yingdong Pi",
-   "Mi Wang",
-   "Deren Li",
-   "Haiming Zhang",
-   "Xin Li"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.isprsjprs.2026.12.009",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.009",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Reference frame",
-   "Anomaly detection"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7251987086",
-  "title": "Adaptive cross-modal feature learning with joint detection and description for image-to-point cloud matching",
-  "authors": [
-   "Wei Ma",
-   "Long Chen",
-   "Jianping Pan",
-   "Liang Ge",
-   "Qingquan Li"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.isprsjprs.2026.12.007",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.007",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Joint (building)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7252299318",
-  "title": "A multi-parameter collaborative sampling framework for representative ground observations at satellite pixel scales",
+  "id": "openalex:W7252408636",
+  "title": "Hydrologically structured GNSS–GRACE inversion for spatially refined terrestrial water storage and drought characterization across China's major river basins",
   "authors": [
-   "Xiaodan Wu",
-   "Xianglei Du",
-   "Jian Zhao",
-   "Jianguang Wen",
-   "Qicheng Zeng",
-   "Yukun Li",
-   "Gaofei Yin",
-   "Xiaojun Li",
-   "Qing Xiao"
+   "Hai Zhu",
+   "Kejie Chen",
+   "Wenfeng Cui",
+   "Junguo Liu",
+   "Qingfeng Hu",
+   "Long Sun",
+   "Min Li",
+   "Yidong Lou",
+   "Xiaolei Wang",
+   "Chuang Shi"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-15",
+  "doi": "10.1016/j.rse.2026.115828",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115828",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Geodetic datum",
+   "Inversion (geology)",
+   "Environmental science"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252478312",
+  "title": "Nationwide sub-metre urban tree canopy mapping across 340 Chinese cities with iterative pseudo-label rectification",
+  "authors": [
+   "Zeqing Wang",
+   "Yongqing Bai",
+   "Yulong Ding",
+   "Yixiang Li",
+   "Zhaoming Wu",
+   "Feng Zhao",
+   "Baipeng Li",
+   "Xuan Yang",
+   "Xiaoyi Wang",
+   "Caixia Liu",
+   "Zhengchao Chen"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-15",
+  "doi": "10.1016/j.rse.2026.115822",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115822",
+  "abstract": "Accurate mapping of urban tree canopy (UTC) structure is important for urban ecological analysis, yet publicly available sub-metre UTC datasets covering hundreds of Chinese cities remain limited. Here we produce a circa-2020 UTC composite for the built-up areas of 340 Chinese cities, including prefecture-level-and-above cities, Hong Kong, Macao, and Taipei. Using 0.8 m Gaofen-2 (GF-2) satellite imagery, we applied Iterative Pseudo-Label Rectification (IPLR), a practical, stage-wise workflow that combines patch-level spatial agreement with confidence-guided bidirectional pixel correction. On 516 manually delineated validation patches, the resulting maps achieved an F1 score of 0.924, an IoU of 0.860, and a Boundary F1 of 0.828. Mean F1 scores were 0.873 for the five city-level hold-outs and 0.877 for the three within-city spatial hold-outs. Controlled degradation of the same inputs from 0.8 to 3.0 m reduced F1, IoU, and Boundary F1 by 3.90, 6.70, and 14.20 percentage points, respectively, indicating that canopy-boundary delineation was particularly sensitive to spatial-detail loss. The resulting circa-2020 product provides a consistent sub-metre baseline for comparing UTC extent and spatial configuration across 340 Chinese cities.",
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Baseline (sea)",
+   "Boundary (topology)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250036776",
+  "title": "High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings",
+  "authors": [
+   "Jimin Hwang",
+   "Hunsoo Song"
   ],
   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
   "venue_short": "ISPRS JPRS",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.isprsjprs.2026.12.023",
+  "date": "2026-12-15",
+  "doi": "10.1016/j.isprsjprs.2026.11.051",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.023",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.051",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "Remote sensing",
-   "Satellite",
-   "Pixel"
+   "Elevation (ballistics)",
+   "Geospatial analysis",
+   "Digital elevation model"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252390768",
+  "title": "PARTS-aircraft and PARTS-Net: A part-annotated dataset and part-aware framework for fine-grained aircraft classification in high-resolution satellite imagery",
+  "authors": [
+   "Jianxing Yang",
+   "Jinnan Gong",
+   "Shuyi Feng",
+   "Deng Songfeng",
+   "Hengxiang He",
+   "Xuan Wang",
+   "Yi Gong",
+   "Tianjun Shi"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-15",
+  "doi": "10.1016/j.isprsjprs.2026.11.048",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.048",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Discriminative model",
+   "Computer science",
+   "Representation (politics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252459936",
+  "title": "From biocrust organic constituents to spaceborne mapping: A transferable hyperspectral framework for drylands",
+  "authors": [
+   "Arnon Karnieli",
+   "Yang Chen",
+   "Stefanie Herrmann",
+   "Fujiang Ji",
+   "Eugène Marais",
+   "Juan F. Martínez-Sánchez",
+   "Klil Noy",
+   "Natalya Panov",
+   "Emilio Rodríguez‐Caballero",
+   "Micha Silver",
+   "Sasha C. Reed",
+   "William Kolby Smith",
+   "Miguel L. Villarreal",
+   "Bettina Weber",
+   "Eli Zaady"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-15",
+  "doi": "10.1016/j.isprsjprs.2026.12.014",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.014",
+  "abstract": "Biological soil crusts (biocrusts) are widespread in drylands, yet large-scale monitoring remains challenging because conventional remote sensing approaches rely primarily on surface brightness or greenness. Here, a constituent-based framework was developed for mapping biocrusts using diagnostic spectral responses associated with photosynthetic and protective pigments, soil organic matter, and cellulose. Spectral measurements from eight dryland regions worldwide were analyzed using Partial Least Squares – Regression and Partial Least Squares – Discriminant Analysis to identify spectrally important regions and evaluate discrimination among biocrusts, substrates, moisture conditions, and functional groups. Five consistent spectral regions were identified in the near-ultraviolet, blue, red, near-infrared, and shortwave-infrared domains, with mean wavelengths of 361, 462, 689, 902, and 2056 nm, respectively. These features were incorporated into five constituent-related spectral indices, the Crust Index, Normalized Difference Vegetation Index, Scytonemin Index, Biocrust Organic Matter Index, and Satellite Cellulose Absorption Index, and applied to EnMAP and EMIT hyperspectral imagery. EnMAP data demonstrated a pronounced contrast between biocrust-covered dunes in the northwestern Negev and disturbed dunes in adjacent Sinai across all indices, whereas EMIT-derived data captured the regional rainfall gradient and short-term greening following precipitation. EMIT’s near-ultraviolet coverage additionally enabled spaceborne mapping of the scytonemin-related index. Comparisons with Landsat-9 and Sentinel-2 multispectral data revealed complementary sensor capabilities but also systematic differences in index distributions, indicating that sensor-specific calibration is required. EMIT, equipped with a 14-bit sensor, produces higher-contrast images than the other sensors. The proposed framework provides a physically and biologically interpretable basis for extending biocrust monitoring from field spectroscopy to regional and potentially global satellite observations.",
+  "citation_count": 0,
+  "concepts": [
+   "Hyperspectral imaging",
+   "Multispectral image",
+   "Remote sensing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252451340",
+  "title": "Hybrid RTM-ML retrieval of leaf area index from multi-temporal PRISMA hyperspectral data across crop growth stages",
+  "authors": [
+   "Mamta Kumari",
+   "Abhishek Chakraborty",
+   "Rajyasri Adhikari",
+   "Karun Kumar Choudhary",
+   "Ramkrushna Gandhiji Idapuganti",
+   "Ashutosh Panda",
+   "S Gowtham",
+   "Parichay S. Raju",
+   "Vemuri Muthayya Chowdary",
+   "Prakash Chauhan"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-15",
+  "doi": "10.1016/j.jag.2026.105724",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105724",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Hyperspectral imaging",
+   "Leaf area index",
+   "Crop"
   ],
   "source": "openalex",
   "topics": [
@@ -197,67 +241,33 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7252135751",
-  "title": "Exploring complementarity towards enhanced remote sensing foundation models",
+  "id": "openalex:W7252419071",
+  "title": "Spatiotemporal patterns of crop landscape fragmentation in China from 2001 to 2024",
   "authors": [
-   "Davide Piccinini",
-   "Andrea Bordone Molini",
-   "Diego Valsesia",
-   "Enrico Magli"
+   "Yangyang Fu",
+   "Chaoqing Song",
+   "Xiaojuan Huang",
+   "Wenping Yuan",
+   "Xiuzhi Chen",
+   "Jie Dong"
   ],
   "venue": "GIScience & Remote Sensing",
   "venue_short": "GISci. Remote Sens.",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1080/15481603.2026.2775164",
+  "date": "2026-12-15",
+  "doi": "10.1080/15481603.2026.2772147",
   "pdf": null,
-  "url": "https://doi.org/10.1080/15481603.2026.2775164",
-  "abstract": "Foundation models are rapidly becoming central to remote sensing, driven by the pursuit of general representations that transfer across sensors and tasks. However, the large variety of sensors, modalities, spatial and temporal resolutions, data mixtures, and pretraining objectives makes the design of a single truly foundational model challenging. Different design choices produce distinct inductive biases, representation geometries, and failure modes, and there is not yet a catch-all solution, even among the best-performing remote sensing foundation models (RSFMs). This raises two related questions: whether current RSFMs encode genuinely complementary information, and whether such complementarity can be identified and exploited to improve downstream performance beyond the capabilities of any individual model. In this paper, we analyze four state-of-the-art RSFMs—DOFA, TerraMind, Prithvi, and RemoteCLIP—which span sensor-flexible spectral modeling, multimodal masked pretraining, spatio-temporal reconstruction, and vision-language contrastive learning. We first study their predictions on image classification and semantic segmentation and interpret the Jaccard distance between RSFM failure sets as a Complementarity Index (CI), an error-based measure of model complementarity. This analysis reveals diverse prediction failures across multiple model pairs. We further quantify the similarity of embeddings produced by different frozen backbones using centered kernel alignment (CKA), which uncovers high dissimilarity between representations of certain model pairs. Finally, we show that oracle selection reveals large headroom for model pairs. Based on this evidence, we design a scalable mixer that performs inter-model fusion at the backbone representation level while keeping all pretrained encoders frozen. The mixer spatially aligns heterogeneous single- or multi-scale feature maps, normalizes cross-model scale and shift, and learns per-pixel gates that adaptively weight each backbone before a lightweight projection consolidates the result into a fixed-width representation for a task-specific decoder. We evaluate pairwise and three-model fusion on six benchmarks covering multispectral, SAR, RGB, and bi-temporal imagery and spanning scene classification, semantic segmentation, and change detection. On each benchmark, at least one learned pair improves upon the strongest single-model baseline, and at least one learned triplet improves upon the strongest learned pair. The largest improvements frequently involve configurations containing at least one strong individual backbone and additional models with different pretraining characteristics, consistent with the potential benefit of complementary representations; importantly, even weaker standalone models can improve stronger ones when their representations are sufficiently distinct. Finally, fusion gains correlate with both higher CI and lower CKA, suggesting that error diversity and embedding similarity can guide model selection before exhaustive fusion experiments. An architectural ablation further shows that explicit localized gating is generally more effective than simple concatenation or generic cross-model attention mechanisms. These results show that current RSFMs are better viewed as a complementary ecosystem than as candidates for a single universal backbone, and that adaptive backbone-level mixing provides a practical way to overcome limitations imposed by individual architectures and pretraining procedures without retraining large encoders from scratch.",
+  "url": "https://doi.org/10.1080/15481603.2026.2772147",
+  "abstract": "Agricultural landscapes across China exhibit pronounced spatial heterogeneity; however, the long-term dynamics of crop landscape fragmentation remain insufficiently quantified. Using a 30-m resolution dataset encompassing major crops and crop rotation systems nationwide, we mapped the spatial distribution of crop landscape fragmentation and examined its evolution from 2001 to 2024. Our results reveal a largely stable fragmentation regime across space and time. Crop landscape fragmentation index (CLFI) values are largely concentrated between 0.3 and 0.5, and more than 70% of grid cells show no statistically significant change over the past two decades. Further analysis identifies crop area (CA) as the principal factor of spatiotemporal variation in CLFI. A two-dimensional framework integrating CA and CLFI trends indicates that stable CA–CLFI pattern characterize approximately 66% of crop types and rotation systems, underscoring strong structural persistence in China’s crop landscapes. Moreover, CLFI exhibits a nonlinear, threshold-dependent response to CA. CLFI increases with expanding CA, but this effect weakens once CA exceeds approximately one-third of the landscape, indicating a clear threshold. Collectively, this crop-scale assessment provides a systematic and quantitative characterization of agricultural landscape fragmentation in China and establishes a scientific basis for sustainable agricultural planning.",
   "citation_count": 0,
   "concepts": [
-   "Jaccard index",
-   "Complementarity (molecular biology)",
-   "Computer science"
+   "Fragmentation (computing)",
+   "Geography",
+   "Crop"
   ],
   "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252080563",
-  "title": "Correction to “A Time-Consistency Curriculum for Learning From Instance-Dependent Noisy Labels”",
-  "authors": [
-   "Songhua Wu",
-   "Tianyi Zhou",
-   "Yuxuan Du",
-   "Jun Yu",
-   "Bo Han",
-   "Tongliang Liu"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1109/tpami.2026.3744167",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3744167",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Curriculum"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习"
-  ],
+  "topics": [],
   "is_own": false
  }
 ]
