@@ -1,273 +1,257 @@
 [
  {
-  "id": "openalex:W7167594637",
-  "title": "Mapping within-crown orchard leaf chlorophyll content from UAV hyperspectral imagery: a lab-to-UAV transfer framework combining spectral invariants and physical/empirical models",
+  "id": "arxiv:2612.25821v1",
+  "title": "It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation",
   "authors": [
-   "Nathan Sikora",
-   "Sylvain Jay",
-   "Karine R. M. Adeline"
+   "Jayaraman J. Thiagarajan",
+   "Rushil Anirudh",
+   "Mahima Chaudhary"
   ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-15",
-  "doi": "10.1016/j.rse.2026.115824",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115824",
-  "abstract": "Leaf chlorophyll content (Cab) is a key indicator of photosynthetic activity and nutritional stress in orchard trees, yet its pixelwise retrieval from centimetric UAV hyperspectral imagery remains challenging due to the strong illumination heterogeneity induced by canopy structure and sun-sensor geometry. A lab-to-UAV transfer framework was therefore developed to estimate within-crown Cab from UAV imagery of apricot and peach trees. First, a physical method (PROSPECT-D inversion) and an empirical one (Partial Least Squares Regression, PLSR) were evaluated on leaf-scale laboratory measurements. An exhaustive search over 820 spectral subdomains (400–800 nm) identified the 700–750 nm red-edge region as optimal for both, yielding RMSE of 3.5 and 2.8 µg·cm⁻² for PROSPECT-D and PLSR, respectively. These models were then applied to an independent UAV dataset acquired at 1.35 cm resolution in June and September 2024. Applied directly to top-of-canopy reflectance, both methods failed (RMSE ≥ 16.1 µg·cm⁻²). The physically-based illumination correction of Ihalainen et al. (2023), based on spectral invariant theory, was therefore applied. Combined with the optimal subdomain, it reduced RMSE to 4.2 and 4.8 µg·cm⁻², approaching laboratory-scale accuracy. Beyond tree-averaged estimates, the framework also substantially improved within-crown Cab distributions: the mean Wasserstein distance between UAV-derived and ground-measured distributions decreased from 14.8 to 4.3 µg·cm⁻² for PROSPECT-D and from 44.3 to 4.8 µg·cm⁻² for PLSR. Consistent performance was observed across acquisitions with contrasting solar illumination and across cultivars over two orchards, supporting the framework's suitability for multi-temporal orchard monitoring.",
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.25821v1",
+  "url": "https://arxiv.org/abs/2612.25821v1",
+  "abstract": "In natural images, vision foundation models (FMs) have converged on three observations. A single frozen backbone serves many tasks with light heads, vision transformers (ViTs) perform on par with convolutional networks (CNNs), and a generalist matches domain specialists. 3D medical FMs follow this recipe, but in segmentation the observations have not held. ViT FMs trail CNN FMs, frozen FMs trail nnU-Net trained from scratch, and generalists often trail modality specialists. We show that the decoder rather than the representation is largely responsible. We introduce GRAFF (Grid-Resolved Aggregation of Frozen Features), a decoder for frozen plain ViTs that fuses all tapped depths on one token grid, aggregates context before restoring resolution and reads the shallow depths through per-token linear lifts. It handles tokens of any size and shape and is matched in size to standard decoders. With GRAFF, all three observations hold. On the CNN and the ViT of nnFoundation, which share their corpus and objective, GRAFF reverses the ranking on ten MRI tasks, so that the frozen ViT exceeds the frozen CNN in mean Dice, and closes 47\\% to 71\\% of the gap to nnU-Net that existing decoders leave. To test whether a stronger representation closes the remaining 3.2 points, we read VoxForge, a recent generalist ViT, with the same decoder, and it comes within 0.4 points of nnU-Net. Read by GRAFF, both frozen generalists outperform modality-specialist FMs on MRI and on CT.",
   "citation_count": 0,
   "concepts": [
-   "Hyperspectral imaging",
-   "Remote sensing",
-   "Mean squared error"
+   "cs.CV"
   ],
-  "source": "openalex",
+  "arxiv_id": "2612.25821v1",
+  "source": "arxiv",
   "topics": [
-   "遥感",
    "计算机视觉",
+   "机器学习",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7252408636",
-  "title": "Hydrologically structured GNSS–GRACE inversion for spatially refined terrestrial water storage and drought characterization across China's major river basins",
+  "id": "arxiv:2612.25684v1",
+  "title": "Closed-Loop Physical Adversarial Attacks Against SAR Target Recognition via Incremental 3-D Coherent Scattering",
   "authors": [
-   "Hai Zhu",
-   "Kejie Chen",
-   "Wenfeng Cui",
-   "Junguo Liu",
-   "Qingfeng Hu",
-   "Long Sun",
-   "Min Li",
-   "Yidong Lou",
-   "Xiaolei Wang",
-   "Chuang Shi"
+   "Shuo Wang",
+   "Dayong Tian",
+   "Xiaoyang Li"
   ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-15",
-  "doi": "10.1016/j.rse.2026.115828",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115828",
-  "abstract": null,
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.25684v1",
+  "url": "https://arxiv.org/abs/2612.25684v1",
+  "abstract": "Passive physical attacks against synthetic aperture radar (SAR) automatic target recognition (ATR) deploy metallic corner reflectors to perturb target signatures without active emissions. Most existing methods, however, optimize two-dimensional (2-D) additive scattering proxies over thousands of queries, omitting three-dimensional (3-D) electromagnetic interactions among reflectors, the vehicle hull, and rough terrain. Evaluating identical trihedral layouts on measured-data-aligned 3-D vehicle scenes shows that neglecting 3-D scene interactions overestimates the conditional attack success rate (ASR) by $47.8$ percentage points ($71.1\\%$ under exact free-space coherent superposition versus $23.3\\%$ under full-scene 3-D ray tracing), as the vehicle hull occludes $42.2\\%$ of reflector apices. To make closed-loop 3-D optimization practical, we develop a two-level incremental coherent shooting and bouncing rays with physical theory of diffraction (SBR-PTD) solver via four-term signed echo deposition, achieving an $11.5\\times$ speedup over persistent GPU full-scene retracing within $2.43\\%$ single-look complex relative $L_2$ error. Paired with a radar-aligned near-ground polar parameterization, our contextual bandit optimizer (Polar Set-SAC with critic upper-confidence-bound gradient ascent) attains $81.9\\%$ ASR from scratch within 120 online 3-D evaluations (about $29\\text{ s}$ with vectorized critics on dual GPUs), outperforming Cartesian trust-region Bayesian optimization ($66.7\\%$) while withstanding $\\pm 15\\text{ mm}$ placement jitter and $16^\\circ$ depression shift. Concentrated along radar-illuminated near-hull flanks, the learned layouts avoid cell-averaging constant false alarm rate (CA-CFAR) reference-ring contamination; incorporating cross-vehicle offline priors further stabilizes search variance and raises central target CA-CFAR retention above $83\\%$.",
   "citation_count": 0,
   "concepts": [
-   "Geodetic datum",
-   "Inversion (geology)",
-   "Environmental science"
+   "cs.CV"
   ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252478312",
-  "title": "Nationwide sub-metre urban tree canopy mapping across 340 Chinese cities with iterative pseudo-label rectification",
-  "authors": [
-   "Zeqing Wang",
-   "Yongqing Bai",
-   "Yulong Ding",
-   "Yixiang Li",
-   "Zhaoming Wu",
-   "Feng Zhao",
-   "Baipeng Li",
-   "Xuan Yang",
-   "Xiaoyi Wang",
-   "Caixia Liu",
-   "Zhengchao Chen"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-15",
-  "doi": "10.1016/j.rse.2026.115822",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115822",
-  "abstract": "Accurate mapping of urban tree canopy (UTC) structure is important for urban ecological analysis, yet publicly available sub-metre UTC datasets covering hundreds of Chinese cities remain limited. Here we produce a circa-2020 UTC composite for the built-up areas of 340 Chinese cities, including prefecture-level-and-above cities, Hong Kong, Macao, and Taipei. Using 0.8 m Gaofen-2 (GF-2) satellite imagery, we applied Iterative Pseudo-Label Rectification (IPLR), a practical, stage-wise workflow that combines patch-level spatial agreement with confidence-guided bidirectional pixel correction. On 516 manually delineated validation patches, the resulting maps achieved an F1 score of 0.924, an IoU of 0.860, and a Boundary F1 of 0.828. Mean F1 scores were 0.873 for the five city-level hold-outs and 0.877 for the three within-city spatial hold-outs. Controlled degradation of the same inputs from 0.8 to 3.0 m reduced F1, IoU, and Boundary F1 by 3.90, 6.70, and 14.20 percentage points, respectively, indicating that canopy-boundary delineation was particularly sensitive to spatial-detail loss. The resulting circa-2020 product provides a consistent sub-metre baseline for comparing UTC extent and spatial configuration across 340 Chinese cities.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Baseline (sea)",
-   "Boundary (topology)"
-  ],
-  "source": "openalex",
+  "arxiv_id": "2612.25684v1",
+  "source": "arxiv",
   "topics": [
    "遥感",
-   "计算机视觉"
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7250036776",
-  "title": "High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings",
+  "id": "arxiv:2612.25679v1",
+  "title": "DiffCoSAR: Forward-Consistent Multi-Bounce Discrete Adjoints for Wideband Coherent SAR Electromagnetic Parameter Inversion",
   "authors": [
-   "Jimin Hwang",
-   "Hunsoo Song"
+   "Shuo Wang",
+   "Dayong Tian",
+   "Xiaoyang Li"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-15",
-  "doi": "10.1016/j.isprsjprs.2026.11.051",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.051",
-  "abstract": null,
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.25679v1",
+  "url": "https://arxiv.org/abs/2612.25679v1",
+  "abstract": "Recovering spatially varying electromagnetic (EM) material parameters of complex 3-D targets directly from coherent synthetic aperture radar (SAR) imagery supports radar target characterization, signature prediction, and material-aware scene modeling. However, existing differentiable EM solvers typically stop at scattered fields or near-field channels, whereas differentiable SAR renderers rely on intensity approximations or neural surrogates instead of differentiating the full wideband coherent imaging chain. We present \\textit{DiffCoSAR}, a self-contained differentiable shooting-and-bouncing-ray physical optics (SBR--PO) framework that couples 1- and 2-bounce layered scattering, wideband optical-path echo synthesis, range compression, and time-domain backprojection with exact, forward-consistent discrete adjoints and material Jacobian--vector products. Using shared quadrature moments on a GPU-resident path tape, a 3-frequency broadband dispersion expansion, and a matrix-free Robust Truncated Gauss--Newton (RS-TGN) solver, DiffCoSAR achieves double-precision adjoint consistency ($\\le 4.14\\times 10^{-15}$) and a $6.28\\times$ runtime speedup. Validation against independent 2-D method-of-moments and 3-D Aden--Kerker Mie full-wave references, three complex armored vehicles, and multi-view cluttered benchmarks yields sub-millimeter coating thickness recovery ($1.22\\%$ on a 3-D coated sphere; $2.04\\%$ global and $0.09\\%$ on thick turret absorbers), $51.48/49.85$\\,dB withheld HH/VV PSNR, and quantifies X-band identifiability, pose-accuracy, and measured-SAR operating boundaries.",
   "citation_count": 0,
   "concepts": [
-   "Elevation (ballistics)",
-   "Geospatial analysis",
-   "Digital elevation model"
+   "eess.SP"
   ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252390768",
-  "title": "PARTS-aircraft and PARTS-Net: A part-annotated dataset and part-aware framework for fine-grained aircraft classification in high-resolution satellite imagery",
-  "authors": [
-   "Jianxing Yang",
-   "Jinnan Gong",
-   "Shuyi Feng",
-   "Deng Songfeng",
-   "Hengxiang He",
-   "Xuan Wang",
-   "Yi Gong",
-   "Tianjun Shi"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-15",
-  "doi": "10.1016/j.isprsjprs.2026.11.048",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.048",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Discriminative model",
-   "Computer science",
-   "Representation (politics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252459936",
-  "title": "From biocrust organic constituents to spaceborne mapping: A transferable hyperspectral framework for drylands",
-  "authors": [
-   "Arnon Karnieli",
-   "Yang Chen",
-   "Stefanie Herrmann",
-   "Fujiang Ji",
-   "Eugène Marais",
-   "Juan F. Martínez-Sánchez",
-   "Klil Noy",
-   "Natalya Panov",
-   "Emilio Rodríguez‐Caballero",
-   "Micha Silver",
-   "Sasha C. Reed",
-   "William Kolby Smith",
-   "Miguel L. Villarreal",
-   "Bettina Weber",
-   "Eli Zaady"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-15",
-  "doi": "10.1016/j.isprsjprs.2026.12.014",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.014",
-  "abstract": "Biological soil crusts (biocrusts) are widespread in drylands, yet large-scale monitoring remains challenging because conventional remote sensing approaches rely primarily on surface brightness or greenness. Here, a constituent-based framework was developed for mapping biocrusts using diagnostic spectral responses associated with photosynthetic and protective pigments, soil organic matter, and cellulose. Spectral measurements from eight dryland regions worldwide were analyzed using Partial Least Squares – Regression and Partial Least Squares – Discriminant Analysis to identify spectrally important regions and evaluate discrimination among biocrusts, substrates, moisture conditions, and functional groups. Five consistent spectral regions were identified in the near-ultraviolet, blue, red, near-infrared, and shortwave-infrared domains, with mean wavelengths of 361, 462, 689, 902, and 2056 nm, respectively. These features were incorporated into five constituent-related spectral indices, the Crust Index, Normalized Difference Vegetation Index, Scytonemin Index, Biocrust Organic Matter Index, and Satellite Cellulose Absorption Index, and applied to EnMAP and EMIT hyperspectral imagery. EnMAP data demonstrated a pronounced contrast between biocrust-covered dunes in the northwestern Negev and disturbed dunes in adjacent Sinai across all indices, whereas EMIT-derived data captured the regional rainfall gradient and short-term greening following precipitation. EMIT’s near-ultraviolet coverage additionally enabled spaceborne mapping of the scytonemin-related index. Comparisons with Landsat-9 and Sentinel-2 multispectral data revealed complementary sensor capabilities but also systematic differences in index distributions, indicating that sensor-specific calibration is required. EMIT, equipped with a 14-bit sensor, produces higher-contrast images than the other sensors. The proposed framework provides a physically and biologically interpretable basis for extending biocrust monitoring from field spectroscopy to regional and potentially global satellite observations.",
-  "citation_count": 0,
-  "concepts": [
-   "Hyperspectral imaging",
-   "Multispectral image",
-   "Remote sensing"
-  ],
-  "source": "openalex",
+  "arxiv_id": "2612.25679v1",
+  "source": "arxiv",
   "topics": [
    "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.25825v1",
+  "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+  "authors": [
+   "Yusei Koen",
+   "Taiki Miyanishi",
+   "Yuta Oshima",
+   "Shu Morikuni",
+   "Daichi Azuma",
+   "Masahiro Suzuki",
+   "Yutaka Matsuo"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.25825v1",
+  "url": "https://arxiv.org/abs/2612.25825v1",
+  "abstract": "Vision-Language-Action (VLA) models perform strongly across diverse language-conditioned manipulation tasks but remain sensitive to camera viewpoint changes. Recent 3D-aware augmentation methods address this challenge by generating observations from novel viewpoints through learned view synthesis or 3D reconstruction. However, generating these views is computationally expensive and requires additional pretrained models. To address these limitations, we propose SHARP (Simple Homography Augmentation for Robust Policies), a lightweight view-augmentation method that improves VLA robustness to unseen third-person camera viewpoints. For VLAs that combine third-person and wrist-camera observations, SHARP applies randomly sampled homographies to third-person images during policy finetuning while preserving the paired wrist observations and action labels. These inexpensive 2D transformations enable online augmentation of demonstrations from a single third-person viewpoint, without additional pretrained synthesis or reconstruction models. Evaluations on RLBench, LIBERO, and three real-robot tasks show that SHARP achieves success rates competitive with the evaluated view-synthesis methods at substantially lower augmentation cost. Compared with policies finetuned on the same data without augmentation, SHARP improves average success by 11.8 percentage points on RLBench and 16.4 percentage points on LIBERO across all evaluated viewpoints. On the real robot, the gain is 12.2 percentage points averaged over two shifted viewpoints. Our analyses indicate complementary roles for wrist-grounded control and geometric variation approximating viewpoint changes. These results suggest that lightweight geometric augmentation can suffice without faithful novel-view reconstruction when useful wrist observations remain available.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.RO",
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.25825v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.25817v1",
+  "title": "Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration",
+  "authors": [
+   "Hanxing Chi",
+   "Zhenyao Wu",
+   "Xinyi Wu",
+   "Yu Wang",
+   "Song Wang",
+   "Congchao Zhu"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.25817v1",
+  "url": "https://arxiv.org/abs/2612.25817v1",
+  "abstract": "Scene Text Image Restoration (STIR) requires faithful background recovery and accurate reconstruction of fine-grained character structures. Text and background exhibit substantially different restoration demands, yet existing diffusion models allocate latent tokens uniformly across the image, limiting representation capacity for structurally complex character regions. To address this issue, we propose Demand-aware Mixed Resolution Diffusion (DMRD), which reallocates latent token density according to spatial restoration demands. DMRD incorporates Overlap-aware Mixed-resolution Attention (OMA) for consistent interaction across heterogeneous token densities and a Coupled Dual-resolution Decoder (CDD) to progressively unify heterogeneous latent representations before image reconstruction, enabling efficient high-fidelity restoration without uniformly increasing token density. Experiments on RealCE, UZ-ST, and WeEdit demonstrate state-of-the-art restoration performance with competitive computational efficiency.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.25817v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.25790v1",
+  "title": "Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?",
+  "authors": [
+   "Irhas Gill",
+   "Ravi Garg",
+   "Mahalakshmi Sabanayagam",
+   "Hemanth Saratchandran",
+   "Simon Lucey"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.25790v1",
+  "url": "https://arxiv.org/abs/2612.25790v1",
+  "abstract": "Recovering 3D structure from 2D landmarks without 3D supervision is fundamentally ill-posed. Classical non-rigid reconstruction methods address this ambiguity through explicit structural priors, yet modern neural 2D-to-3D lifting approaches succeed largely without them. This raises a fundamental question: what inductive biases enable neural networks to learn meaningful 3D structure from 2D observations alone? We investigate this question through deep linear networks, showing that depth alone can provide a powerful inductive bias for unsupervised 3D lifting. We relate this behaviour to the spectral properties of both the input 2D landmarks and predicted 3D shapes, connecting the effectiveness of deep linear networks to their implicit low-rank bias. Leveraging these insights, we train a linear model with only 1,785 parameters on Human3.6M and no explicit 3D supervision that outperforms several RGB-based foundation models with billions of parameters, demonstrating exceptional parameter efficiency. We introduce endpoint activated networks, with a retained deep linear core to incorporate limited nonlinearity in improving lifting across more diverse object categories. On PASCAL3D+, these models significantly outperform established nonlinear lifting approaches such as PAUL and even get close to 2DLFM-level performance using a fraction of the parameters. Our findings establish deep linear networks as an effective foundation for parameter-efficient unsupervised 3D lifting, with limited nonlinearity extending their performance when greater expressivity is required.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.25790v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.25778v1",
+  "title": "HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement",
+  "authors": [
+   "Ying Cao",
+   "Bingxue Wang",
+   "Yingying Cao",
+   "Linyao Li",
+   "Ziwei Nie",
+   "Luying Gui",
+   "Xiaoping Yang"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.25778v1",
+  "url": "https://arxiv.org/abs/2612.25778v1",
+  "abstract": "Histopathological tissue segmentation suffers from class confusion due to inter-class similarity and intra-class heterogeneity, while patch-based inference disrupts predicted tissue continuity and limits surrounding tissue context, causing cross-patch inconsistencies. We propose HistoRefiner, a segmenter-agnostic post-hoc framework for structure-level semantic refinement. Specifically, HistoRefiner identifies priority-ordered confusion groups from visual affinity and confusion rates, constructs topology-aware cross-patch structural units through group-specific merging or separation, and refines predictions by combining each unit's intrinsic representation with multi-scale environmental context. Experiments on 11-class pancreatic cancer segmentation demonstrate consistent improvements across six base segmenters on one internal cohort and strong generalization to two external cohorts, with an average Dice gain of 11.77 percentage points on confusable ductal epithelial classes---tumor, pancreatic intraepithelial neoplasia (PanIN), and duct---across the three cohorts. Evaluation on the public TIGER breast cancer benchmark further supports cross-organ applicability.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "arxiv_id": "2612.25778v1",
+  "source": "arxiv",
+  "topics": [
    "计算机视觉"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7252451340",
-  "title": "Hybrid RTM-ML retrieval of leaf area index from multi-temporal PRISMA hyperspectral data across crop growth stages",
+  "id": "arxiv:2612.25777v1",
+  "title": "ASUKA: Aligned Semantics and Unified Karyology Architecture for Pathology-Grounded Coarse-to-Fine Nuclei Instance Segmentation",
   "authors": [
-   "Mamta Kumari",
-   "Abhishek Chakraborty",
-   "Rajyasri Adhikari",
-   "Karun Kumar Choudhary",
-   "Ramkrushna Gandhiji Idapuganti",
-   "Ashutosh Panda",
-   "S Gowtham",
-   "Parichay S. Raju",
-   "Vemuri Muthayya Chowdary",
-   "Prakash Chauhan"
+   "Junhao Peng",
+   "Jun Shi",
+   "Yichen Wang",
+   "Xiaodong Yue",
+   "Liyan Ma",
+   "Hexiang Mao",
+   "Wenhua Zhang"
   ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-15",
-  "doi": "10.1016/j.jag.2026.105724",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105724",
-  "abstract": null,
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.25777v1",
+  "url": "https://arxiv.org/abs/2612.25777v1",
+  "abstract": "Computational pathology requires isolating query-specific cell nuclei -- e.g., lymphocytes inside tumor nests or malignant nuclei outside necrosis -- from H&E histology images and natural-language queries. Closed-taxonomy segmenters rely on fixed taxonomies and privileged test-time tissue maps, whereas language-guided segmenters struggle in dense cellular scenes and collapse under unseen paraphrasing. We trace this ceiling to two bottlenecks: (i) natural-image encoders suffer a cytological-architectural gap, causing nuclear confusion and tissue blindness; and (ii) monolithic text conditioning memorizes surface templates, inducing spatial-relation reversals and tissue hallucinations on unseen wording. We propose ASUKA, an end-to-end architecture for semantics-guided spatial nuclei instance segmentation. Visually, Dual-Scale Pathology-Grounded Visual Representation fuses 40x cellular fidelity (layer-wise fine-tuned Phikon-v2 over overlapping raised-cosine tiles) with 20x mesoscale tissue context, a high-frequency spatial prior stem, and a zero-inference-cost auxiliary compartment head. Semantically, Coarse-to-Fine Dual-Branch Semantic Guidance uses a span-supervised gated role reader with a frozen no-tissue anchor to factorize queries into cell, tissue, and relation slots, driving coarse regional FiLM memory alignment and fine per-query role cross-attention. On paired seen/unseen PUMA melanoma benchmarks (plus an aligned PanopTILs breast cancer protocol) across three frozen text encoders (Qwen2.5-7B, CLIP ViT-L/14, MedSigLIP-448), ASUKA reaches 0.503 qF1@0.5 / 0.628 qAP50 on seen queries (matching or surpassing the GT-tissue Oracle) and 0.479 qF1@0.5 / 0.427 qPQ@0.5 on unseen queries (-1.3 pp drop), outperforming the strongest language-guided baseline by +17.7 pp Unseen qF1@0.5 without test-time tissue maps.",
   "citation_count": 0,
   "concepts": [
-   "Hyperspectral imaging",
-   "Leaf area index",
-   "Crop"
+   "cs.CV"
   ],
-  "source": "openalex",
+  "arxiv_id": "2612.25777v1",
+  "source": "arxiv",
   "topics": [
-   "遥感"
+   "计算机视觉",
+   "多模态"
   ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252419071",
-  "title": "Spatiotemporal patterns of crop landscape fragmentation in China from 2001 to 2024",
-  "authors": [
-   "Yangyang Fu",
-   "Chaoqing Song",
-   "Xiaojuan Huang",
-   "Wenping Yuan",
-   "Xiuzhi Chen",
-   "Jie Dong"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-15",
-  "doi": "10.1080/15481603.2026.2772147",
-  "pdf": null,
-  "url": "https://doi.org/10.1080/15481603.2026.2772147",
-  "abstract": "Agricultural landscapes across China exhibit pronounced spatial heterogeneity; however, the long-term dynamics of crop landscape fragmentation remain insufficiently quantified. Using a 30-m resolution dataset encompassing major crops and crop rotation systems nationwide, we mapped the spatial distribution of crop landscape fragmentation and examined its evolution from 2001 to 2024. Our results reveal a largely stable fragmentation regime across space and time. Crop landscape fragmentation index (CLFI) values are largely concentrated between 0.3 and 0.5, and more than 70% of grid cells show no statistically significant change over the past two decades. Further analysis identifies crop area (CA) as the principal factor of spatiotemporal variation in CLFI. A two-dimensional framework integrating CA and CLFI trends indicates that stable CA–CLFI pattern characterize approximately 66% of crop types and rotation systems, underscoring strong structural persistence in China’s crop landscapes. Moreover, CLFI exhibits a nonlinear, threshold-dependent response to CA. CLFI increases with expanding CA, but this effect weakens once CA exceeds approximately one-third of the landscape, indicating a clear threshold. Collectively, this crop-scale assessment provides a systematic and quantitative characterization of agricultural landscape fragmentation in China and establishes a scientific basis for sustainable agricultural planning.",
-  "citation_count": 0,
-  "concepts": [
-   "Fragmentation (computing)",
-   "Geography",
-   "Crop"
-  ],
-  "source": "openalex",
-  "topics": [],
   "is_own": false
  }
 ]
