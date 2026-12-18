@@ -1,237 +1,206 @@
 [
  {
-  "id": "arxiv:2612.25821v1",
-  "title": "It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation",
+  "id": "openalex:W7252558422",
+  "title": "GIS-based screening of river dikes using multitemporal paleofluvial mapping and LiDAR-derived terrain models: a vistula river case study",
   "authors": [
-   "Jayaraman J. Thiagarajan",
-   "Rushil Anirudh",
-   "Mahima Chaudhary"
+   "Dariusz Popielarczyk",
+   "Marián Marschalko",
+   "Tomasz Templin",
+   "Jan Kubáč",
+   "Tomasz Kozakiewicz"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.25821v1",
-  "url": "https://arxiv.org/abs/2612.25821v1",
-  "abstract": "In natural images, vision foundation models (FMs) have converged on three observations. A single frozen backbone serves many tasks with light heads, vision transformers (ViTs) perform on par with convolutional networks (CNNs), and a generalist matches domain specialists. 3D medical FMs follow this recipe, but in segmentation the observations have not held. ViT FMs trail CNN FMs, frozen FMs trail nnU-Net trained from scratch, and generalists often trail modality specialists. We show that the decoder rather than the representation is largely responsible. We introduce GRAFF (Grid-Resolved Aggregation of Frozen Features), a decoder for frozen plain ViTs that fuses all tapped depths on one token grid, aggregates context before restoring resolution and reads the shallow depths through per-token linear lifts. It handles tokens of any size and shape and is matched in size to standard decoders. With GRAFF, all three observations hold. On the CNN and the ViT of nnFoundation, which share their corpus and objective, GRAFF reverses the ranking on ten MRI tasks, so that the frozen ViT exceeds the frozen CNN in mean Dice, and closes 47\\% to 71\\% of the gap to nnU-Net that existing decoders leave. To test whether a stronger representation closes the remaining 3.2 points, we read VoxForge, a recent generalist ViT, with the same decoder, and it comes within 0.4 points of nnU-Net. Read by GRAFF, both frozen generalists outperform modality-specialist FMs on MRI and on CT.",
+  "date": "2026-12-17",
+  "doi": "10.1016/j.jag.2026.105723",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105723",
+  "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "Terrain",
+   "Dike",
+   "Geology"
   ],
-  "arxiv_id": "2612.25821v1",
-  "source": "arxiv",
+  "source": "openalex",
   "topics": [
-   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7139911660",
+  "title": "Spectral–spatial distillation for lightweight SAR object detection",
+  "authors": [
+   "Xueyi Wang",
+   "Wenjia Xu",
+   "Guangzuo Li",
+   "Yirong Wu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": "10.1016/j.isprsjprs.2026.12.008",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.008",
+  "abstract": "Synthetic aperture radar~(SAR) object detection is essential for Earth observation, with growing demand for onboard deployment. Nevertheless, deploying contemporary detectors on platforms with limited computational budgets remains a formidable obstacle. Knowledge distillation offers a promising solution for compact detectors, but prevailing approaches pay insufficient attention to the distinctive properties of SAR, such as multiplicative speckle noise and complex clutter. To overcome these limitations, we present SARKD, a spectral–spatial distillation framework for lightweight SAR object detection. SARKD introduces a speckle-robust spectral distillation module that decouples phase-governed structural information from magnitude-dominated statistical variations in the frequency domain, enabling reliable knowledge transfer under speckle contamination. In addition, a saliency-guided spatial distillation module leverages global and local contrast to generate a saliency mask, distinguishing informative regions from background. An adaptive weight balancing strategy is incorporated to dynamically coordinate spectral and spatial supervision during training. Comprehensive evaluations spanning multiple SAR benchmarks and detector architectures demonstrate that SARKD consistently improves detection performance with strong speckle robustness. Code will be available upon acceptance.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Synthetic aperture radar",
+   "Object detection"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252558322",
+  "title": "RTMNet: a real-time turbulence mitigation network for photogrammetric structural displacement measurement",
+  "authors": [
+   "Ao Zheng",
+   "Fanyi Meng",
+   "Wenyu Jiang",
+   "Xinyue Ruan",
+   "Di Wu",
+   "Song Zhu",
+   "Yuansheng Hua",
+   "Jiasong Zhu",
+   "Yi‐Qing Ni"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": "10.1016/j.isprsjprs.2026.12.028",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.028",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Displacement (psychology)",
+   "Photogrammetry",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252548490",
+  "title": "Learning Across Identity Islands: Cross-Modal Domain Generalization Person ReID",
+  "authors": [
+   "Hao Ni",
+   "Yijun Xue",
+   "Lianli Gao",
+   "Sunghoon Im",
+   "Heng Tao Shen",
+   "Jingkuan Song"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": "10.1007/s11263-026-03128-z",
+  "pdf": null,
+  "url": "https://doi.org/10.1007/s11263-026-03128-z",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Generalization",
+   "Discriminative model",
+   "Similarity (geometry)"
+  ],
+  "source": "openalex",
+  "topics": [
    "机器学习",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.25684v1",
-  "title": "Closed-Loop Physical Adversarial Attacks Against SAR Target Recognition via Incremental 3-D Coherent Scattering",
+  "id": "openalex:W7252626430",
+  "title": "Guess Where I Am? Advancing Video-Based Global Geo-Localization with LVLM",
   "authors": [
-   "Shuo Wang",
-   "Dayong Tian",
-   "Xiaoyang Li"
+   "Zhiling Cui",
+   "Haiyang Mei",
+   "Yunhan Liang",
+   "Yudong Chen",
+   "Liang Zhang",
+   "Xiaopeng Wei",
+   "Xin Yang"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "International Journal of Computer Vision",
+  "venue_short": "IJCV",
+  "venue_type": "journal",
   "year": 2026,
   "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.25684v1",
-  "url": "https://arxiv.org/abs/2612.25684v1",
-  "abstract": "Passive physical attacks against synthetic aperture radar (SAR) automatic target recognition (ATR) deploy metallic corner reflectors to perturb target signatures without active emissions. Most existing methods, however, optimize two-dimensional (2-D) additive scattering proxies over thousands of queries, omitting three-dimensional (3-D) electromagnetic interactions among reflectors, the vehicle hull, and rough terrain. Evaluating identical trihedral layouts on measured-data-aligned 3-D vehicle scenes shows that neglecting 3-D scene interactions overestimates the conditional attack success rate (ASR) by $47.8$ percentage points ($71.1\\%$ under exact free-space coherent superposition versus $23.3\\%$ under full-scene 3-D ray tracing), as the vehicle hull occludes $42.2\\%$ of reflector apices. To make closed-loop 3-D optimization practical, we develop a two-level incremental coherent shooting and bouncing rays with physical theory of diffraction (SBR-PTD) solver via four-term signed echo deposition, achieving an $11.5\\times$ speedup over persistent GPU full-scene retracing within $2.43\\%$ single-look complex relative $L_2$ error. Paired with a radar-aligned near-ground polar parameterization, our contextual bandit optimizer (Polar Set-SAC with critic upper-confidence-bound gradient ascent) attains $81.9\\%$ ASR from scratch within 120 online 3-D evaluations (about $29\\text{ s}$ with vectorized critics on dual GPUs), outperforming Cartesian trust-region Bayesian optimization ($66.7\\%$) while withstanding $\\pm 15\\text{ mm}$ placement jitter and $16^\\circ$ depression shift. Concentrated along radar-illuminated near-hull flanks, the learned layouts avoid cell-averaging constant false alarm rate (CA-CFAR) reference-ring contamination; incorporating cross-vehicle offline priors further stabilizes search variance and raises central target CA-CFAR retention above $83\\%$.",
+  "doi": "10.1007/s11263-026-03152-z",
+  "pdf": null,
+  "url": "https://doi.org/10.1007/s11263-026-03152-z",
+  "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "Computer science",
+   "Pipeline (software)",
+   "Variety (cybernetics)"
   ],
-  "arxiv_id": "2612.25684v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
+  "source": "openalex",
+  "topics": [],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.25679v1",
-  "title": "DiffCoSAR: Forward-Consistent Multi-Bounce Discrete Adjoints for Wideband Coherent SAR Electromagnetic Parameter Inversion",
+  "id": "openalex:W7252555830",
+  "title": "Dynamic Capillary Bonds: A Unified Particle Framework for Multiphase Sand-Water Mixtures",
   "authors": [
-   "Shuo Wang",
-   "Dayong Tian",
-   "Xiaoyang Li"
+   "Yanrui Xu",
+   "Ruolan Li",
+   "Yalan Zhang",
+   "Alexandru Cristian Telea",
+   "Jiří Kosinka",
+   "Jianjun Zhang",
+   "Jian Ming Chang",
+   "Xiaokun Wang"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ACM Transactions on Graphics",
+  "venue_short": "TOG",
+  "venue_type": "journal",
   "year": 2026,
   "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.25679v1",
-  "url": "https://arxiv.org/abs/2612.25679v1",
-  "abstract": "Recovering spatially varying electromagnetic (EM) material parameters of complex 3-D targets directly from coherent synthetic aperture radar (SAR) imagery supports radar target characterization, signature prediction, and material-aware scene modeling. However, existing differentiable EM solvers typically stop at scattered fields or near-field channels, whereas differentiable SAR renderers rely on intensity approximations or neural surrogates instead of differentiating the full wideband coherent imaging chain. We present \\textit{DiffCoSAR}, a self-contained differentiable shooting-and-bouncing-ray physical optics (SBR--PO) framework that couples 1- and 2-bounce layered scattering, wideband optical-path echo synthesis, range compression, and time-domain backprojection with exact, forward-consistent discrete adjoints and material Jacobian--vector products. Using shared quadrature moments on a GPU-resident path tape, a 3-frequency broadband dispersion expansion, and a matrix-free Robust Truncated Gauss--Newton (RS-TGN) solver, DiffCoSAR achieves double-precision adjoint consistency ($\\le 4.14\\times 10^{-15}$) and a $6.28\\times$ runtime speedup. Validation against independent 2-D method-of-moments and 3-D Aden--Kerker Mie full-wave references, three complex armored vehicles, and multi-view cluttered benchmarks yields sub-millimeter coating thickness recovery ($1.22\\%$ on a 3-D coated sphere; $2.04\\%$ global and $0.09\\%$ on thick turret absorbers), $51.48/49.85$\\,dB withheld HH/VV PSNR, and quantifies X-band identifiability, pose-accuracy, and measured-SAR operating boundaries.",
+  "doi": "10.1145/3873961",
+  "pdf": null,
+  "url": "https://doi.org/10.1145/3873961",
+  "abstract": "Wet sand exhibits a distinctive material lifecycle: dry grains scatter, moderately wet grains form cohesive molded shapes, fractured chunks can reconnect after renewed contact, and over-saturated regions lose capillary support and collapse. These transitions are governed by transient capillary bridges and local water migration, which are difficult to express with either smooth continuum strength fields or fixed particle cohesion. We propose Dynamic Capillary Bonds (DCBs), a saturation-aware particle connectivity state for simulating sand–water mixtures. A DCB forms between wet neighboring sand particles, carries a water-state-dependent stiffness, ruptures under excessive stretch or over-saturation, and can reheal with a new rest configuration after re-contact. We couple this evolving topology with porous-water transport and SPH-compatible pressure, contact, friction, drag, and dissipation terms. The resulting solver captures static shape retention, brittle chunking, remolding, erosion, and saturation-induced collapse in a unified particle framework. Ablations show that rupture, rehealing, damping, particle spacing, and water state affect distinct aspects of the simulated lifecycle. In our benchmarks, the method produces sharper wet-sand fracture and more coherent remolding than recent particle-based references, while retaining practical GPU performance in million-particle scenes.",
   "citation_count": 0,
   "concepts": [
-   "eess.SP"
+   "Capillary action",
+   "Brittleness",
+   "Mechanics"
   ],
-  "arxiv_id": "2612.25679v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.25825v1",
-  "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
-  "authors": [
-   "Yusei Koen",
-   "Taiki Miyanishi",
-   "Yuta Oshima",
-   "Shu Morikuni",
-   "Daichi Azuma",
-   "Masahiro Suzuki",
-   "Yutaka Matsuo"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.25825v1",
-  "url": "https://arxiv.org/abs/2612.25825v1",
-  "abstract": "Vision-Language-Action (VLA) models perform strongly across diverse language-conditioned manipulation tasks but remain sensitive to camera viewpoint changes. Recent 3D-aware augmentation methods address this challenge by generating observations from novel viewpoints through learned view synthesis or 3D reconstruction. However, generating these views is computationally expensive and requires additional pretrained models. To address these limitations, we propose SHARP (Simple Homography Augmentation for Robust Policies), a lightweight view-augmentation method that improves VLA robustness to unseen third-person camera viewpoints. For VLAs that combine third-person and wrist-camera observations, SHARP applies randomly sampled homographies to third-person images during policy finetuning while preserving the paired wrist observations and action labels. These inexpensive 2D transformations enable online augmentation of demonstrations from a single third-person viewpoint, without additional pretrained synthesis or reconstruction models. Evaluations on RLBench, LIBERO, and three real-robot tasks show that SHARP achieves success rates competitive with the evaluated view-synthesis methods at substantially lower augmentation cost. Compared with policies finetuned on the same data without augmentation, SHARP improves average success by 11.8 percentage points on RLBench and 16.4 percentage points on LIBERO across all evaluated viewpoints. On the real robot, the gain is 12.2 percentage points averaged over two shifted viewpoints. Our analyses indicate complementary roles for wrist-grounded control and geometric variation approximating viewpoint changes. These results suggest that lightweight geometric augmentation can suffice without faithful novel-view reconstruction when useful wrist observations remain available.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.RO",
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.25825v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "三维与几何",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.25817v1",
-  "title": "Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration",
-  "authors": [
-   "Hanxing Chi",
-   "Zhenyao Wu",
-   "Xinyi Wu",
-   "Yu Wang",
-   "Song Wang",
-   "Congchao Zhu"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.25817v1",
-  "url": "https://arxiv.org/abs/2612.25817v1",
-  "abstract": "Scene Text Image Restoration (STIR) requires faithful background recovery and accurate reconstruction of fine-grained character structures. Text and background exhibit substantially different restoration demands, yet existing diffusion models allocate latent tokens uniformly across the image, limiting representation capacity for structurally complex character regions. To address this issue, we propose Demand-aware Mixed Resolution Diffusion (DMRD), which reallocates latent token density according to spatial restoration demands. DMRD incorporates Overlap-aware Mixed-resolution Attention (OMA) for consistent interaction across heterogeneous token densities and a Coupled Dual-resolution Decoder (CDD) to progressively unify heterogeneous latent representations before image reconstruction, enabling efficient high-fidelity restoration without uniformly increasing token density. Experiments on RealCE, UZ-ST, and WeEdit demonstrate state-of-the-art restoration performance with competitive computational efficiency.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.25817v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.25790v1",
-  "title": "Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?",
-  "authors": [
-   "Irhas Gill",
-   "Ravi Garg",
-   "Mahalakshmi Sabanayagam",
-   "Hemanth Saratchandran",
-   "Simon Lucey"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.25790v1",
-  "url": "https://arxiv.org/abs/2612.25790v1",
-  "abstract": "Recovering 3D structure from 2D landmarks without 3D supervision is fundamentally ill-posed. Classical non-rigid reconstruction methods address this ambiguity through explicit structural priors, yet modern neural 2D-to-3D lifting approaches succeed largely without them. This raises a fundamental question: what inductive biases enable neural networks to learn meaningful 3D structure from 2D observations alone? We investigate this question through deep linear networks, showing that depth alone can provide a powerful inductive bias for unsupervised 3D lifting. We relate this behaviour to the spectral properties of both the input 2D landmarks and predicted 3D shapes, connecting the effectiveness of deep linear networks to their implicit low-rank bias. Leveraging these insights, we train a linear model with only 1,785 parameters on Human3.6M and no explicit 3D supervision that outperforms several RGB-based foundation models with billions of parameters, demonstrating exceptional parameter efficiency. We introduce endpoint activated networks, with a retained deep linear core to incorporate limited nonlinearity in improving lifting across more diverse object categories. On PASCAL3D+, these models significantly outperform established nonlinear lifting approaches such as PAUL and even get close to 2DLFM-level performance using a fraction of the parameters. Our findings establish deep linear networks as an effective foundation for parameter-efficient unsupervised 3D lifting, with limited nonlinearity extending their performance when greater expressivity is required.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.25790v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.25778v1",
-  "title": "HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement",
-  "authors": [
-   "Ying Cao",
-   "Bingxue Wang",
-   "Yingying Cao",
-   "Linyao Li",
-   "Ziwei Nie",
-   "Luying Gui",
-   "Xiaoping Yang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.25778v1",
-  "url": "https://arxiv.org/abs/2612.25778v1",
-  "abstract": "Histopathological tissue segmentation suffers from class confusion due to inter-class similarity and intra-class heterogeneity, while patch-based inference disrupts predicted tissue continuity and limits surrounding tissue context, causing cross-patch inconsistencies. We propose HistoRefiner, a segmenter-agnostic post-hoc framework for structure-level semantic refinement. Specifically, HistoRefiner identifies priority-ordered confusion groups from visual affinity and confusion rates, constructs topology-aware cross-patch structural units through group-specific merging or separation, and refines predictions by combining each unit's intrinsic representation with multi-scale environmental context. Experiments on 11-class pancreatic cancer segmentation demonstrate consistent improvements across six base segmenters on one internal cohort and strong generalization to two external cohorts, with an average Dice gain of 11.77 percentage points on confusable ductal epithelial classes---tumor, pancreatic intraepithelial neoplasia (PanIN), and duct---across the three cohorts. Evaluation on the public TIGER breast cancer benchmark further supports cross-organ applicability.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.LG"
-  ],
-  "arxiv_id": "2612.25778v1",
-  "source": "arxiv",
+  "source": "openalex",
   "topics": [
    "计算机视觉"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.25777v1",
-  "title": "ASUKA: Aligned Semantics and Unified Karyology Architecture for Pathology-Grounded Coarse-to-Fine Nuclei Instance Segmentation",
+  "id": "arxiv:2612.26988v1",
+  "title": "FeatMode: Conditional Distillation of Visual Representations",
   "authors": [
-   "Junhao Peng",
-   "Jun Shi",
-   "Yichen Wang",
-   "Xiaodong Yue",
-   "Liyan Ma",
-   "Hexiang Mao",
-   "Wenhua Zhang"
+   "Olaf Dünkel",
+   "Nikita Araslanov",
+   "Christian Theobalt",
+   "Christian Rupprecht",
+   "Adam Kortylewski"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
@@ -239,18 +208,50 @@
   "year": 2026,
   "date": "2026-12-16",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.25777v1",
-  "url": "https://arxiv.org/abs/2612.25777v1",
-  "abstract": "Computational pathology requires isolating query-specific cell nuclei -- e.g., lymphocytes inside tumor nests or malignant nuclei outside necrosis -- from H&E histology images and natural-language queries. Closed-taxonomy segmenters rely on fixed taxonomies and privileged test-time tissue maps, whereas language-guided segmenters struggle in dense cellular scenes and collapse under unseen paraphrasing. We trace this ceiling to two bottlenecks: (i) natural-image encoders suffer a cytological-architectural gap, causing nuclear confusion and tissue blindness; and (ii) monolithic text conditioning memorizes surface templates, inducing spatial-relation reversals and tissue hallucinations on unseen wording. We propose ASUKA, an end-to-end architecture for semantics-guided spatial nuclei instance segmentation. Visually, Dual-Scale Pathology-Grounded Visual Representation fuses 40x cellular fidelity (layer-wise fine-tuned Phikon-v2 over overlapping raised-cosine tiles) with 20x mesoscale tissue context, a high-frequency spatial prior stem, and a zero-inference-cost auxiliary compartment head. Semantically, Coarse-to-Fine Dual-Branch Semantic Guidance uses a span-supervised gated role reader with a frozen no-tissue anchor to factorize queries into cell, tissue, and relation slots, driving coarse regional FiLM memory alignment and fine per-query role cross-attention. On paired seen/unseen PUMA melanoma benchmarks (plus an aligned PanopTILs breast cancer protocol) across three frozen text encoders (Qwen2.5-7B, CLIP ViT-L/14, MedSigLIP-448), ASUKA reaches 0.503 qF1@0.5 / 0.628 qAP50 on seen queries (matching or surpassing the GT-tissue Oracle) and 0.479 qF1@0.5 / 0.427 qPQ@0.5 on unseen queries (-1.3 pp drop), outperforming the strongest language-guided baseline by +17.7 pp Unseen qF1@0.5 without test-time tissue maps.",
+  "pdf": "https://arxiv.org/pdf/2612.26988v1",
+  "url": "https://arxiv.org/abs/2612.26988v1",
+  "abstract": "No single frozen encoder is best for every task: encoders trained with different objectives excel on different downstream tasks. Multi-teacher distillation compresses several such teachers into one student, but it has to trade off their disagreements once, during distillation, and commits to a single fixed representation before the downstream task is known. We propose teacher-conditioned distillation, which avoids this early commitment: the student is conditioned on a compact mode embedding and is trained to reproduce a different teacher for each embedding, so that one model provides a family of representations. Our method, FeatMode, implements the conditioning with a feature aggregator that combines the intermediate layers of a frozen pretrained backbone. Each teacher corresponds to a mode of the conditional representation, and its mode embedding recovers this mode. With the mode embedding optimized per task, FeatMode approaches the best teacher on semantic segmentation, depth and surface normal estimation, and correspondence finding, whereas each teacher is strong only on some of these tasks. Compared with a student with fixed distillation from the same teachers, FeatMode reproduces each teacher more faithfully and transfers better to downstream tasks.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.25777v1",
+  "arxiv_id": "2612.26988v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
-   "多模态"
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.26969v1",
+  "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
+  "authors": [
+   "Neha Naik",
+   "Narayan Vetrekar",
+   "R. S. Gad",
+   "Raghavendra Ramachandra"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.26969v1",
+  "url": "https://arxiv.org/abs/2612.26969v1",
+  "abstract": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone may not reveal subtle differences associated with degreening treatments, highlighting the need for reliable, non-destructive approaches. This study presents a hyperspectral imaging-based framework for distinguishing naturally and artificially degreened lemons. A customized hyperspectral imaging system was developed to acquire surface reflectance images across 23 narrow spectral bands spanning 500-720 nm. Using this system, the Hyperspectral Lemon Degreening (HLD) database was established, comprising 206,080 images from 112 lemons under natural and artificial degreening conditions. The proposed framework combines Binarized Statistical Image Features (BSIF) and Log-Gabor (LG) descriptors across all 23 spectral bands to integrate complementary textural and frequency-oriented information. The fused features are refined using Minimum Redundancy Maximum Relevance (mRMR) feature selection and classified using a deep neural network (DNN). All the experimental evaluation protocol has been clarified to include an 80:20 train-test split, with 10 fold cross-validation performed by random selection of lemons including their samples in the train-test split. The proposed method achieved an highest average classification accuracy of 97.02%. Comparisons with conventional handcrafted and deep-learning-based feature representations assess its classification performance, demonstrating the potential of the proposed framework for non-destructive differentiation between naturally and artificially degreened lemons.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "arxiv_id": "2612.26969v1",
+  "source": "arxiv",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  }
