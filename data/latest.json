@@ -1,5 +1,171 @@
 [
  {
+  "id": "openalex:W7252708291",
+  "title": "Cross-scale YOLO for detecting sinkhole-related deformation in wrapped InSAR interferograms along the Dead Sea",
+  "authors": [
+   "Lingjie Zhu",
+   "Wenbin Xu",
+   "Lei Xie",
+   "Tianbao Huo",
+   "Kun Jiang",
+   "Jinheng Liu",
+   "Ran Novitsky Nof"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.rse.2026.115837",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115837",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Interferometric synthetic aperture radar",
+   "Geology",
+   "Remote sensing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7213352540",
+  "title": "A novel square-expansion labeling method for arctic sea fog detection from satellite imagery",
+  "authors": [
+   "Ruyun Niu",
+   "Jörg Bendix",
+   "Yuqin Fu",
+   "Xiaoyu Wang",
+   "Ge Liu",
+   "Yi Li"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.jag.2026.105738",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105738",
+  "abstract": "Sea fog significantly reduces visibility and poses serious risks to maritime activities in the Arctic Ocean. Convolutional neural networks, such as fully convolutional networks (FCN), are widely used for sea fog detection due to their ability to capture textural features from satellite imagery. However, their practical performance remains constrained by the lack of objective and efficient labeling strategies capable of producing region-level labels that encode the spatial continuity of fog patches. We propose a square expansion labeling method designed for convolution-based architectures, which exploits the spatial homogeneity of sea fog to transform one-dimensional CALIPSO observations into two-dimensional labels. Using this method, we develop a comprehensive dataset (2010–2018), where labels are derived from Cloud–Aerosol Lidar and Infrared Pathfinder Satellite Observations (CALIPSO) classification data, and corresponding multispectral inputs are obtained from Moderate Resolution Imaging Spectroradiometer (MODIS) imagery. Based on these objectively generated labels, the FCN-based model achieves a Probability of Detection (POD) of 0.935 and an overall Critical Success Index (CSI) of 0.801 on the test set, thereby demonstrating the feasibility and effectiveness of the proposed labeling strategy for convolutional neural network–based Arctic sea fog detection.",
+  "citation_count": 0,
+  "concepts": [
+   "Convolutional neural network",
+   "Remote sensing",
+   "Visibility"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252679283",
+  "title": "A real-time GNSS-IR framework for coastal sea level retrieval using streaming observations",
+  "authors": [
+   "Xintai Yuan",
+   "Shengping He",
+   "Andreas Brack",
+   "Benjamin Männel",
+   "Kristine M. Larson",
+   "Zohreh Adavi",
+   "Jens Wickert"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.jag.2026.105739",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105739",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Coastal sea",
+   "Remote sensing",
+   "Sea level"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252675253",
+  "title": "Modality-specific encoding and asymmetric fusion of UAV-borne RGB imagery and LiDAR-derived canopy height models for individual tree crown delineation across diverse forest stands",
+  "authors": [
+   "Xijian Fan",
+   "Zaorui Song",
+   "Yu Sheng",
+   "Qiaolin Ye",
+   "Liyong Fu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1016/j.isprsjprs.2026.12.002",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.002",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "RGB color model",
+   "Artificial intelligence",
+   "Orthophoto"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252741682",
+  "title": "UCI-SfM: Unified camera-IMU spatio-temporal calibration with hierarchical movable marker Structure from Motion",
+  "authors": [
+   "Pengwei Zhou",
+   "Hongche Yin",
+   "Jian Li",
+   "Guozheng Xu",
+   "Li Li",
+   "Jian Yao",
+   "Changfeng Liu",
+   "Zuoqin Shi"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1016/j.isprsjprs.2026.12.001",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.001",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer vision",
+   "Computer science",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7252558422",
   "title": "GIS-based screening of river dikes using multitemporal paleofluvial mapping and LiDAR-derived terrain models: a vistula river case study",
   "authors": [
@@ -17,7 +183,7 @@
   "doi": "10.1016/j.jag.2026.105723",
   "pdf": null,
   "url": "https://doi.org/10.1016/j.jag.2026.105723",
-  "abstract": null,
+  "abstract": "This study presents a GIS-based screening framework for identifying dike sections potentially affected by former river channels and meanders along the Vistula River in Poland. Historical cartographic sources representing 1800, 1921, and 1939 were spatially harmonized within a common geodetic reference framework with a contemporary topographic dataset and a 2024 UAV LiDAR-derived DTM/DSM. Paleofluvial features were delineated, classified, and analyzed using multitemporal overlay, after which their intersections and proximity to present dikes were used to define investigation-priority categories. These intersections may be critical for dike stability because they can form permeable corridors and preferential seepage pathways susceptible to piping, soil liquefaction, and local destabilization, and may also coincide with heterogeneous and mechanically weak foundation soils. Between 1800 and 2024, the mapped area of channels and paleofluvial forms decreased from 449 to 127 ha, representing a 72% reduction, while their total length decreased from 53 to 32 km, representing a 40% reduction. Of the 87 ha of assessed dike area, 9 ha (10%) were classified as high priority, 11 ha (13%) as medium priority, and 67 ha (77%) as low priority. In terms of length, 6.2 km (12%), 13.3 km (26%), and 31.7 km (62%) were assigned to these categories, respectively. Thus, 38% of the assessed dike length intersects or adjoins potentially unfavorable paleofluvial environments. An independent comparison with the Detailed Geological Map of Poland showed a 7.12-fold enrichment of mapped Holocene oxbow deposits within the reconstructed paleofluvial features relative to the surrounding study area. In the context of increasing flood probability associated with ongoing climate change, the framework supports preliminary investigation planning for dike maintenance and reconstruction but does not replace site-specific geotechnical verification. Unlike site-specific diagnostic approaches based on detailed geological, geophysical, or geotechnical investigation, the framework uses long-term paleofluvial reconstruction as an upstream screening step to prioritize dike sections before detailed subsurface investigation.",
   "citation_count": 0,
   "concepts": [
    "Terrain",
@@ -26,232 +192,67 @@
   ],
   "source": "openalex",
   "topics": [
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7139911660",
-  "title": "Spectral–spatial distillation for lightweight SAR object detection",
-  "authors": [
-   "Xueyi Wang",
-   "Wenjia Xu",
-   "Guangzuo Li",
-   "Yirong Wu"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": "10.1016/j.isprsjprs.2026.12.008",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.008",
-  "abstract": "Synthetic aperture radar~(SAR) object detection is essential for Earth observation, with growing demand for onboard deployment. Nevertheless, deploying contemporary detectors on platforms with limited computational budgets remains a formidable obstacle. Knowledge distillation offers a promising solution for compact detectors, but prevailing approaches pay insufficient attention to the distinctive properties of SAR, such as multiplicative speckle noise and complex clutter. To overcome these limitations, we present SARKD, a spectral–spatial distillation framework for lightweight SAR object detection. SARKD introduces a speckle-robust spectral distillation module that decouples phase-governed structural information from magnitude-dominated statistical variations in the frequency domain, enabling reliable knowledge transfer under speckle contamination. In addition, a saliency-guided spatial distillation module leverages global and local contrast to generate a saliency mask, distinguishing informative regions from background. An adaptive weight balancing strategy is incorporated to dynamically coordinate spectral and spatial supervision during training. Comprehensive evaluations spanning multiple SAR benchmarks and detector architectures demonstrate that SARKD consistently improves detection performance with strong speckle robustness. Code will be available upon acceptance.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Synthetic aperture radar",
-   "Object detection"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252558322",
-  "title": "RTMNet: a real-time turbulence mitigation network for photogrammetric structural displacement measurement",
-  "authors": [
-   "Ao Zheng",
-   "Fanyi Meng",
-   "Wenyu Jiang",
-   "Xinyue Ruan",
-   "Di Wu",
-   "Song Zhu",
-   "Yuansheng Hua",
-   "Jiasong Zhu",
-   "Yi‐Qing Ni"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": "10.1016/j.isprsjprs.2026.12.028",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.028",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Displacement (psychology)",
-   "Photogrammetry",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252548490",
-  "title": "Learning Across Identity Islands: Cross-Modal Domain Generalization Person ReID",
-  "authors": [
-   "Hao Ni",
-   "Yijun Xue",
-   "Lianli Gao",
-   "Sunghoon Im",
-   "Heng Tao Shen",
-   "Jingkuan Song"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": "10.1007/s11263-026-03128-z",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03128-z",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Generalization",
-   "Discriminative model",
-   "Similarity (geometry)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252626430",
-  "title": "Guess Where I Am? Advancing Video-Based Global Geo-Localization with LVLM",
-  "authors": [
-   "Zhiling Cui",
-   "Haiyang Mei",
-   "Yunhan Liang",
-   "Yudong Chen",
-   "Liang Zhang",
-   "Xiaopeng Wei",
-   "Xin Yang"
-  ],
-  "venue": "International Journal of Computer Vision",
-  "venue_short": "IJCV",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": "10.1007/s11263-026-03152-z",
-  "pdf": null,
-  "url": "https://doi.org/10.1007/s11263-026-03152-z",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Pipeline (software)",
-   "Variety (cybernetics)"
-  ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252555830",
-  "title": "Dynamic Capillary Bonds: A Unified Particle Framework for Multiphase Sand-Water Mixtures",
-  "authors": [
-   "Yanrui Xu",
-   "Ruolan Li",
-   "Yalan Zhang",
-   "Alexandru Cristian Telea",
-   "Jiří Kosinka",
-   "Jianjun Zhang",
-   "Jian Ming Chang",
-   "Xiaokun Wang"
-  ],
-  "venue": "ACM Transactions on Graphics",
-  "venue_short": "TOG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": "10.1145/3873961",
-  "pdf": null,
-  "url": "https://doi.org/10.1145/3873961",
-  "abstract": "Wet sand exhibits a distinctive material lifecycle: dry grains scatter, moderately wet grains form cohesive molded shapes, fractured chunks can reconnect after renewed contact, and over-saturated regions lose capillary support and collapse. These transitions are governed by transient capillary bridges and local water migration, which are difficult to express with either smooth continuum strength fields or fixed particle cohesion. We propose Dynamic Capillary Bonds (DCBs), a saturation-aware particle connectivity state for simulating sand–water mixtures. A DCB forms between wet neighboring sand particles, carries a water-state-dependent stiffness, ruptures under excessive stretch or over-saturation, and can reheal with a new rest configuration after re-contact. We couple this evolving topology with porous-water transport and SPH-compatible pressure, contact, friction, drag, and dissipation terms. The resulting solver captures static shape retention, brittle chunking, remolding, erosion, and saturation-induced collapse in a unified particle framework. Ablations show that rupture, rehealing, damping, particle spacing, and water state affect distinct aspects of the simulated lifecycle. In our benchmarks, the method produces sharper wet-sand fracture and more coherent remolding than recent particle-based references, while retaining practical GPU performance in million-particle scenes.",
-  "citation_count": 0,
-  "concepts": [
-   "Capillary action",
-   "Brittleness",
-   "Mechanics"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.26988v1",
-  "title": "FeatMode: Conditional Distillation of Visual Representations",
-  "authors": [
-   "Olaf Dünkel",
-   "Nikita Araslanov",
-   "Christian Theobalt",
-   "Christian Rupprecht",
-   "Adam Kortylewski"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.26988v1",
-  "url": "https://arxiv.org/abs/2612.26988v1",
-  "abstract": "No single frozen encoder is best for every task: encoders trained with different objectives excel on different downstream tasks. Multi-teacher distillation compresses several such teachers into one student, but it has to trade off their disagreements once, during distillation, and commits to a single fixed representation before the downstream task is known. We propose teacher-conditioned distillation, which avoids this early commitment: the student is conditioned on a compact mode embedding and is trained to reproduce a different teacher for each embedding, so that one model provides a family of representations. Our method, FeatMode, implements the conditioning with a feature aggregator that combines the intermediate layers of a frozen pretrained backbone. Each teacher corresponds to a mode of the conditional representation, and its mode embedding recovers this mode. With the mode embedding optimized per task, FeatMode approaches the best teacher on semantic segmentation, depth and surface normal estimation, and correspondence finding, whereas each teacher is strong only on some of these tasks. Compared with a student with fixed distillation from the same teachers, FeatMode reproduces each teacher more faithfully and transfers better to downstream tasks.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.26988v1",
-  "source": "arxiv",
-  "topics": [
    "计算机视觉",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.26969v1",
-  "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
+  "id": "openalex:W7252700046",
+  "title": "Automated wetland mapping in the Kyiv region for two multiyear periods (1986–1991 and 2021–2025): A Spatial–Spectral label migration Strategy using Landsat data",
   "authors": [
-   "Neha Naik",
-   "Narayan Vetrekar",
-   "R. S. Gad",
-   "Raghavendra Ramachandra"
+   "Vadym Belenok",
+   "Tamara V. Dudar",
+   "Liliia Hebryn-Baidy"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-16",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.26969v1",
-  "url": "https://arxiv.org/abs/2612.26969v1",
-  "abstract": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone may not reveal subtle differences associated with degreening treatments, highlighting the need for reliable, non-destructive approaches. This study presents a hyperspectral imaging-based framework for distinguishing naturally and artificially degreened lemons. A customized hyperspectral imaging system was developed to acquire surface reflectance images across 23 narrow spectral bands spanning 500-720 nm. Using this system, the Hyperspectral Lemon Degreening (HLD) database was established, comprising 206,080 images from 112 lemons under natural and artificial degreening conditions. The proposed framework combines Binarized Statistical Image Features (BSIF) and Log-Gabor (LG) descriptors across all 23 spectral bands to integrate complementary textural and frequency-oriented information. The fused features are refined using Minimum Redundancy Maximum Relevance (mRMR) feature selection and classified using a deep neural network (DNN). All the experimental evaluation protocol has been clarified to include an 80:20 train-test split, with 10 fold cross-validation performed by random selection of lemons including their samples in the train-test split. The proposed method achieved an highest average classification accuracy of 97.02%. Comparisons with conventional handcrafted and deep-learning-based feature representations assess its classification performance, demonstrating the potential of the proposed framework for non-destructive differentiation between naturally and artificially degreened lemons.",
+  "date": "2026-12-17",
+  "doi": "10.1016/j.jag.2026.105737",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105737",
+  "abstract": "Historical wetland assessments often lack comparable reference data. We evaluate spatial–spectral label migration for the Kyiv region, Ukraine, in 1986–1991 and 2021–2025. We digitised 5,229 points from Soviet topographic maps and allocated 4,171 to development and 1,058 to evaluation. Merging points sharing a Landsat pixel left 4,167 development and 1,057 holdout pixels for historical modelling. Migration used all 4,171 original development points. Automatic screening with all-donor 95th-percentile calibration retained 3,843 records (92.14%). Excluding two records with conflicting classes and merging 218 same-class repeats left 3,623 contemporary target pixels. Of these, 655 were accepted automatically and 2,968 underwent visual review. We corrected 564 reviewed targets (19.00%), changing only the location for 267 and only the class for 297. Both model development (2,899 pixels) and holdout assessment (724 pixels) used the final coordinates and labels, with no external contemporary reference. Feature selection, tuning and threshold fitting were nested within spatial training folds using 176 unique predictors. Development-fold macro-F1 selected multiseason models for both periods. Holdout agreement was 89.59% with historical map labels and 82.60% with contemporary migrated labels (Cohen’s κ of 0.8475 and 0.7397, respectively). On the common 5,401.044 km2 mask, mapped Open wetland plus Forested wetland decreased from 1,623.2283 to 1,226.7045 km2, a reduction of 396.5238 km2 (24.43%). Gross mapped gains and losses were 400.5090 and 797.0328 km2. Uncertainty in the historical map labels and their transfer to contemporary pixels, together with unequal Landsat sampling across periods, precludes interpreting this mapped difference as a measured rate of ecological wetland loss.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV",
-   "cs.LG"
+   "Wetland",
+   "Geography",
+   "Cartography"
   ],
-  "arxiv_id": "2612.26969v1",
-  "source": "arxiv",
+  "source": "openalex",
   "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252703719",
+  "title": "Comparison of hydraulic water flow modelling in floodplains using LiDAR data and GNSS-NRTK locally accuracy-improved data: A case study",
+  "authors": [
+   "Ondřej Vystavěl",
+   "Ladislav Bárta",
+   "Aleš Dráb",
+   "Jiří Skokan"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1016/j.jag.2026.105735",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105735",
+  "abstract": "This article deals with the use of the Global Navigation Satellite System (GNSS) technology to map the morphology of a small watercourse bed to refine the 3D digital terrain model of a floodplain. The presented data analysis was performed from a profile survey of the Loučenský potok watercourse near the town of Duchcov in the Czech Republic. The aim of this study was to compare the results of hydraulic calculations of water flow in the floodplain using only LiDAR open data provided by the Czech Office for Surveying, Mapping and Cadastre (ČÚZK) in the Czech Republic and data locally refined using GNSS Network Real Time Kinematic (NRTK) method. The subject of the analysis is the dual independent determination of heights of detailed survey points determined by GNSS-NRTK method (using the CZEPOS and TRIMBLE VRS Now CORS networks) in order to assess the variability of the accuracy of this method used in difficult observation conditions resulting from typical vegetation in the vicinity of watercourses. The consistency of the geodetic survey of terrain with the open elevation data provided by the ČÚZK (digital terrain model DMR 5G) was also assessed on ca 1300 detailed survey points data sample. The results of two independent hydraulic analyses (only LiDAR versus LiDAR + GNSS data) were evaluated in terms of changes in the extent of the floodplain, water depth, and flood wave arrival time. The results indicate that the terrain model used has a significant impact on the outcomes of the hydraulic model, which may have a significant influence on the assessed flood risks or, for example, evacuation times.",
+  "citation_count": 0,
+  "concepts": [
+   "Lidar",
+   "Terrain",
+   "Digital elevation model"
+  ],
+  "source": "openalex",
+  "topics": [
+   "三维与几何"
   ],
   "is_own": false
  }
