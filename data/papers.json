@@ -33,6 +33,179 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7252844174",
+  "title": "Evaluating single- and multi-step upscaling strategies for wall-to-wall aboveground carbon mapping in the Brazilian Cerrado from multi-source remote sensing data",
+  "authors": [
+   "Fabiano Rodrigues Pereira",
+   "Ana Paula Dalla Côrte",
+   "Denis Ribeiro do Valle",
+   "César Alvites",
+   "Thaís Chaves Almeida",
+   "Andrew Thomas Hudak",
+   "Inácio Thomaz Bueno",
+   "Eben North Broadbent",
+   "Carine Klauberg",
+   "Caio Hamamura",
+   "José Augusto Spiazzi Favarin",
+   "Lucas Bielak Rezende",
+   "Gabriel Máximo da Silva",
+   "Rodrigo Vieira Leite",
+   "Angélica M. Almeyda Zambrano",
+   "Rafael Izbicki",
+   "Carlos Alberto Silva"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.rse.2026.115834",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115834",
+  "abstract": "Aboveground carbon (AGC) mapping in tropical savannas is challenging due to structural heterogeneity, sparse woody cover, and scale mismatches between field and remote sensing data. Although multistep upscaling approaches that integrate intermediate-scale remote sensing observations are increasingly used, the conditions under which they outperform direct field-to-satellite models remain insufficiently understood. This study evaluates the performance of single-step and multistep upscaling approaches for AGC estimation using simulation experiments and an empirical case study across the Brazilian tropical savanna (Cerrado). Simulations were designed to isolate the effects of two key factors influencing upscaling performance: the predictive quality of the first-stage model and the degree of covariate shift between calibration data and the prediction domain. These insights were then tested using field data, UAS-LiDAR, simulated GEDI observations, and optical and SAR satellite data to map surface, canopy, and total AGC across the Cerrado at 30 m spatial resolution, with pixel-level uncertainty quantified using conformalized predictive intervals. Simulation results show that multistep upscaling outperforms single-step approaches when first-stage models exhibit strong predictive relationships with AGC and covariate shift is pronounced. Empirical results corroborate these patterns: UAS-LiDAR–based multistep models produced the most robust and spatially transferable estimates for canopy and total carbon, whereas single-step models performed best for surface carbon. GEDI-based multistep approaches improved regional scalability but exhibited higher bias. The proposed diagnostic framework for evaluating first-stage model performance and detecting covariate shift provides a transferable approach to evaluate the feasibility of upscaling approaches and can support broader applications of orbital sensors.",
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Covariate",
+   "Environmental science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252886697",
+  "title": "Detecting canopy and sub-canopy snow in forests with satellite LiDAR: benchmarking against high-resolution optical algorithms",
+  "authors": [
+   "Thomas Laraia",
+   "S. Hancock",
+   "Richard L. H. Essery",
+   "Amy Neuenschwander",
+   "Andrew N Ross"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.rse.2026.115835",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115835",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Satellite",
+   "Benchmarking"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252838737",
+  "title": "Retrieval of total photosynthetic area index of oilseed rape by coupling the microwave scattering mechanism of vertically stratified canopy with machine learning",
+  "authors": [
+   "Rongkun Zhao",
+   "Shangrong Wu",
+   "Xuexiao Wu",
+   "Yongli Guo",
+   "Qinghua Xie",
+   "Hongtao Shi",
+   "Jin Chen",
+   "Peng Yang",
+   "Huajun Tang"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.isprsjprs.2026.12.010",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.010",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Canopy",
+   "Leaf area index",
+   "Coupling (piping)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7114925652",
+  "title": "Context-aware visual prompting: Automating geospatial web dashboards using large language models for decision support",
+  "authors": [
+   "Jose Tupayachi",
+   "Haowen Xu",
+   "Xiao-Ying Yu"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.jag.2026.105721",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105721",
+  "abstract": "Building web-based geospatial dashboards for environmental risk analysis and decision support requires a rare mix of software engineering, UI design, and geospatial data expertise that most domain scientists lack. We present a generative AI framework that produces fully deployable, multi-page React dashboards directly from user-provided SVG wireframes and CSV data sources without manual coding. At its core, Context-Aware Visual Prompting (CAVP) extracts layout semantics and relationships from annotated wireframes and grounds them in a domain ontology of geospatial UI patterns, data-binding conventions, and best practices. A multi-agent repair loop uses build output and a runtime review pass to automatically detect and correct errors. We evaluate the framework in two phases using distinct datasets. Initial experiments evaluate three open-weight LLMs under zero-, one-, and few-shot prompting. The scaled-up evaluation uses Qwen3.8-27B to generate three-page applications across data-source, spatial-analysis, and complexity settings. Few-shot, ontology-grounded prompting improves geovisualization performance. Across 168 scenarios and 840 runs, repair achieves 99.9% build success and 83.8% full rendering. Pass@5 reveals 32.7%, compared with 14.3% for Pass@1 after repair (13.3% before repair). A deployed prototype SMARTGISCAVP demonstrates the approach.",
+  "citation_count": 2,
+  "concepts": [
+   "Computer science",
+   "Geospatial analysis",
+   "Workflow"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7161957860",
+  "title": "Multimodal information fusion for flood disaster monitoring using Bayesian occupancy grids and Kalman filtering",
+  "authors": [
+   "Abdalraheem A. Ijjeh",
+   "José Ramiro Martínez‐de Dios",
+   "Aníbal Ollero Baturone"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.jag.2026.105727",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105727",
+  "abstract": "Timely flood response requires combining complementary but widely heterogeneous Earth Observation (EO) data that strongly differ in spatial support, temporal availability, and uncertainty. We present an event-driven multimodal fusion framework that integrates satellite flood data, Unmanned Aerial Vehicle (UAV) imagery, geosocial media analytics, and hydrodynamic predictions to provide accurate updated estimates of the flood state. It provides two outputs: a Flood Probability Map (FPM) that reflects the current flood status, implemented as a Bayesian occupancy grid updated asynchronously as new data arrive; and an Object Presence Map (OPM) that tracks persons and vehicles using Kalman filtering. The FPM fuses satellite observations and broad-scale hydrodynamic predictions with UAV-derived flood and geosocial measurements to produce a consistent probabilistic flood-extent estimate. The OPM produces smooth, temporally coherent trajectories that remain consistent with the map resolution under intermittent UAV-based detections. The framework is demonstrated on the July 2021 Ahr Valley flood in Germany using UAV and satellite EO data complemented with hydrodynamic predictions and geosocial data. The framework supports continuous event-driven situational awareness, enabling joint reasoning about inundation, exposure, and accessibility during flood response. It operates efficiently online, transforms all inputs into a common probabilistic representation, and accommodates different spatial and temporal resolutions, supporting extensibility to additional sources.",
+  "citation_count": 0,
+  "concepts": [
+   "Flood myth",
+   "Probabilistic logic",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7213352540",
   "title": "A novel square-expansion labeling method for arctic sea fog detection from satellite imagery",
   "authors": [
@@ -51,7 +224,7 @@
   "doi": "10.1016/j.jag.2026.105738",
   "pdf": null,
   "url": "https://doi.org/10.1016/j.jag.2026.105738",
-  "abstract": "Sea fog significantly reduces visibility and poses serious risks to maritime activities in the Arctic Ocean. Convolutional neural networks, such as fully convolutional networks (FCN), are widely used for sea fog detection due to their ability to capture textural features from satellite imagery. However, their practical performance remains constrained by the lack of objective and efficient labeling strategies capable of producing region-level labels that encode the spatial continuity of fog patches. We propose a square expansion labeling method designed for convolution-based architectures, which exploits the spatial homogeneity of sea fog to transform one-dimensional CALIPSO observations into two-dimensional labels. Using this method, we develop a comprehensive dataset (2010–2018), where labels are derived from Cloud–Aerosol Lidar and Infrared Pathfinder Satellite Observations (CALIPSO) classification data, and corresponding multispectral inputs are obtained from Moderate Resolution Imaging Spectroradiometer (MODIS) imagery. Based on these objectively generated labels, the FCN-based model achieves a Probability of Detection (POD) of 0.935 and an overall Critical Success Index (CSI) of 0.801 on the test set, thereby demonstrating the feasibility and effectiveness of the proposed labeling strategy for convolutional neural network–based Arctic sea fog detection.",
+  "abstract": "Sea fog significantly reduces visibility and poses serious risks to maritime activities in the Arctic Ocean. Convolutional neural networks, such as fully convolutional networks (FCN), are widely used for sea fog detection due to their ability to capture textural features from satellite imagery. However, their practical performance remains constrained by the lack of objective and efficient labeling strategies capable of producing region-level labels that encode the spatial continuity of fog patches. We propose a square expansion labeling method designed for convolution-based architectures, which exploits the spatial homogeneity of sea fog to transform one-dimensional CALIPSO observations into two-dimensional labels. Using this method, we develop a comprehensive dataset (2010–2018), where labels are derived from Cloud–Aerosol Lidar and Infrared Pathfinder Satellite Observations (CALIPSO) classification data, and corresponding multispectral inputs are obtained from Moderate Resolution Imaging Spectroradiometer (MODIS) imagery. Based on these objectively generated labels, the FCN-based model achieves a Probability of Detection (POD) of 0.935 and a Critical Success Index (CSI) of 0.801 on the test set, thereby demonstrating the feasibility and effectiveness of the proposed labeling strategy for convolutional neural network–based Arctic sea fog detection.",
   "citation_count": 0,
   "concepts": [
    "Convolutional neural network",
@@ -84,9 +257,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "doi": "10.1016/j.jag.2026.105739",
-  "pdf": null,
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226006552/pdf",
   "url": "https://doi.org/10.1016/j.jag.2026.105739",
-  "abstract": null,
+  "abstract": "Continuous, reliable, and accurate sea level retrieval from Global Navigation Satellite System interferometric reflectometry (GNSS-IR) is essential for real-time coastal monitoring. Current GNSS-IR workflows use sliding-window strategies to produce stable sea level time series at fixed intervals, with center-window estimation introducing an inherent half-window delay. This study develops a modified dynamic correction (MDC) model that estimates sea level at the latest available epoch and enables continuous real-time output using only observations received up to the current time. At BRST, the MDC model reduced center-window root mean square error (RMSE) from 12.99 to 8.71 cm (32.9%) compared with a reference method. Shifting the MDC estimation epoch from the window center to the right boundary eliminated the 1-h window-related delay, but increased RMSE by 59.1% under the same streaming signal-to-noise ratio (SNR) inputs. At Calcasieu Pass, the MDC model produced 3-min sea level estimates with an overall RMSE of 4.30 cm over an experiment spanning Hurricane Harvey and tracked rapid and irregular storm-period sea level variations. These results demonstrate the transferability of the framework across contrasting coastal conditions and establish a basis for broader real-time GNSS-IR environmental monitoring. The framework also enables existing coastal GNSS infrastructure to support continuous real-time sea level monitoring and coastal hazard applications.",
   "citation_count": 0,
   "concepts": [
    "Coastal sea",
@@ -96,6 +269,35 @@
   "source": "openalex",
   "topics": [
    "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252876422",
+  "title": "Stable accuracy, drifting reliability: recursive pseudo-label reuse in land-cover mapping with geospatial foundation embeddings",
+  "authors": [
+   "Jimin Hwang",
+   "Doyoung Jeong",
+   "Hunsoo Song"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1080/15481603.2026.2769671",
+  "pdf": null,
+  "url": "https://doi.org/10.1080/15481603.2026.2769671",
+  "abstract": "Large-scale remote-sensing mapping is increasingly constrained by a mismatch between abundant model-ready geospatial data and a scarce supply of high-quality reference labels. As maps and model-derived geospatial layers are reused as weak labels, masks, sampling frames, or benchmarks, mapping systems can enter recursive map–model–map loops in which previous model outputs shape later training data. The objective of this study is to examine how recursive pseudo-label reuse affects learning in land-cover classification with geospatial foundation embeddings. Using embeddings from AlphaEarth Foundations and a global set of human-interpreted reference labels, we train a shallow multilayer perceptron for ten land-cover classes and compare four recursive strategies in a controlled 2 × 2 design: human versus model-generated labels, each either replacing or accumulating the previous generation’s training set. Human-label accumulation produces sustained learning, increasing overall accuracy and macro-F1 by approximately 8–9 percentage points after nine recursive updates beyond the shared initial model. Pseudo-label accumulation instead preserves aggregate accuracy near the initial level while eroding reliability: calibration error grows, confidently wrong predictions increase, and predicted class prevalence drifts away from the balanced held-out class distribution. The effect is class-asymmetric, concentrating in semantically transitional classes such as grassland, sparse vegetation, and herbaceous wetland, while water, built-up land, and tree cover remain comparatively stable. Dense-map examples and region-by-class diagnostics show that similar aggregate accuracy can correspond to different spatial class-composition patterns. This asymmetry was also observed across alternative embeddings and classifiers, although its magnitude varied across settings. We conclude that, in this controlled setting, unfiltered recursive pseudo-label accumulation behaves as an error lock-in mechanism rather than a substitute for new curated reference information. These findings suggest that land-cover workflows relying on recursive hard pseudo-label reuse should be evaluated with periodic human anchoring and diagnostics beyond overall accuracy.",
+  "citation_count": 0,
+  "concepts": [
+   "Geospatial analysis",
+   "Set (abstract data type)",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
   ],
   "is_own": false
  },
@@ -253,6 +455,258 @@
   "source": "openalex",
   "topics": [
    "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252928295",
+  "title": "Resolving the underestimated long-term decline in Arctic sea ice albedo attributed to data gaps: evidence from a seamless reconstructed dataset",
+  "authors": [
+   "Ziwei Zhao",
+   "Yinghui Ding",
+   "Mengsi Wang",
+   "Xijia Li",
+   "Ying Qu"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1080/15481603.2026.2778823",
+  "pdf": null,
+  "url": "https://doi.org/10.1080/15481603.2026.2778823",
+  "abstract": "The Arctic sea ice albedo, a crucial parameter in Earth’s radiation budget, has exhibited a pronounced decline over recent decades. However, existing optical-derived datasets present significant data gaps due to cloud obscuration, which constrains the accurate quantification of long-term trends. To address this issue, we reconstructed a daily, gap-free Arctic sea ice albedo dataset for the period from 2000 to 2024 by integrating optical and passive microwave brightness temperature observations. We evaluated the influence of data gaps on estimating trends in Arctic sea ice albedo and their associated radiative forcing. Trend analysis results show that the reconstructed gap-free dataset reveals a more pronounced decline in Arctic sea ice albedo (−0.0126 decade−1) compared to the optical-derived dataset (−0.0098 decade−1) from 2000 to 2024. This suggests that data gaps lead to a substantial underestimation (22.2%) of the decline in Arctic sea ice albedo, as well as a 21.2% underestimation of radiative forcing. The reconstructed gap-free dataset not only enhances spatiotemporal continuity but also improves the accuracy of long-term trend estimations of Arctic sea ice albedo. It has been validated against ground-measured data and exhibits more accurate and finer temporal resolution compared to previous datasets. These findings provide critical evidence of Arctic sea ice surface darkening, offering improved constraints on climate model parameterizations and enhancing our understanding of polar climate responses to global warming.",
+  "citation_count": 0,
+  "concepts": [
+   "Sea ice",
+   "Climatology",
+   "Albedo (alchemy)"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W4416125081",
+  "title": "UCS: Universal Model for Curvilinear Structure Segmentation",
+  "authors": [
+   "Kai Zhu",
+   "Li Chen",
+   "Dianshuo Li",
+   "Yunxiang Cao",
+   "Jun Sheng Cheng"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1109/tip.2026.3761532",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3761532",
+  "abstract": "Curvilinear structure segmentation is essential in various domains, including medical imaging, landscape analysis, industrial surface inspection, and plant analysis. While existing methods achieve high performance within specific domains, their generalizability is limited. On the other hand, large-scale models such as Segment Anything Model (SAM) exhibit strong generalization but are not optimized for curvilinear structures. Existing adaptations of SAM primarily focus on general object segmentation and lack specialized design for such tasks. To bridge this gap, we propose the Universal Curvilinear Structure Segmentation (UCS) model, which adapts SAM to these tasks while further enhancing its cross-domain generalization. UCS features a novel encoder architecture integrating a pretrained SAM encoder with two innovations: a Sparse Adapter, strategically inserted to inherit the pretrained SAM encoder's generalization capability while minimizing the number of fine-tuning parameters, and a Prompt Generation module, which leverages Fast Fourier Transform with a high-pass filter to generate curve-specific prompts. Furthermore, the UCS incorporates a mask decoder that eliminates reliance on manual interaction through a dual-compression module: a Hierarchical Feature Compression module, which aggregates the outputs of the sampled encoder to enhance detail preservation, and a Guidance Feature Compression module, which extracts and compresses image-driven guidance features. Evaluated on a comprehensive multi-domain dataset, including an in-house dataset covering eight curvilinear structure categories from engineering, plant, and natural scenes, UCS demonstrates state-of-the-art generalization and open-set segmentation performance across medical, engineering, natural, and plant imagery, establishing a new benchmark for universal curvilinear structure segmentation. The source code is available at https://github.com/kylechuuuuu/UCS.",
+  "citation_count": 4,
+  "concepts": [
+   "Curvilinear coordinates",
+   "Segmentation",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W4417400826",
+  "title": "GOAT: Guided Outlier-Aware Tensor Robust PCA with Data Augmentation",
+  "authors": [
+   "You‐Wei Wen",
+   "Yangyang Xu",
+   "Kexin Li",
+   "Yang Li"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1109/tip.2026.3762989",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3762989",
+  "abstract": "Tensor Robust Principal Component Analysis (TRPCA) aims to recover a low-rank tensor from data contaminated by outliers. Existing methods typically handle outliers through explicit sparse component modeling within a joint low-rank and sparse decomposition framework. Motivated by the observation that outliers provide no useful information for low-rank recovery, we propose Guided Outlier-Aware TRPCA (GOAT-RPCA), a robust tensor recovery framework based on outlier-aware augmentation. Instead of explicitly estimating sparse corruptions, GOAT-RPCA constructs an augmented tensor by integrating observations with low-rank guidance using outlier-aware weights. Through iterative self-guided refinement, the method alternates between outlier-aware augmentation and Tucker low-rank updates. We establish sufficient decrease, boundedness of the normalized iterates, and convergence to the stationary-point set. Experiments on video background recovery, face recovery, and hyperspectral image denoising demonstrate competitive reconstruction accuracy and favorable computational efficiency compared with representative model-based and learning-based methods.",
+  "citation_count": 1,
+  "concepts": [
+   "Coordinate descent",
+   "Principal component analysis",
+   "Outlier"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252682606",
+  "title": "Focus and Merge: Unlocking CLIP for Accurate and Efficient Zero-Shot Anomaly Detection and Localization",
+  "authors": [
+   "Yuxuan Cai",
+   "Ao Tong",
+   "Xinwei He",
+   "Xiang Bai"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1109/tip.2026.3763349",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3763349",
+  "abstract": "Vision-language models (VLMs) show strong potential for zero-shot anomaly detection and localization (ZSAD), yet current VLM-based approaches face two key issues: (i) Insufficient Spatial Focus. Even after supervised adaptation on the source domain, full-image inference may not sufficiently focus on subtle anomalous regions. (ii) Computational Inefficiency. While high-resolution inputs boost performance for ZSAD, the standard dense token-wise processing of VLMs uniformly allocates computation across vast, uninformative backgrounds and sparse, crucial anomalous regions, creating a significant latency bottleneck. To address these challenges, we propose FaM-CLIP, a novel framework designed to unlock CLIP for both accurate and efficient ZSAD. First, to provide spatial refinement during inference, we introduce a Progressive Anomaly Focusing (PAF) strategy. Using image-specific spatial guidance, PAF utilizes an initial coarse anomaly map as a spatial prior to actively narrow the attentional scope, thereby endowing visual representations with the anomaly specificity essential for capturing subtle anomalies. Second, to mitigate computational burdens, we devise a Prompt-Guided Token Merging (PTM) mechanism. PTM leverages the intrinsic visual-textual alignment of CLIP to dynamically assess token informativeness, adaptively merging redundant normal tokens. This significantly accelerates inference while preserving critical anomaly cues. Extensive experiments across 10 benchmarks demonstrate that FaM-CLIP establishes a new state-of-the-art. Code will be available.",
+  "citation_count": 0,
+  "concepts": [
+   "Focus (optics)",
+   "Computer science",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252707948",
+  "title": "CFDiffusion: Toward Consistent and Faithful Human Image Animation with Diffusion Models",
+  "authors": [
+   "Haoyu Zhao",
+   "Haoran Chen",
+   "Jiaxi Gu",
+   "Qingping Zheng",
+   "Zhongang Qi",
+   "Yeying Jin",
+   "Zuxuan Wu",
+   "Yu–Gang Jiang"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1109/tip.2026.3762969",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3762969",
+  "abstract": "Despite recent advances in human image animation, existing diffusion-based methods still suffer from issues such as body distortion and low fidelity. This limitation stems from current approaches prioritizing temporal consistency while lacking explicit mechanisms to maintain spatial consistency during spatio-temporal denoising. To address this issue, we propose CFDiffusion, a novel video generation framework augmented by robust spatially aware features. Built upon a video diffusion backbone, CFDiffusion incorporates a carefully designed auxiliary network and two new modules to preserve spatial consistency. Specifically, the auxiliary network is trained on an intra-identity pose transformation task within an image diffusion model, enabling it to learn temporally agnostic representations, which we refer to as the Affinity Latent. Then, to maintain the fidelity of the reference character, CFDiffusion introduces an Attention Blender module that adaptively integrates the affinity latent into the anchor frame in the spatial layers of the video diffusion. Furthermore, CFDiffusion proposes a Global-to-Patch Spatial-aware module with the cascaded rotary positional encoding to embed the affinity latent into the temporal layers. This enables local limb patches within the temporal attention to perceive global appearance context from the human, which helps maintain spatial consistency during denoising and ultimately alleviates the problem of body distortion. Extensive experiments on three benchmarks demonstrate that CFDiffusion achieves state-of-the-art or competitive performance, outperforming previous methods by 2.8% in PSNR and 2.2% in FVD.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer vision",
+   "Artificial intelligence",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252716036",
+  "title": "MSUN: Multi-Scale Unified Network for Native Any Resolutions",
+  "authors": [
+   "Wenzhuo Liu",
+   "Fei Zhu",
+   "Cheng‐Lin Liu"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1109/tip.2026.3763345",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3763345",
+  "abstract": "Convolutional neural networks (CNNs) have achieved remarkable progress in visual representation learning and recognition. However, most conventional CNNs assume a fixed input resolution (e.g., 224×224), which is misaligned with real-world scenarios where image sizes vary across applications. When the input resolution deviates from that used during training, model performance degrades substantially. A common remedy is resizing to the fixed resolution, but this introduces visual distortion and computational overhead. In this work, we conduct a layer-wise analysis of CNN features across different input resolutions using Centered Kernel Alignment (CKA) and show that resolution-induced distortion originates from receptive-field mismatch in shallow layers and propagates through subsequent blocks into accumulated semantic drift. Motivated by this finding, we propose the Multi-scale Unified Network (MSUN) to achieve scale-invariant feature representation on any-resolution inputs. MSUN employs resolution-specific subnetworks to address scale-sensitive low-level features, a shared unified network to extract high-level semantic representations, and a scale-invariant regularization to align features across resolutions and enable effective knowledge transfer from pretrained models. MSUN requires only minor modifications to existing CNN architectures and can be seamlessly integrated with pretrained fixed-resolution backbones. Extensive experiments on visual recognition, transfer learning, and image-text retrieval tasks show that a single MSUN model supports native inference at arbitrary resolutions, achieving superior performance and improved computational efficiency compared to existing methods.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Signal processing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252750322",
+  "title": "DCRSeg: Dual-Space Correlation Refinement for Open-Vocabulary Semantic Segmentation",
+  "authors": [
+   "Mengya Han",
+   "Yong Luo",
+   "Han Hu",
+   "Bo Du",
+   "Dongjing Shan",
+   "Dacheng Tao"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1109/tip.2026.3762938",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3762938",
+  "abstract": "Open-vocabulary semantic segmentation (OVSS) aims to assign pixel-level semantic labels to arbitrary concepts specified by natural language, including categories that are unseen during training. Recent advances in vision-language models (VLMs) have enabled strong open-vocabulary recognition by learning aligned visual-textual representations. However, most existing OVSS approaches rely on pixel-text correlations computed directly from pretrained VLM features. Such correlations can become ambiguous when local visual representations exhibit similar responses to multiple semantically related textual categories, leading to degraded dense predictions. To address this challenge, we propose Dual-Space Correlation Refinement (DCRSeg), a novel framework that improves dense pixel-text correspondence by jointly modeling pixel-text correlations in the original visual space and an auxiliary feature space. Specifically, DCRSeg employs an Orthogonal Subspace Projection (OSP) module to map visual features into a compact latent space with reduced channel redundancy, providing a complementary visual representation for pixel-text correlation modeling. Built upon the original and auxiliary feature spaces, a Cross-Space Correlation Refinement (CCR) module jointly models and refines pixel-text correlations through cross-space interaction. Finally, a Multimodal Guidance Decoder progressively transforms the refined correlations into high-resolution segmentation masks by integrating multi-level visual features with textual embeddings. Extensive experiments on multiple OVSS benchmarks demonstrate the effectiveness and generalization capability of DCRSeg.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Image segmentation"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252612693",
+  "title": "CPIQ-Net: Mixed noise removal in infrared images via Codebook-Prior-guided Iterative Quantization",
+  "authors": [
+   "Linxueying Zhou",
+   "Weijie He",
+   "Xinchen Ye",
+   "Haojie Li"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1016/j.patcog.2026.115545",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115545",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer vision",
+   "Quantization (signal processing)",
+   "Noise (video)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
   ],
   "is_own": false
  },
@@ -5402,6 +5856,35 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7252623616",
+  "title": "Spatially-adaptive physical adversary for domain generalization in medical image segmentation",
+  "authors": [
+   "Chuan Xiong",
+   "Cong Wang",
+   "Xuelong Li"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-16",
+  "doi": "10.1016/j.patcog.2026.115543",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115543",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Generalization",
+   "Segmentation",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
   "id": "arxiv:2612.27603v1",
   "title": "HD-ViT with ChainCIM: Co-Designing Neuro-Symbolic Vision Models and RRAM-eDRAM Compute-in-Memory",
   "authors": [
@@ -6703,6 +7186,38 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7252397141",
+  "title": "One-class palmprint anti-spoofing via cross-scale coupling and spoof-aware anomaly detection",
+  "authors": [
+   "Huantian Xu",
+   "Wai Keung Wong",
+   "Lunke Fei",
+   "Shuping Zhao",
+   "Jian Lin Zhu",
+   "Wei Jia"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-15",
+  "doi": "10.1016/j.patcog.2026.115535",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115535",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Overfitting",
+   "Biometrics"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
   "id": "arxiv:2612.25543v1",
   "title": "In situ evidence for the physical outer boundary of the solar corona from Parker Solar Probe",
   "authors": [
@@ -7669,7 +8184,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tpami.2026.3763604",
   "abstract": "Reasoning language models (RLMs), also known as Large Reasoning Models (LRMs), such as OpenAI's o1 and o3, DeepSeek-R1, and Alibaba's QwQ, have redefined AI's problem-solving capabilities by extending large language models (LLMs) with advanced reasoning mechanisms. Yet, their high costs, proprietary nature, and complex architectures-uniquely combining reinforcement learning (RL), search heuristics, and LLMs-present accessibility and scalability challenges. To address these, we propose a comprehensive blueprint that organizes RLM components into a modular framework, based on a survey and analysis of all RLMworks. This blueprint incorporates diverse reasoning structures (chains, trees, graphs, and nested forms), reasoning strategies (e.g., Monte Carlo Tree Search, Beam Search), RL concepts (policy, value models and others), supervision schemes (Outcome-Based and Process-Based Supervision), and other related concepts (e.g., Test-Time Compute, Retrieval-Augmented Generation, agent tools). We also provide detailed mathematical formulations and algorithmic specifications to simplify RLM implementation. By showing how schemes like LLaMA-Berry, QwQ, Journey Learning, and Graph of Thoughts fit as special cases, we demonstrate the blueprint's versatility and unifying potential. To illustrate its utility, we introduce x1, a modular implementation for rapid RLM prototyping and experimentation. Using x1 and a literature review, we provide key insights, such as when multi-stage policy/value training is stable, and the importance of familiar training distributions. Finally, we discuss scalable RLM cloud deployments and we outline how RLMs can integrate with a broader LLM ecosystem. Our work demystifies RLM construction, democratizes advanced reasoning capabilities, and fosters innovation, aiming to mitigate the gap between \"rich AI\" and \"poor AI\" by lowering barriers to RLM design and experimentation.",
-  "citation_count": 123,
+  "citation_count": 124,
   "concepts": [
    "Blueprint",
    "Computer science",
@@ -8653,6 +9168,34 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7220396331",
+  "title": "An ER-rule-based probabilistic linguistic MAGDM method with personalized semantic calibration, multi-dimensional hesitancy measurement and game-theoretic weighting",
+  "authors": [
+   "马全才",
+   "Xiuqin Ma",
+   "Hongwu Qin",
+   "Weichun Zhang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-12",
+  "doi": "10.1016/j.patcog.2026.115496",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115496",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Probabilistic logic",
+   "Computer science",
+   "Weighting"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7250374217",
   "title": "Companion encoder for unsupervised cross-modal medical image registration",
   "authors": [
@@ -8748,6 +9291,36 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7250731147",
+  "title": "Learning adaptive impact-absorption patterns from avian water landings",
+  "authors": [
+   "Duong Vu",
+   "Kailun Deng",
+   "Shuozhi Wang",
+   "Yifan Zhao"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-12",
+  "doi": "10.1016/j.patcog.2026.115518",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115518",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Kinematics",
+   "Limiting",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7250737059",
   "title": "SF-Font: A novel skeleton–fusion framework for font generation via component-matching training",
   "authors": [
@@ -8774,6 +9347,38 @@
   "source": "openalex",
   "topics": [
    "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250738163",
+  "title": "Dual-Dynamic Multi-Source Domain Adaptation with Triple-Criteria Reliable Sample Selection",
+  "authors": [
+   "Cong Wang",
+   "Lei Zhang",
+   "Wei Wei",
+   "Hua Mu",
+   "陶慧峰",
+   "Xing Yang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-12",
+  "doi": "10.1016/j.patcog.2026.115492",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115492",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Domain adaptation"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
   ],
   "is_own": false
  },
@@ -9325,7 +9930,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1016/j.patcog.2026.115459",
   "abstract": "Despite exposing rich intermediate representations, Vision Transformers (ViTs) are almost exclusively utilized as black-box feature extractors, where only the last layer is considered for downstream tasks. We challenge this convention by introducing the notion of recoverability : the capacity of intermediate representations to correct last-layer failures. By evaluating independent classification probes at every model depth across 16 datasets, we observe that intermediate probes correctly classify 18% to 76% of samples that the last-layer probe misclassifies. We show that these gains are not primarily driven by predictive diversity, but by a redundancy-correctness correspondence, where the internal hierarchy acts as a series of stable, redundant probes of a shared discriminative signal. While established horizontal ensemble strategies ( i.e. , across multiple models) can improve performance, they incur high computational cost and ignore this vertical signal within a single model. To bridge this gap, we propose VFusion , a principled vertical aggregation strategy employing a learnable mapping into a low-dimensional latent space that synthesizes features across the internal ViT hierarchy. VFusion substantially outperforms established aggregation baselines in both in-distribution and out-of-distribution settings, notably closing 45% of the accuracy gap between the best individual layer and a theoretical oracle performance. Our gains consistently generalize across model sizes and pre-training regimes, confirming that VFusion offers a robust and efficient alternative to horizontal ensemble methods. The code will be released upon acceptance.",
-  "citation_count": 2,
+  "citation_count": 3,
   "concepts": [
    "Discriminative model",
    "Computer science",
@@ -10180,7 +10785,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tpami.2026.3761762",
   "abstract": "With the rise of vision-language models (VLM), their application for autonomous driving (VLM4AD) has gained significant attention. Meanwhile, in autonomous driving, closed-loop evaluation has become widely recognized as a more reliable validation method than open-loop evaluation, as it can evaluate the performance of the model under cumulative errors and out-of-distribution inputs. However, existing VLM4AD benchmarks evaluate the models' scene understanding ability under open-loop, i.e., via static question-answer (QA) dataset. This kind of evaluation fails to assess the VLM's performance under out-of-distribution states rarely appeared in the human collected datasets. To this end, we present Bench2Drive-VL, an extension of Bench2Drive that brings closed-loop evaluation to VLM-based driving, which introduces: (1) DriveCommenter, a closed-loop generator that automatically generates diverse, behavior-grounded question-answer pairs for all driving situations in CARLA-including severe off-route and off-road deviations previously unassessable in simulation. (2) A unified protocol and interface that allows modern VLMs to be directly plugged into the Bench2Drive closed-loop environment to compare with traditional agents. (3) A flexible reasoning and control framework, supporting multi-format visual inputs and configurable graph-based chain-of-thought execution. (4) A complete development ecosystem. Together, these components form a comprehensive closed-loop benchmark for VLM4AD.",
-  "citation_count": 17,
+  "citation_count": 18,
   "concepts": [
    "Computer science",
    "Benchmark (surveying)",
@@ -11275,192 +11880,6 @@
    "Computer science",
    "Logarithm",
    "Feature learning"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7147279399",
-  "title": "Progressive prompt-guided cross-modal reasoning for referring image segmentation",
-  "authors": [
-   "Jiachen Li",
-   "Hongyun Wang",
-   "Jinyu Xu",
-   "Wenbo Jiang",
-   "Yanchun Ma",
-   "Yongjian Liu",
-   "Qing Xie",
-   "Bolong Zheng"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-08",
-  "doi": "10.1016/j.patcog.2026.115472",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115472",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Segmentation",
-   "Computer science",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7171678885",
-  "title": "Measuring and controlling cross-modal texture leakage in RGB-guided thermal super-resolution",
-  "authors": [
-   "Wei Wei"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-08",
-  "doi": "10.1016/j.patcog.2026.115505",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115505",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Offset (computer science)",
-   "Thermal",
-   "Leakage (economics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7247653645",
-  "title": "SSG-VPR: Learning global representations with spatial sequence correlation for robust Visual Place Recognition",
-  "authors": [
-   "Fuji Fu",
-   "Jinfu Yang",
-   "Jiaqi Ma",
-   "Marta Sokolowska"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-08",
-  "doi": "10.1016/j.patcog.2026.115489",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115489",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer science",
-   "Sequence (biology)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7248771338",
-  "title": "A Frequency-Inspired Diffusion Framework for Weakly Supervised Semantic Segmentation",
-  "authors": [
-   "Lina Xiong",
-   "Zihang Li",
-   "Hang Yao",
-   "Changqing Yin",
-   "Xiaoqiang Li"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-08",
-  "doi": "10.1016/j.patcog.2026.115449",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115449",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Segmentation"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7248775328",
-  "title": "Asymmetric SAI collaborative fusion light-field spatial-angular super-resolution based on EPI linear constraint",
-  "authors": [
-   "Yongchao Li",
-   "Guoyu Wang",
-   "Shao-Yu Liu",
-   "Peng Liu"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-08",
-  "doi": "10.1016/j.patcog.2026.115502",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115502",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Computer vision"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7248779927",
-  "title": "D-FLAMES2Graph: A dynamic federated graph framework for interpretable multivariate time series classification",
-  "authors": [
-   "Raneen Younis",
-   "Franca Rocco di Torrepadula",
-   "Zahra Ahmadi",
-   "Sergio Di Martino",
-   "Marco Fisichella"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-08",
-  "doi": "10.1016/j.patcog.2026.115441",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0031320326024040/pdf",
-  "url": "https://doi.org/10.1016/j.patcog.2026.115441",
-  "abstract": "Federated learning enables clients to train machine learning models collaboratively without sharing their private data. For time series applications, deep learning models are widely employed due to their strong classification performance. However, their opaque nature poses challenges for interpretability, which is essential in critical domains such as healthcare. To address this, prior work introduced a graph-based federated framework, FLAMES2Graph, designed to improve communication efficiency and model interpretability in a decentralized setting. FLAMES2Graph extracted input subsequences that highly activate neurons and constructed evolution graphs to capture temporal dependencies between them. These local temporal graphs were then shared with a central server to create a global evolution graph. Nevertheless, the framework was constrained by a static number of nodes in each client’s graph, limiting the knowledge exchanged during every communication round. In this paper, we propose D-FLAMES2Graph, an enhanced approach that allows dynamic node sharing among clients, thereby enriching their learning with deeper knowledge integration. Extensive experiments on several widely used multivariate benchmarks demonstrate that D-FLAMES2Graph outperforms several state-of-the-art federated methods, including its predecessor, while avoiding the direct sharing of raw time series and maintaining an interpretable graph-based representation.",
-  "citation_count": 0,
-  "concepts": [
-   "Interpretability",
-   "Computer science",
-   "Artificial intelligence"
   ],
   "source": "openalex",
   "topics": [
@@ -13733,7 +14152,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tip.2026.3757253",
   "abstract": "Thinking-with-images defines a paradigm which integrates visual information with language reasoning process towards interleaved multimodal chain-of-thought (iMCoT). Despite substantial progress, reinforcing iMCoT models is observed unreasonably inefficient, which is attributed to frequent multimodal interleaving during the reasoning procedure. In this study, we propose self-calling chain-of-thought (sCoT), an efficient paradigm that reformulates iMCoT as language-dominant CoTs to avoid frequent multimodal interleaving. Specifically, we first define a main agent to decompose a complex visual reasoning task to subtasks, and then invoke its virtual replicas, $i.e$ ., parameter-sharing subagents to solve the complex task in an agent self-calling fashion. sCoT mainly operates within the language space, so that it \"thinks less with images\" and thereby enjoys considerable inference efficiency. sCoT employs reinforcement learning to enhance reasoning behavior and model optimization, with empowered training effectiveness. Experiments on HR-Bench 4K show that sCoT reduces GPU training hours by up to ~75% and inference time by ~45%, while improves reasoning performance 1.9% compared to the baseline approach.",
-  "citation_count": 6,
+  "citation_count": 7,
   "concepts": [
    "Computer science",
    "Task (project management)",
@@ -14702,104 +15121,6 @@
   "source": "openalex",
   "topics": [
    "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242183354",
-  "title": "Self-Supervised Trusted Dual Information Bottleneck for Multi-Modal Clustering",
-  "authors": [
-   "Sijia Li",
-   "Yangdong Ye",
-   "Guoliang Zou",
-   "Tianyi Zhang",
-   "Shizhe Hu"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": "10.1109/tip.2026.3757242",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3757242",
-  "abstract": "Multi-Modal Clustering (MMC) aims to leverage complementary information across multiple modalities to automatically partition samples into semantically meaningful clusters. However, existing Information Bottleneck (IB)-based approaches still face several critical challenges. Specifically, they often suffer from unreliable sample-level diversity modeling, uncontrolled noise contamination during modality encoding, and modality imbalance with representation degradation during fusion, thereby weakening the discriminative capability of latent representations and ultimately degrading clustering performance. To address these challenges, we propose a Self-supervised Trusted Dual Information Bottleneck (STDIB) framework. STDIB integrates Dempster-Shafer (DS) theory to explicitly model sample-level reliability and simultaneously derives a fused uncertainty measure and a self-supervised trusted signal based on fused evidence. Specifically, the fused uncertainty is employed to adaptively regulate the degree of compression for each sample, thereby flexibly mitigating cross-modal noise interference. At the same time, the self-supervised trusted signal guides predicted clustering distribution alignment, enhancing the consistency and stability of multi-modal representations. Furthermore, STDIB introduces a trusted dual information bottleneck mechanism that operates on modality-specific representation compression and multi-modal consistency constraint, respectively, effectively alleviating modality noise contamination and modality imbalance, and yielding more compact and stable latent representations. Extensive experiments on multi-modal datasets demonstrate that STDIB significantly outperforms state-of-the-art methods, including both traditional and deep approaches, validating its effectiveness and superiority. The source code will be available at the Github homepage https://github.com/ShizheHu.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Cluster analysis",
-   "Bottleneck"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242274110",
-  "title": "SAMatch: Prompt-Centric Semi-Supervised Medical Image Segmentation",
-  "authors": [
-   "Jie Xu",
-   "Qiushi Yang",
-   "Junhu Fu",
-   "Jiawei Gao",
-   "Wutong Li",
-   "Zeju Li",
-   "Yi Guo",
-   "Yuanyuan Wang"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": "10.1109/tip.2026.3757245",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3757245",
-  "abstract": "The Segment Anything Model (SAM) represents a milestone in image segmentation by introducing a prompt-driven architecture, yet adapting it to medical imaging in a label-efficient manner remains challenging. Although semi-supervised learning (SSL) is a promising path forward, current SAM-based SSL methods frequently maintain an image-centric view, neglecting the model's prompt-based nature. Consequently, they fail to align with SAM's core architecture, leaving its powerful prompt-driven mechanism untapped in the SSL setting. We argue that bridging this gap requires addressing three critical problems centered on SAM's prompts: how to generate, augment, and regularize them effectively. Our proposed solution, SAMatch, is a prompt-centric framework that tackles the three identified problems through specialized modules: 1) Context-Aware Learnable Prompt (CALP) for automated prompt generation using context-aware embeddings; 2) Uncertainty-Guided Prompt Synthesis (UGPS) for prompt augmentation guided by segmentation uncertainty; and 3) Prompt Consistency Learning (PCL) for prompt regularization via consistency learning against prompt variations. Extensive evaluations on 8 public datasets (5 seen and 3 unseen) demonstrate that SAMatch outperforms existing methods, setting a new state-of-the-art for semi-supervised SAM adaptation without any added complexity. The code is available at https://github.com/fdu-farm/SAMatch.",
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Computer vision",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242329739",
-  "title": "Coarse-to-Fine Multimodal Image Registration Flow Network Based on Knowledge Distillation",
-  "authors": [
-   "Meng Yang",
-   "Jun Chen",
-   "Fan Fan",
-   "Jiayi Ma"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": "10.1109/tip.2026.3757254",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3757254",
-  "abstract": "Multimodal image registration is the spatial alignment of two images from different modalities to obtain richer information. However, multimodal images from different sensors, imaging viewpoints, or times exhibit complex modality differences, global transformations, and local deformations, making multimodal image registration highly challenging. Due to the lack of large-scale annotated multimodal datasets, existing registration methods are often scenario-specific and generalize poorly, and struggle to handle images with global transformations and local non-rigid deformations. To address these problems, we propose MIR-Flow, a coarse-to-fine multimodal image registration flow network based on knowledge distillation. MIR-Flow constructs a knowledge distillation framework comprising a teacher model and a student model. The teacher model leverages homography and optical flow models pretrained on unimodal images to generate pseudo ground-truth flow fields, supervising the student model without needing annotated multimodal data. The student model consists of cross-modal content feature extractor, coarse registration flow model, and fine registration flow model. The extractor uses bidirectional cross-attention to adaptively capture registration-relevant content features. The two flow models jointly optimize the registration by handling global and local deformations in a coarse-to-fine manner. To address the lack of multimodal training data, we propose an image composite augmentation strategy that applies pixel-level and spatial-level transformations to unimodal images, generating diverse pseudo-multimodal image pairs. This strategy significantly enhances the model's generalization. Extensive experiments demonstrate that MIR-Flow outperforms state-of-the-art methods across multiple multimodal datasets, achieving high-precision registration under complex modality differences and deformations.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Image registration",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "多模态"
   ],
   "is_own": false
  },
@@ -15795,25 +16116,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7250727930",
-  "title": "Editorial Board",
-  "authors": [],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.jag.2026.105731",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226006473/pdf",
-  "url": "https://doi.org/10.1016/j.jag.2026.105731",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
   "id": "openalex:W7242008695",
   "title": "A global comparison of multisensor satellite precipitable water vapor products derived from visible, near-infrared, thermal-infrared, and microwave observations",
   "authors": [
@@ -16164,7 +16466,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1007/s11263-026-03115-4",
   "abstract": "In dynamic real-world environments, machine learning systems must adapt continuously as new data arrives while reliably detecting novel, previously unseen inputs, e.g., samples from a new class. Continual learning (CL) and out-of-distribution (OOD) detection address these challenges separately, yet their integration is inherently challenging: CL mechanisms designed to preserve past knowledge can significantly alter the representations employed by the OOD detectors. While various surveys and benchmarks have examined these domains independently, how these methods should be adapted to work together has not been systematized yet, and it is unclear which combinations yield promising results. These literature shortcomings hinder the progress in addressing these challenges jointly. In this work, we present a comprehensive and unified taxonomy of existing methods across the CL and OOD domains, highlighting how out-of-distribution techniques should be adapted for integration into continual learning pipelines. Furthermore, we introduce a benchmark to systematically evaluate the performance of state-of-the-art OOD methods within varying continual learning settings. Our results highlight which combinations of methods are most promising, offering actionable insights for advancing robust, adaptable AI systems, along with guidelines for practitioners.",
-  "citation_count": 2,
+  "citation_count": 3,
   "concepts": [
    "Computer science",
    "Benchmarking",
@@ -16392,67 +16694,6 @@
    "计算机视觉",
    "三维与几何"
   ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7241602265",
-  "title": "TL-DETR: Tunnel leakage detection via magnitude-rectified linear attention and structured compression and distribution alignment distillation",
-  "authors": [
-   "Peng Sun",
-   "Haili Sun",
-   "Hui Li",
-   "Yuhang Dong",
-   "Zhong Ruofei",
-   "Bojun Li",
-   "Mingquan Wang"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": "10.1016/j.isprsjprs.2026.11.018",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.018",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Leakage (economics)",
-   "Compression (physics)",
-   "Distribution (mathematics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7241617332",
-  "title": "Improved altimetry sea-level grids for monitoring Caspian Sea level variability with a regional inverse barometer correction",
-  "authors": [
-   "Jiajia Yuan",
-   "Jianli Chen",
-   "Dongju Peng",
-   "Yufeng Nie"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": "10.1016/j.jag.2026.105706",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105706",
-  "abstract": "Existing water-level products for the Caspian Sea provide basin-mean time series but cannot resolve spatial variability, whereas global gridded sea-level anomaly (SLA) products may have limited regional applicability over this enclosed basin. This study develops a 0.125° × 0.125° monthly gridded SLA product for the Caspian Sea during 1993–2025 using multi-mission satellite altimetry, providing a spatially resolved dataset for monitoring Caspian Sea level (CSL) variability. The effects of sea state bias (SSB), ocean tide and internal tide corrections (TIDE), dynamic atmospheric correction (DAC), and the inverse barometer (IB) component in DAC are also evaluated. Comparisons with the mean of three reference records from the DAHITI, G-REALM, and Hydroweb show that SSB and TIDE have minor effects on CSL estimates. In contrast, the standard DAC weakens seasonal variability because its IB component uses global ocean mean sea surface pressure as the reference pressure. Recalculating the IB correction using Caspian Sea regional mean pressure restores the annual amplitude from 8.45 to 15.36 cm and reduces the root-mean-square difference from 7.49 to 3.23 cm. This demonstrates that an IB correction based on regional mean pressure is critical for reliable monthly gridded SLA estimation over the Caspian Sea. The resulting SLA record reveals a transition from early rise and short-term recovery to persistent rapid decline after 2006, together with a basin-mean negative trend of − 6.73 cm/yr during 1993–2025. The decline is weakest in the northern basin and stronger in the central and southern basins.",
-  "citation_count": 0,
-  "concepts": [
-   "Barometer",
-   "Sea level",
-   "Climatology"
-  ],
-  "source": "openalex",
-  "topics": [],
   "is_own": false
  },
  {
@@ -17497,38 +17738,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7239362502",
-  "title": "Open-Vocabulary Handwritten Chinese Text Spotting",
-  "authors": [
-   "Zhijie Li",
-   "J. Y. Zhang",
-   "Dawei Yan",
-   "Xing Zhang",
-   "Marcin Woźniak",
-   "Wei Dong"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-24",
-  "doi": "10.1109/tip.2026.3755615",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3755615",
-  "abstract": "Character-oriented text spotting methods have shown excellent performance in Latin scripts. However, when applied to structurally complex ideographs like Chinese, such methods encounter a large-scale classification problem, which deteriorates their performance. As a result, recent studies have explored stroke-oriented representations for recognizing ideographic text in an open-vocabulary setting. In this work, we propose Handwritten Chinese Text Spotting (HCTS), an end-to-end stroke-oriented framework for open-vocabulary handwritten Chinese text spotting. The method is designed to recognize unseen Chinese characters by modeling them as compositional stroke sequences within an end-to-end framework. HCTS consists of three main components: (1) an encoder for extracting image representations that capture Chinese character structures, (2) a detection module for localizing ideographic text regions in images, and (3) a recognition module for predicting stroke sequences and matching them to Chinese characters. Experimental results demonstrate that our model outperforms previous methods in handwritten Chinese text spotting and shows strong open-vocabulary recognition capability.",
-  "citation_count": 0,
-  "concepts": [
-   "Spotting",
-   "Computer science",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7142689370",
   "title": "Monte Carlo biphasic estimation of fire properties (McBEF): Part II, night-time VIIRS implementation",
   "authors": [
@@ -18328,35 +18537,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7235656228",
-  "title": "Fast and Compressed ADA-UNet: Refractive-Index Reconstruction With Latent-Domain Low-Rank Compression",
-  "authors": [
-   "Po-Jui Chiang",
-   "Yu‐Da Lin",
-   "Cheng‐Hong Yang"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-17",
-  "doi": "10.1109/tip.2026.3752834",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3752834",
-  "abstract": "Optical diffraction tomography (ODT) provides label-free three-dimensional refractive-index (RI) maps, but conventional reconstructions are highly sensitive to speckle noise and severely under-sampled illumination angles. We propose ADA-UNet, a compact two-stage framework in which (i) a modality-specific autoencoder learns a compact representation of stitched diffraction inputs, and (ii) a latent-domain ResUNet maps these interferometric latent codes to RI latent codes for non-iterative reconstruction. For compactness, the interferometry-to-RI mapping is expressed in Dirac form, but the network itself is implemented entirely with standard convolutional operators on GPU hardware. To reduce computational cost without changing the reconstruction objective, low-rank factorization is applied specifically to the ADA-aligned latent mapper. The resulting compressed model, ADA-UNetc, reduces the parameter count from 12.5 M to 6.0 M (a 52% reduction) while maintaining nearly unchanged reconstruction quality, with $\\overline {\\text {SSIM}}$ changing from 0.943 to 0.940 and NRMSE from 0.051 to 0.052. Across all evaluated ODT, cross-modal image-synthesis, and adaptation baselines, the proposed model achieves the best overall fidelity and a measured per-volume inference time of 187 s, compared with 221-840 s for the baselines. Experiments on synthetic and real 2-D/3-D data further demonstrate robustness under evaluation-time noise perturbations and sparse-angle acquisition, highlighting the potential of ADA-UNet for efficient and reliable quantitative phase imaging.",
-  "citation_count": 0,
-  "concepts": [
-   "Compression (physics)",
-   "Computer science",
-   "Data compression"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7233971959",
   "title": "Toward a global snow water equivalent observing strategy",
   "authors": [
@@ -18528,71 +18708,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7226498008",
-  "title": "Application of Mobile-DOAS observations for analyzing sub-pixel variability and comparing TROPOMI-derived NO x emissions over the Yeosu-Gwangyang industrial complex",
-  "authors": [
-   "Kangho Bae",
-   "Kezia Lange",
-   "Hyeon-Kook Kim",
-   "Andreas Richter",
-   "Jaeho Choi",
-   "Chang‐Keun Song"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-14",
-  "doi": "10.1080/15481603.2026.2762579",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2762579?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2762579",
-  "abstract": "This study investigates sub-pixel spatial variability in TROPOMI NO2 observations and its impact on the consistency between TROPOMI and Mobile-DOAS observations for the Yeosu-Gwangyang industrial complex in South Korea. Furthermore, NOx emissions are estimated using both datasets and compared with a bottom-up emission inventory. The comparison of co-located TROPOMI and Mobile-DOAS observations shows good correlation (r = 0.86), with TROPOMI data exhibiting a slight underestimation relative to the Mobile-DOAS observations (-8.5%). The underestimation was more pronounced when Mobile-DOAS observations had limited spatial coverage within the satellite pixel and was reduced when the spatial coverage increased, indicating the importance of spatial representativeness of ground-based measurements. The analysis of TROPOMI NO2 columns with the Exponentially Modified Gaussian (EMG) emission analysis reveals a decreasing trend in NOx emissions from 2021 to 2025 (-29%), along with pronounced seasonal variability. In comparison, Mobile-DOAS-derived emissions show substantial variability across individual measurement rounds and no clear seasonal pattern. A comparison of TROPOMI and Mobile-DOAS emission estimates with bottom-up emission inventory data indicates reasonable comparability, although differences vary across the observation periods. The weekend-to-weekday emission ratios range from 0.80 to 0.90, indicating a weak weekend effect consistent with the industrial characteristics of the region. Overall, this study highlights that (1) sub-pixel variability affects the consistency between satellite and ground-based observations and should be explicitly accounted for in satellite validation studies, and (2) satellite, Mobile-DOAS, and bottom-up estimates provide complementary information for quantifying NOx emissions over industrial regions.",
-  "citation_count": 0,
-  "concepts": [
-   "Environmental science",
-   "Remote sensing",
-   "Meteorology"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7229846154",
-  "title": "Coarse-to-fine physics-guided reconstruction of gridded sea level anomalies from HY-2B/C/D altimetry",
-  "authors": [
-   "Wenkai Li",
-   "Yongjun Jia",
-   "Zongtao Han",
-   "Wenwen He",
-   "Yichu Xu",
-   "Shilin Tang"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-14",
-  "doi": "10.1080/15481603.2026.2758561",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2758561?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2758561",
-  "abstract": "The capability of the Chinese HY-2B/C/D altimeter constellation for gridded sea level anomaly (SLA) reconstruction using only HY-2 observations remains insufficiently evaluated. This study presents a physics-guided framework designed for near-real-time (NRT) SLA reconstruction in the Northwest Pacific and retrospectively evaluates it using 2022−2025 HY-2B/C/D observations. The framework combines an OI-derived coarse background with deep-learning refinement, with target-period reconstruction driven solely by HY-2B/C/D along-track data. Validation against an identical set of 1255 independent tide-gauge observations yields mean RMSE of 0.051 m and a mean correlation coefficient (r) of 0.83 over 12 tide-gauge stations. Inter-product comparisons during 2022−2025 show closer agreement with the DUACS DT and NRT products than with NSOAS, although differences in SLA reference conventions and geophysical correction standards among the products should be considered when interpreting regional discrepancies. Scale-dependent evaluation using SARAL/AltiKa along-track observations indicates a mean effective spatial resolution of approximately 300 km. Dynamical consistency is further assessed against surface-drifter observations using geostrophic velocity anomaly magnitude, yielding mean RMSE of 0.181 m s−1 and r of 0.54. These results demonstrate that spatially coherent and dynamically plausible daily SLA fields can be reconstructed with HY-2B/C/D as the sole altimetric observations during the target period, supporting the potential of the proposed framework for NRT SLA reconstruction under sparse observational constraints.",
-  "citation_count": 0,
-  "concepts": [
-   "Altimeter",
-   "Anomaly (physics)",
-   "Sea level"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7131862959",
   "title": "WARM-CAT: Warm-Started Test-Time Comprehensive Knowledge Accumulation for Compositional Zero-Shot Learning",
   "authors": [
@@ -18680,68 +18795,6 @@
   "source": "openalex",
   "topics": [
    "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7226024716",
-  "title": "Hyperspectral remote sensing of cover crop traits for decision support in precision nitrogen management",
-  "authors": [
-   "Jyoti S. Jennewein",
-   "Wells Dean Hively",
-   "Brian T. Lamb",
-   "S. Chris Reberg-Horton",
-   "Steven Brian Mirsky"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-13",
-  "doi": "10.1016/j.rse.2026.115759",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115759",
-  "abstract": "Spaceborne hyperspectral sensors offer opportunities to quantify crop traits and inform variable rate nitrogen management, yet their operational use remains limited. We evaluated PRISMA and EMIT imagery across four winter cover crop seasons in Maryland, U.S., to predict traits required by the open source Cover Crop Nitrogen Calculator (CC-NCALC) decision support tool. Traits included aboveground biomass, nitrogen concentration (N%), non-structural carbohydrates (NSC%), holocellulose (HCL%), and lignin (LIG%). Using these traits as inputs, the CC-NCALC estimates nitrogen credits from cover crops based on decomposition dynamics informed by trait data, soil, and weather conditions. Nitrogen credits are the estimated amount of plant available nitrogen that a cover crop contributes to the subsequently planted cash crop. Trait models were developed using partial least squares regression with several cross validation strategies. Biomass ( R 2 = 0.70–0.87; RMSE = 661–951 kg ha −1 ), NSC% ( R 2 = 0.69–0.72; RMSE = 4.53–7.63%), and HCL% ( R 2 = 0.65–0.70; RMSE = 5.04–7.50%) predictions were strong. But HCL% and NSC% predictions degraded under cross-scene and cross-species validation ( R 2 = 0.47–0.54; RMSE = 6.06–9.18%). N% ( R 2 = 0.15–0.79; RMSE = 0.46–0.74%) and LIG% ( R 2 = 0.02–0.35; RMSE = 1.22–1.83%) predictions were more variable; predictions using EMIT were more accurate than predictions using PRISMA, but both approaches demonstrated the need for further increases in accuracies of retrieval approaches for these two traits. Spring trait maps from April 2024 were ingested into the CC-NCALC to estimate nitrogen credits, which ranged from −14.58 to 45.65 kg N ha −1 , with higher values associated with greater legume biomass. Inter-scene comparisons demonstrate EMIT's increased spectral fidelity and trait prediction accuracy compared to PRISMA. Results demonstrate that integrating spaceborne hyperspectral imagery with decision support systems can generate site-specific nitrogen credit maps, advancing hyperspectral remote sensing toward operational nutrient management. Future missions will be critical to help scale these approaches for routine on-farm use.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Hyperspectral imaging",
-   "Environmental science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7226026469",
-  "title": "Spatiotemporal variability in seasonal and interannual InSAR-derived excess ground ice content retrievals using Sentinel-1",
-  "authors": [
-   "Alexander L. Nguyen",
-   "Tyler M. Meng",
-   "Roger Michaelides"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-13",
-  "doi": "10.1016/j.rse.2026.115788",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0034425726005584/pdf",
-  "url": "https://doi.org/10.1016/j.rse.2026.115788",
-  "abstract": "The melting of excess ground ice in ice-rich permafrost regions causes elevated ground subsidence through soil thaw consolidation at landscape scales. The increased subsidence due to melting of excess ice is unaccounted for in current InSAR-based retrievals of season thaw depth, or active layer thickness (ALT); this omission may lead to overapproximated ALT estimates compared to in situ. We processed Sentinel-1 interferometric data spanning 2018–2023 over the Drew Point and Teshekpuk Lake region. Using a novel degree-day of thaw regression on InSAR displacement time series, we estimated total seasonal subsidence and found elevated subsidence during warmer years which we attribute to the melting of excess ice. Integrating these seasonal subsidence estimates into the remotely sensed active layer thickness (ReSALT) algorithm yielded consistently overapproximated ALT estimates. In conjunction with independent estimates of ALT, we exploited this positive bias in ReSALT to estimate excess ice within the active layer. We found agreement between InSAR estimates of excess ice and in situ measurements within uncertainty for warmer years. We observed a positive spatial correlation between seasonal subsidence and excess ice in the active layer with proximity to surface hydrological features. Furthermore, we observed that InSAR-derived subsidence decreases with older drained lakes, and InSAR-derived excess ice decreases with increasingly degraded ice wedge polygon type. We discovered that thaw season intensity has a first order effect on the temporal variability of seasonal subsidence and excess ice content, and the success of our method is contingent upon warm thaw seasons.",
-  "citation_count": 0,
-  "concepts": [
-   "Environmental science",
-   "Remote sensing",
-   "Atmospheric sciences"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
   ],
   "is_own": false
  },
@@ -19174,7 +19227,7 @@
    "Minghao Huang",
    "Yuang Cui",
    "Beibei Wang",
-   "Lingqi Yan"
+   "Ling‐Qi Yan"
   ],
   "venue": "ACM Transactions on Graphics",
   "venue_short": "TOG",
@@ -19250,7 +19303,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1145/3842547",
   "abstract": "Parametric boundary representation models (B-Reps) are the de facto standard in CAD, graphics, and robotics, yet converting them into valid meshes remains fragile. The difficulty originates from the unavoidable approximation of high-order surface and curve intersections to low-order primitives: the resulting geometric realization often fails to respect the exact topology encoded in the B-Rep, producing meshes with incorrect or missing adjacencies. Existing meshing pipelines address these inconsistencies through heuristic feature-merging and repair strategies that offer no topological guarantees and frequently fail on complex models. We propose a fundamentally different approach: the B-Rep topology is treated as an invariant of the meshing process. Our algorithm enforces the exact B-Rep topology while exposing two user-defined parameters: a geometric tolerance that controls the deviation of the mesh from the underlying parametric surfaces, and a target edge length that controls the density (and element quality) of the final mesh. Consequently, for any admissible setting of these parameters, the output mesh is topologically correct; only its geometric fidelity and element quality vary with the parameters. This decoupling eliminates the need for post-hoc repairs and yields robust meshes even when the underlying geometry is inconsistent or highly approximated. We evaluate our method on thousands of real-world CAD models from the ABC and Fusion 360 repositories, including instances that fail with standard meshing tools. The results demonstrate that topological guarantees at the algorithmic level enable reliable mesh generation suitable for downstream applications.",
-  "citation_count": 0,
+  "citation_count": 1,
   "concepts": [
    "Polygon mesh",
    "Topology (electrical circuits)",
@@ -19386,7 +19439,7 @@
    "Siyuan Luo",
    "Ziqiu Zeng",
    "Fan Shi",
-   "Peter Chien-Chih Chen",
+   "Peter Yichen Chen",
    "Tiantian Liu",
    "Yu-Lun Liu",
    "Bing‐Yu Chen"
@@ -19946,7 +19999,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1007/s11263-026-03114-5",
   "abstract": null,
-  "citation_count": 6,
+  "citation_count": 7,
   "concepts": [
    "Closed captioning",
    "Computer science",
@@ -20082,36 +20135,6 @@
   "source": "openalex",
   "topics": [
    "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7172305855",
-  "title": "Dual Retrieval Queries Fine-Tuning for Composed Image Retrieval",
-  "authors": [
-   "Wenyue Tang",
-   "Jianze Wei",
-   "Xingyu Gao"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-08-03",
-  "doi": "10.1109/tip.2025.3597043",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2025.3597043",
-  "abstract": "Composed Image Retrieval (CIR) is a popular multi-modal retrieval task that aims to retrieve a target image based on a query composed of a reference image and modification text. The challenge lies in how to effectively retrieve a target image that preserves the visual content of the reference image while incorporating the changes described by the modification text. Existing CIR methods primarily employ a fusion-based strategy or a textual-inversion strategy during training. Although these methods have achieved promising results, they are limited in fully leveraging multi-modal information. This results in modality redundancy, where the retrieval process is dominated by one modality while ignoring the other. To address this issue, we propose an asymmetric fusion mechanism to generate dual retrieval queries of different granularity, enabling the model to fully use multi-modal information. Specifically, we propose a novel method termed Dual Retrieval Queries Fine-Tuning for Composed Image Retrieval (DRQ-CIR), which consists of two key components: 1) a Bilateral Multi-Modal Fusion (BMMF) module based on pre-trained VLMs, which combines the reference image and modification text to generate an enriched retrieval query; and 2) a Dual Retrieval Queries Fine-Tuning (DRQ-FT) module, which employs latent prompts to generate an enhanced retrieval query. Dual retrieval queries are used for contrastive learning with the target image to fine-tune the model and improve retrieval performance. Additionally, we introduce a bi-directional training paradigm to ensure retrieval consistency and further exploit the triplets. Extensive experiments validate the effectiveness of our proposed method on four established benchmark datasets. (Code will be available at: https://github.com/Crystal-twy998/DRQ-CIR).",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Image retrieval",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
   ],
   "is_own": false
  },

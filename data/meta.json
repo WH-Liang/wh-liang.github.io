@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-19 01:31:33",
+ "last_updated": "2026-12-20 01:18:30",
  "dblp_blocked": true,
  "counts": {
   "total_papers": 630,
@@ -7,19 +7,19 @@
   "journals": 440,
   "conferences": 0,
   "preprints": 190,
-  "total_citations": 623
+  "total_citations": 637
  },
  "venues": {
   "RSE": 40,
-  "JAG": 40,
   "ISPRS JPRS": 40,
-  "arXiv": 190,
+  "JAG": 40,
   "GISci. Remote Sens.": 40,
+  "TIP": 40,
+  "Pattern Recogn.": 40,
+  "arXiv": 190,
   "TPAMI": 40,
   "IJCV": 40,
   "TOG": 40,
-  "TIP": 40,
-  "Pattern Recogn.": 40,
   "GRSL": 40,
   "TGRS": 40
  },
