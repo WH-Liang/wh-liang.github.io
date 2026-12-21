@@ -1,5 +1,200 @@
 [
  {
+  "id": "openalex:W7253001276",
+  "title": "A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change",
+  "authors": [
+   "Laifu Zhang",
+   "Sensen Wu",
+   "Peng Fu",
+   "Haiping Xia",
+   "Yiming Yan",
+   "Fei Xu",
+   "Haoyu Jing",
+   "Jinling Quan",
+   "Huanfeng Shen",
+   "Bo Huang",
+   "Zhenhong Du"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.rse.2026.115831",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115831",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Mean squared error",
+   "Remote sensing",
+   "Downscaling"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253012928",
+  "title": "LWT-STF: A wavelet-transformer-based spatiotemporal fusion model with object-level spatial regularization for remote sensing images",
+  "authors": [
+   "Kedi Fang",
+   "Yubing Wang",
+   "Min Wang",
+   "Huaqi Gu",
+   "Yuan Zhang",
+   "Hai Liu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.isprsjprs.2026.12.031",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.031",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Smoothing",
+   "Remote sensing",
+   "Image fusion"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253042855",
+  "title": "A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection",
+  "authors": [
+   "Mengjun Miao",
+   "Heming Huang"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.isprsjprs.2026.12.016",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.016",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Change detection",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253009376",
+  "title": "Characterization of urban trees with deep learning Techniques in Pabna Municipality of Bangladesh",
+  "authors": [
+   "Md. Sabbir Islam",
+   "Md Rahedul Islam"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.jag.2026.105736",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105736",
+  "abstract": "City-wide canopy mapping from satellite imagery is limited by the mismatch between crown and pixel size. In fragmented canopy a crown fills only part of a coarse pixel and this causes systematic over- or under-estimation. This study develops and tests a cross-resolution transfer workflow in which deep learning segmentation of 2.6 cm UAV imagery creates the training reference for 3 m satellite models. A small UAV survey therefore replaces the ground-based tree inventory as the training reference. The workflow was tested in the built-up core of Pabna Municipality (1,081.33 ha in 15 wards) which is an unplanned and data-scarce secondary city in Bangladesh. Four architectures (U-Net, DeepLabV3+, Mask2Former and SegFormer) were compared with and without an excess-green band. SegFormer reached an F1-score of 0.878 in the independent field test (0.944 with the original random split) and the added band gave no measurable gain. On PlanetScope SuperDove imagery the best UAV-trained model was a sub-pixel model (F1-score 0.488 at 1 m). Indicative bias-corrected canopy cover was 17.3% to 24.3% (187 to 263 ha). Allometric models with UAV crown height and diameter gave 21.6 to 50.9 Mg of above-ground biomass per hectare of canopy. The indicative study-area total was 5,160 to 12,720 Mg of biomass and 2,420 to 5,980 Mg of carbon. Canopy cover varied 2.6-fold across wards from 10.6% to 27.2%. The UAV stage transfers well between the three fields with only 33.4 ha of survey but city-wide mapping needs sub-metre imagery or more UAV fields.",
+  "citation_count": 0,
+  "concepts": [
+   "Canopy",
+   "Crown (dentistry)",
+   "Remote sensing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253032477",
+  "title": "Corrigendum to “From points to moments: A point-guided detection transformer for Video Moment Retrieval” [Pattern Recognition 183 (2027) 115163]",
+  "authors": [
+   "Yuzhe Li",
+   "Wenwen Yu",
+   "Yingying Zhu"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.patcog.2026.115556",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115556",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Transformer",
+   "Moment (physics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253042155",
+  "title": "MultiConSeg: Multi-level constraint learning for weakly supervised thyroid nodule segmentation",
+  "authors": [
+   "Jianning Chi",
+   "Zelan Li",
+   "Geng Lin",
+   "Mingyang Sun",
+   "Ying Huang",
+   "Tong Jia"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.patcog.2026.115559",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115559",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Segmentation",
+   "Artificial intelligence",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7252708291",
   "title": "Cross-scale YOLO for detecting sinkhole-related deformation in wrapped InSAR interferograms along the Dead Sea",
   "authors": [
@@ -74,201 +269,6 @@
    "遥感",
    "计算机视觉",
    "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252886697",
-  "title": "Detecting canopy and sub-canopy snow in forests with satellite LiDAR: benchmarking against high-resolution optical algorithms",
-  "authors": [
-   "Thomas Laraia",
-   "S. Hancock",
-   "Richard L. H. Essery",
-   "Amy Neuenschwander",
-   "Andrew N Ross"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-18",
-  "doi": "10.1016/j.rse.2026.115835",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115835",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Satellite",
-   "Benchmarking"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252838737",
-  "title": "Retrieval of total photosynthetic area index of oilseed rape by coupling the microwave scattering mechanism of vertically stratified canopy with machine learning",
-  "authors": [
-   "Rongkun Zhao",
-   "Shangrong Wu",
-   "Xuexiao Wu",
-   "Yongli Guo",
-   "Qinghua Xie",
-   "Hongtao Shi",
-   "Jin Chen",
-   "Peng Yang",
-   "Huajun Tang"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-18",
-  "doi": "10.1016/j.isprsjprs.2026.12.010",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.010",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Canopy",
-   "Leaf area index",
-   "Coupling (piping)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7114925652",
-  "title": "Context-aware visual prompting: Automating geospatial web dashboards using large language models for decision support",
-  "authors": [
-   "Jose Tupayachi",
-   "Haowen Xu",
-   "Xiao-Ying Yu"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-18",
-  "doi": "10.1016/j.jag.2026.105721",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105721",
-  "abstract": "Building web-based geospatial dashboards for environmental risk analysis and decision support requires a rare mix of software engineering, UI design, and geospatial data expertise that most domain scientists lack. We present a generative AI framework that produces fully deployable, multi-page React dashboards directly from user-provided SVG wireframes and CSV data sources without manual coding. At its core, Context-Aware Visual Prompting (CAVP) extracts layout semantics and relationships from annotated wireframes and grounds them in a domain ontology of geospatial UI patterns, data-binding conventions, and best practices. A multi-agent repair loop uses build output and a runtime review pass to automatically detect and correct errors. We evaluate the framework in two phases using distinct datasets. Initial experiments evaluate three open-weight LLMs under zero-, one-, and few-shot prompting. The scaled-up evaluation uses Qwen3.8-27B to generate three-page applications across data-source, spatial-analysis, and complexity settings. Few-shot, ontology-grounded prompting improves geovisualization performance. Across 168 scenarios and 840 runs, repair achieves 99.9% build success and 83.8% full rendering. Pass@5 reveals 32.7%, compared with 14.3% for Pass@1 after repair (13.3% before repair). A deployed prototype SMARTGISCAVP demonstrates the approach.",
-  "citation_count": 2,
-  "concepts": [
-   "Computer science",
-   "Geospatial analysis",
-   "Workflow"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7161957860",
-  "title": "Multimodal information fusion for flood disaster monitoring using Bayesian occupancy grids and Kalman filtering",
-  "authors": [
-   "Abdalraheem A. Ijjeh",
-   "José Ramiro Martínez‐de Dios",
-   "Aníbal Ollero Baturone"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-18",
-  "doi": "10.1016/j.jag.2026.105727",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105727",
-  "abstract": "Timely flood response requires combining complementary but widely heterogeneous Earth Observation (EO) data that strongly differ in spatial support, temporal availability, and uncertainty. We present an event-driven multimodal fusion framework that integrates satellite flood data, Unmanned Aerial Vehicle (UAV) imagery, geosocial media analytics, and hydrodynamic predictions to provide accurate updated estimates of the flood state. It provides two outputs: a Flood Probability Map (FPM) that reflects the current flood status, implemented as a Bayesian occupancy grid updated asynchronously as new data arrive; and an Object Presence Map (OPM) that tracks persons and vehicles using Kalman filtering. The FPM fuses satellite observations and broad-scale hydrodynamic predictions with UAV-derived flood and geosocial measurements to produce a consistent probabilistic flood-extent estimate. The OPM produces smooth, temporally coherent trajectories that remain consistent with the map resolution under intermittent UAV-based detections. The framework is demonstrated on the July 2021 Ahr Valley flood in Germany using UAV and satellite EO data complemented with hydrodynamic predictions and geosocial data. The framework supports continuous event-driven situational awareness, enabling joint reasoning about inundation, exposure, and accessibility during flood response. It operates efficiently online, transforms all inputs into a common probabilistic representation, and accommodates different spatial and temporal resolutions, supporting extensibility to additional sources.",
-  "citation_count": 0,
-  "concepts": [
-   "Flood myth",
-   "Probabilistic logic",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7213352540",
-  "title": "A novel square-expansion labeling method for arctic sea fog detection from satellite imagery",
-  "authors": [
-   "Ruyun Niu",
-   "Jörg Bendix",
-   "Yuqin Fu",
-   "Xiaoyu Wang",
-   "Ge Liu",
-   "Yi Li"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-18",
-  "doi": "10.1016/j.jag.2026.105738",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105738",
-  "abstract": "Sea fog significantly reduces visibility and poses serious risks to maritime activities in the Arctic Ocean. Convolutional neural networks, such as fully convolutional networks (FCN), are widely used for sea fog detection due to their ability to capture textural features from satellite imagery. However, their practical performance remains constrained by the lack of objective and efficient labeling strategies capable of producing region-level labels that encode the spatial continuity of fog patches. We propose a square expansion labeling method designed for convolution-based architectures, which exploits the spatial homogeneity of sea fog to transform one-dimensional CALIPSO observations into two-dimensional labels. Using this method, we develop a comprehensive dataset (2010–2018), where labels are derived from Cloud–Aerosol Lidar and Infrared Pathfinder Satellite Observations (CALIPSO) classification data, and corresponding multispectral inputs are obtained from Moderate Resolution Imaging Spectroradiometer (MODIS) imagery. Based on these objectively generated labels, the FCN-based model achieves a Probability of Detection (POD) of 0.935 and a Critical Success Index (CSI) of 0.801 on the test set, thereby demonstrating the feasibility and effectiveness of the proposed labeling strategy for convolutional neural network–based Arctic sea fog detection.",
-  "citation_count": 0,
-  "concepts": [
-   "Convolutional neural network",
-   "Remote sensing",
-   "Visibility"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252679283",
-  "title": "A real-time GNSS-IR framework for coastal sea level retrieval using streaming observations",
-  "authors": [
-   "Xintai Yuan",
-   "Shengping He",
-   "Andreas Brack",
-   "Benjamin Männel",
-   "Kristine M. Larson",
-   "Zohreh Adavi",
-   "Jens Wickert"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-18",
-  "doi": "10.1016/j.jag.2026.105739",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226006552/pdf",
-  "url": "https://doi.org/10.1016/j.jag.2026.105739",
-  "abstract": "Continuous, reliable, and accurate sea level retrieval from Global Navigation Satellite System interferometric reflectometry (GNSS-IR) is essential for real-time coastal monitoring. Current GNSS-IR workflows use sliding-window strategies to produce stable sea level time series at fixed intervals, with center-window estimation introducing an inherent half-window delay. This study develops a modified dynamic correction (MDC) model that estimates sea level at the latest available epoch and enables continuous real-time output using only observations received up to the current time. At BRST, the MDC model reduced center-window root mean square error (RMSE) from 12.99 to 8.71 cm (32.9%) compared with a reference method. Shifting the MDC estimation epoch from the window center to the right boundary eliminated the 1-h window-related delay, but increased RMSE by 59.1% under the same streaming signal-to-noise ratio (SNR) inputs. At Calcasieu Pass, the MDC model produced 3-min sea level estimates with an overall RMSE of 4.30 cm over an experiment spanning Hurricane Harvey and tracked rapid and irregular storm-period sea level variations. These results demonstrate the transferability of the framework across contrasting coastal conditions and establish a basis for broader real-time GNSS-IR environmental monitoring. The framework also enables existing coastal GNSS infrastructure to support continuous real-time sea level monitoring and coastal hazard applications.",
-  "citation_count": 0,
-  "concepts": [
-   "Coastal sea",
-   "Remote sensing",
-   "Sea level"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
   ],
   "is_own": false
  }

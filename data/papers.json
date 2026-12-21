@@ -1,5 +1,200 @@
 [
  {
+  "id": "openalex:W7253001276",
+  "title": "A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change",
+  "authors": [
+   "Laifu Zhang",
+   "Sensen Wu",
+   "Peng Fu",
+   "Haiping Xia",
+   "Yiming Yan",
+   "Fei Xu",
+   "Haoyu Jing",
+   "Jinling Quan",
+   "Huanfeng Shen",
+   "Bo Huang",
+   "Zhenhong Du"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.rse.2026.115831",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115831",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Mean squared error",
+   "Remote sensing",
+   "Downscaling"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253012928",
+  "title": "LWT-STF: A wavelet-transformer-based spatiotemporal fusion model with object-level spatial regularization for remote sensing images",
+  "authors": [
+   "Kedi Fang",
+   "Yubing Wang",
+   "Min Wang",
+   "Huaqi Gu",
+   "Yuan Zhang",
+   "Hai Liu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.isprsjprs.2026.12.031",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.031",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Smoothing",
+   "Remote sensing",
+   "Image fusion"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253042855",
+  "title": "A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection",
+  "authors": [
+   "Mengjun Miao",
+   "Heming Huang"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.isprsjprs.2026.12.016",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.016",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Change detection",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253009376",
+  "title": "Characterization of urban trees with deep learning Techniques in Pabna Municipality of Bangladesh",
+  "authors": [
+   "Md. Sabbir Islam",
+   "Md Rahedul Islam"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.jag.2026.105736",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105736",
+  "abstract": "City-wide canopy mapping from satellite imagery is limited by the mismatch between crown and pixel size. In fragmented canopy a crown fills only part of a coarse pixel and this causes systematic over- or under-estimation. This study develops and tests a cross-resolution transfer workflow in which deep learning segmentation of 2.6 cm UAV imagery creates the training reference for 3 m satellite models. A small UAV survey therefore replaces the ground-based tree inventory as the training reference. The workflow was tested in the built-up core of Pabna Municipality (1,081.33 ha in 15 wards) which is an unplanned and data-scarce secondary city in Bangladesh. Four architectures (U-Net, DeepLabV3+, Mask2Former and SegFormer) were compared with and without an excess-green band. SegFormer reached an F1-score of 0.878 in the independent field test (0.944 with the original random split) and the added band gave no measurable gain. On PlanetScope SuperDove imagery the best UAV-trained model was a sub-pixel model (F1-score 0.488 at 1 m). Indicative bias-corrected canopy cover was 17.3% to 24.3% (187 to 263 ha). Allometric models with UAV crown height and diameter gave 21.6 to 50.9 Mg of above-ground biomass per hectare of canopy. The indicative study-area total was 5,160 to 12,720 Mg of biomass and 2,420 to 5,980 Mg of carbon. Canopy cover varied 2.6-fold across wards from 10.6% to 27.2%. The UAV stage transfers well between the three fields with only 33.4 ha of survey but city-wide mapping needs sub-metre imagery or more UAV fields.",
+  "citation_count": 0,
+  "concepts": [
+   "Canopy",
+   "Crown (dentistry)",
+   "Remote sensing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253032477",
+  "title": "Corrigendum to “From points to moments: A point-guided detection transformer for Video Moment Retrieval” [Pattern Recognition 183 (2027) 115163]",
+  "authors": [
+   "Yuzhe Li",
+   "Wenwen Yu",
+   "Yingying Zhu"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.patcog.2026.115556",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115556",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Transformer",
+   "Moment (physics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253042155",
+  "title": "MultiConSeg: Multi-level constraint learning for weakly supervised thyroid nodule segmentation",
+  "authors": [
+   "Jianning Chi",
+   "Zelan Li",
+   "Geng Lin",
+   "Mingyang Sun",
+   "Ying Huang",
+   "Tong Jia"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-19",
+  "doi": "10.1016/j.patcog.2026.115559",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115559",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Segmentation",
+   "Artificial intelligence",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7252708291",
   "title": "Cross-scale YOLO for detecting sinkhole-related deformation in wrapped InSAR interferograms along the Dead Sea",
   "authors": [
@@ -95,7 +290,7 @@
   "doi": "10.1016/j.rse.2026.115835",
   "pdf": null,
   "url": "https://doi.org/10.1016/j.rse.2026.115835",
-  "abstract": null,
+  "abstract": "Snow cover is typically estimated with passive optical imagery, but is often underestimated because the forest canopy obscures the ground and terrain shadowing darkens the snow signal. Due to the lack of in situ data, large-scale snow mapping methods are commonly calibrated and validated against snow-cover maps generated from high-resolution optical imagery that can suffer from the same weaknesses, potentially producing correlated errors. Satellite LiDAR separates ground and canopy signals and is not hindered by shadowing or night-time conditions. We developed a method using ICESat-2 radiometry to estimate ground and canopy snow and validated it against phenocam observations from 18 forested sites across the Northern Hemisphere. For scenes with discrete snow states, the classification of scenes with snow-free ground, snow-covered ground and snow-free canopy, and snow-covered ground and canopy had a mean bootstrap accuracy of 91.8% with a standard deviation of 3.7%. Among scenes with complete ground snow cover, snow-free and snow-covered canopies were distinguished with a mean accuracy of 86.7% and a standard deviation of 6.0%. At 1 km resolution, fractional ground snow cover was estimated with a mean root mean square error of 14.8% (standard deviation 3.3%) and a mean bias of 0.3% (standard deviation 1.9%). For partial-snow scenes, the mean RMSE increased to 30.2%, with a standard deviation of 8.0%. Under complete snow cover, ICESat-2 had a mean error of −2.1%, compared with −2.4% for Dozier and −10.7% for Klein. The greater variability for partial and canopy snow indicates sensitivity to the available sites, but the results demonstrate that LiDAR provides a physically independent complement to optical snow mapping in forests, offering a route to reducing forest-related bias in large-scale forest snow cover products and downstream applications in hydrological and climate modelling.",
   "citation_count": 0,
   "concepts": [
    "Remote sensing",
@@ -105,6 +300,7 @@
   "source": "openalex",
   "topics": [
    "遥感",
+   "计算机视觉",
    "三维与几何"
   ],
   "is_own": false
@@ -188,9 +384,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "doi": "10.1016/j.jag.2026.105727",
-  "pdf": null,
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226006436/pdf",
   "url": "https://doi.org/10.1016/j.jag.2026.105727",
-  "abstract": "Timely flood response requires combining complementary but widely heterogeneous Earth Observation (EO) data that strongly differ in spatial support, temporal availability, and uncertainty. We present an event-driven multimodal fusion framework that integrates satellite flood data, Unmanned Aerial Vehicle (UAV) imagery, geosocial media analytics, and hydrodynamic predictions to provide accurate updated estimates of the flood state. It provides two outputs: a Flood Probability Map (FPM) that reflects the current flood status, implemented as a Bayesian occupancy grid updated asynchronously as new data arrive; and an Object Presence Map (OPM) that tracks persons and vehicles using Kalman filtering. The FPM fuses satellite observations and broad-scale hydrodynamic predictions with UAV-derived flood and geosocial measurements to produce a consistent probabilistic flood-extent estimate. The OPM produces smooth, temporally coherent trajectories that remain consistent with the map resolution under intermittent UAV-based detections. The framework is demonstrated on the July 2021 Ahr Valley flood in Germany using UAV and satellite EO data complemented with hydrodynamic predictions and geosocial data. The framework supports continuous event-driven situational awareness, enabling joint reasoning about inundation, exposure, and accessibility during flood response. It operates efficiently online, transforms all inputs into a common probabilistic representation, and accommodates different spatial and temporal resolutions, supporting extensibility to additional sources.",
+  "abstract": "Timely flood response requires combining complementary but widely heterogeneous Earth Observation (EO) data that strongly differ in spatial support, temporal availability, and uncertainty. We present an event-driven multimodal fusion framework that integrates satellite flood data, Unmanned Aerial Vehicle (UAV) imagery, geosocial media analytics, and hydrodynamic predictions to provide real-time updated estimates of the flood state. It provides two outputs: a Flood Probability Map (FPM) that reflects the current flood status, implemented as a Bayesian occupancy grid updated asynchronously as new data arrive; and an Object Presence Map (OPM) that tracks persons and vehicles using Kalman filtering. The FPM fuses satellite observations and broad-scale hydrodynamic predictions with UAV-derived flood and geosocial measurements to produce a consistent probabilistic flood-extent estimate. The OPM produces smooth, temporally coherent trajectories that remain consistent with the map resolution under intermittent UAV-based detections. The framework is demonstrated on the July 2021 Ahr Valley flood in Germany using UAV and satellite EO data complemented with hydrodynamic predictions and geosocial data. The framework supports continuous event-driven situational awareness, enabling joint reasoning about inundation, exposure, and accessibility during flood response. It operates efficiently online, transforms all inputs into a common probabilistic representation, and accommodates different spatial and temporal resolutions, supporting extensibility to additional sources. The implementation code used in this study is publicly available.",
   "citation_count": 0,
   "concepts": [
    "Flood myth",
@@ -294,6 +490,101 @@
    "Geospatial analysis",
    "Set (abstract data type)",
    "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252877505",
+  "title": "RAP++: High-Resolution Image Perception Meets Visual Retrieval-Augmented Generation",
+  "authors": [
+   "Yong Luo",
+   "Wenbin Wang",
+   "Yongcheng Jing",
+   "Liang Ding",
+   "Yingjie Wang",
+   "Bo Du",
+   "Dongjing Shan",
+   "Dacheng Tao"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1109/tpami.2026.3765071",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3765071",
+  "abstract": "High-resolution (HR) image perception remains a critical challenge for multimodal large language models (MLLMs). To overcome the limitations of existing heuristic-driven approaches, we revisit the fundamental principle of HR perception and propose to enhance the long-context capability of MLLMs, by leveraging recent advances in long-context techniques such as retrieval-augmented generation (RAG) tailored for general LLMs. To this end, this work presents the first comprehensive study on exploiting RAG to address HR perception challenges and introduce Retrieval-Augmented Perception (RAP), a training-free framework that retrieves and fuses relevant image crops while preserving spatial structure through the proposed Spatial-Awareness Layout. To support diverse tasks, we further design Retrieved-Exploration Search (RE-Search), which dynamically determines the optimal number of image crops based on model confidence and retrieval scores. Building upon RAP, we further propose RAP++, which integrates Ensemble Majority Overlap (EMO) to aggregate results from different crop-overlap ratios and introduces a resolution-aware sampling strategy that significantly improves the efficiency of RE-Search, achieving a Pareto optimum in both performance and efficiency. Extensive experiments on HR benchmarks demonstrate the effectiveness of our approach. In particular, RAP enables LLaVA-v1.5-13B to achieve a 43% performance gain on $V^*$ Bench and 19% on HR-Bench, while RAP++ delivers up to 4.1% additional accuracy improvement on HR-Bench, establishing a new state of the art in HR image perception.",
+  "citation_count": 0,
+  "concepts": [
+   "Artificial intelligence",
+   "Computer science",
+   "Computer vision"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252906826",
+  "title": "BCK-Net: Background-Consistent Koopman Dynamics for Infrared Video Small Target Detection",
+  "authors": [
+   "Xiaoxi Liao",
+   "Kai Wang",
+   "Wei Jiang",
+   "Hongke Zhang"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1109/tip.2026.3762923",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3762923",
+  "abstract": "Infrared video small target detection aims to localize dim moving targets from infrared sequences. Existing deep models typically learn spatio-temporal representations to distinguish small targets from background interference. However, weak targets are often entangled with structured clutter, sensor noise, and local background fluctuations, leading to ambiguous responses and false localization. In this paper, we formulate moving infrared small target detection from a background-consistency violation perspective. The key observation is that local background regions usually exhibit predictable temporal evolution, whereas moving small targets introduce localized deviations that cannot be well explained by background-consistent dynamics. Based on this observation, we propose BCK-Net, a Background-Consistent Koopman dynamics framework for moving infrared small target detection. BCK-Net learns local Koopman dynamics with stability regularization in an observable latent space to model region-adaptive background evolution. Then, Koopman-Guided Background Component Separation separates dominant and Koopman-predictable background components from non-background residuals, thereby exposing candidate target-related deviations. Furthermore, Multi-Pattern Residual Temporal Violation Modeling adaptively models residual temporal signatures with multiple temporal patterns to enhance target-related deviations and suppress clutter-induced responses. Extensive experiments on moving infrared small target detection benchmarks demonstrate that BCK-Net achieves superior performance in challenging scenes with structured clutter, dynamic background fluctuations, and weak target contrast. The code is available on https://github.com/liaoxiaoxi/BCK-Net.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer vision",
+   "Dynamics (music)",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252899819",
+  "title": "ND-DiagNet: Fusion modeling of multiscale rs-fMRI and LLM-driven clinical semantics for neurodegenerative disease diagnosis",
+  "authors": [
+   "Guangyao Li",
+   "Renxin Chu",
+   "Baolin Liu"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-18",
+  "doi": "10.1016/j.patcog.2026.115488",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115488",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Leverage (statistics)",
+   "Artificial intelligence"
   ],
   "source": "openalex",
   "topics": [
@@ -474,7 +765,7 @@
   "year": 2026,
   "date": "2026-12-17",
   "doi": "10.1080/15481603.2026.2778823",
-  "pdf": null,
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2778823?needAccess=true",
   "url": "https://doi.org/10.1080/15481603.2026.2778823",
   "abstract": "The Arctic sea ice albedo, a crucial parameter in Earth’s radiation budget, has exhibited a pronounced decline over recent decades. However, existing optical-derived datasets present significant data gaps due to cloud obscuration, which constrains the accurate quantification of long-term trends. To address this issue, we reconstructed a daily, gap-free Arctic sea ice albedo dataset for the period from 2000 to 2024 by integrating optical and passive microwave brightness temperature observations. We evaluated the influence of data gaps on estimating trends in Arctic sea ice albedo and their associated radiative forcing. Trend analysis results show that the reconstructed gap-free dataset reveals a more pronounced decline in Arctic sea ice albedo (−0.0126 decade−1) compared to the optical-derived dataset (−0.0098 decade−1) from 2000 to 2024. This suggests that data gaps lead to a substantial underestimation (22.2%) of the decline in Arctic sea ice albedo, as well as a 21.2% underestimation of radiative forcing. The reconstructed gap-free dataset not only enhances spatiotemporal continuity but also improves the accuracy of long-term trend estimations of Arctic sea ice albedo. It has been validated against ground-measured data and exhibits more accurate and finer temporal resolution compared to previous datasets. These findings provide critical evidence of Arctic sea ice surface darkening, offering improved constraints on climate model parameterizations and enhancing our understanding of polar climate responses to global warming.",
   "citation_count": 0,
@@ -677,6 +968,68 @@
    "计算机视觉",
    "机器学习",
    "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252554497",
+  "title": "GMFuse: Explicit semantic-guided topological reasoning for infrared and visible image fusion",
+  "authors": [
+   "Qin Wei",
+   "Jingwen Zhou",
+   "Qiwen Jin",
+   "Jiwei Hu",
+   "Kangle Wu",
+   "Hao Zhang",
+   "Kin‐Man Lam"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1016/j.patcog.2026.115548",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115548",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Fusion",
+   "Artificial intelligence",
+   "Computer vision"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7252583932",
+  "title": "A 3D vertex chain code as a lossless encoding for voxelized objects",
+  "authors": [
+   "Elisa I. Gómez",
+   "Hiram H. López",
+   "Hermilo Sánchez-Cruz"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-17",
+  "doi": "10.1016/j.patcog.2026.115546",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115546",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Lossless compression",
+   "Encoding (memory)",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "三维与几何"
   ],
   "is_own": false
  },
@@ -7218,6 +7571,35 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7252452803",
+  "title": "MAG-KAN: Multimodal adaptive gated KAN for EGFR mutation prediction in non-small cell lung cancer",
+  "authors": [
+   "Yuehua Chen",
+   "Wentai Lei",
+   "Tao Zhang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-15",
+  "doi": "10.1016/j.patcog.2026.115534",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115534",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Epidermal growth factor receptor",
+   "Lung cancer",
+   "Inference"
+  ],
+  "source": "openalex",
+  "topics": [
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
   "id": "arxiv:2612.25543v1",
   "title": "In situ evidence for the physical outer boundary of the solar corona from Parker Solar Probe",
   "authors": [
@@ -8184,7 +8566,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1109/tpami.2026.3763604",
   "abstract": "Reasoning language models (RLMs), also known as Large Reasoning Models (LRMs), such as OpenAI's o1 and o3, DeepSeek-R1, and Alibaba's QwQ, have redefined AI's problem-solving capabilities by extending large language models (LLMs) with advanced reasoning mechanisms. Yet, their high costs, proprietary nature, and complex architectures-uniquely combining reinforcement learning (RL), search heuristics, and LLMs-present accessibility and scalability challenges. To address these, we propose a comprehensive blueprint that organizes RLM components into a modular framework, based on a survey and analysis of all RLMworks. This blueprint incorporates diverse reasoning structures (chains, trees, graphs, and nested forms), reasoning strategies (e.g., Monte Carlo Tree Search, Beam Search), RL concepts (policy, value models and others), supervision schemes (Outcome-Based and Process-Based Supervision), and other related concepts (e.g., Test-Time Compute, Retrieval-Augmented Generation, agent tools). We also provide detailed mathematical formulations and algorithmic specifications to simplify RLM implementation. By showing how schemes like LLaMA-Berry, QwQ, Journey Learning, and Graph of Thoughts fit as special cases, we demonstrate the blueprint's versatility and unifying potential. To illustrate its utility, we introduce x1, a modular implementation for rapid RLM prototyping and experimentation. Using x1 and a literature review, we provide key insights, such as when multi-stage policy/value training is stable, and the importance of familiar training distributions. Finally, we discuss scalable RLM cloud deployments and we outline how RLMs can integrate with a broader LLM ecosystem. Our work demystifies RLM construction, democratizes advanced reasoning capabilities, and fosters innovation, aiming to mitigate the gap between \"rich AI\" and \"poor AI\" by lowering barriers to RLM design and experimentation.",
-  "citation_count": 124,
+  "citation_count": 125,
   "concepts": [
    "Blueprint",
    "Computer science",
@@ -8718,6 +9100,36 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7251850270",
+  "title": "Diff-ISS: Cross-view consistent indoor scene synthesis from sparse RGBD with fused latent",
+  "authors": [
+   "Jianxiong Zhou",
+   "Lei Fan",
+   "Yunxuan Li",
+   "Ying Nian Wu"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-14",
+  "doi": "10.1016/j.patcog.2026.115569",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115569",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Computer vision"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7251854986",
   "title": "Local optimal transport with topological guidance for unpaired single-cell multi-omics clustering",
   "authors": [
@@ -8972,6 +9384,37 @@
   "topics": [
    "计算机视觉"
   ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7250858393",
+  "title": "Clustering by local fastest Densification Direction alignment for complex data with heterogeneous density",
+  "authors": [
+   "Wei Ping He",
+   "Yi Luo",
+   "Guoyun Zhang",
+   "Jianhui Wu",
+   "Qi Qi",
+   "Bing Tu",
+   "Ke Liang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-13",
+  "doi": "10.1016/j.patcog.2026.115537",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115537",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Cluster analysis",
+   "Computer science",
+   "Path (computing)"
+  ],
+  "source": "openalex",
+  "topics": [],
   "is_own": false
  },
  {
@@ -10907,7 +11350,7 @@
    "Ziyao Huang",
    "Shunkai Li",
    "Juan Cao",
-   "Chenyu Li",
+   "Chengyu Li",
    "Youliang Zhang",
    "Zixiang Zhou",
    "Cong Wang",
@@ -11089,88 +11532,6 @@
    "Decoupling (probability)",
    "Cognition"
   ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7249672205",
-  "title": "Controllable single motion synthesis",
-  "authors": [
-   "Taehyun Byun",
-   "Seungwoo Kim",
-   "M. Chang",
-   "Sungjoon Choi"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.patcog.2026.115517",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115517",
-  "abstract": "Realistic interactions in animation, gaming, and virtual reality require precise timing control in motion generation, which remains challenging in data-scarce environments. Existing methods often struggle to balance semantic consistency, timing control, and diversity, particularly when generating motions from a single sequence. To address these challenges, we propose a novel two-stage framework for generating diverse, temporally controllable motion sequences from a single annotated sample. In the first stage, an unconditioned generative model samples motions, which are annotated with frame-level labels using a classification network. In the second stage, we train a model that incorporates framewise conditioning naturally, enabling precise timing adjustments across sequences of varying lengths without additional modifications. Experimental results demonstrate that our method not only generates realistic and semantically consistent motions but also enables controlled variations while adhering to temporal constraints. This approach offers a practical solution for generating high-quality character motions tailored to interactive scenarios, such as dynamic animations and real-time virtual environments, without relying on extensive motion capture data. Our project page, https://childtoy.github.io/csms.github.io , includes links to videos and code.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Motion (physics)",
-   "Motion capture"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250250982",
-  "title": "Multi-scale fuzzy information fusion for granular-ball outlier detection",
-  "authors": [
-   "Xinyu Su",
-   "Zhonghu Yuan",
-   "Huayi He",
-   "Wei Huang",
-   "Hongmei Chen",
-   "Zheng Li"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/j.patcog.2026.115458",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115458",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Outlier",
-   "Pattern recognition (psychology)",
-   "Fuzzy logic"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7250251694",
-  "title": "Editorial Board",
-  "authors": [],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-10",
-  "doi": "10.1016/s0031-3203(26)02485-4",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0031320326024854/pdf",
-  "url": "https://doi.org/10.1016/s0031-3203(26)02485-4",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [],
   "source": "openalex",
   "topics": [],
   "is_own": false
@@ -11526,140 +11887,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7168030593",
-  "title": "TriQ-IMVC: Quality-aware optimization framework for robust fully incomplete multi-view clustering",
-  "authors": [
-   "Liang Zhao",
-   "Ruoqi Wang",
-   "Yifan Guo",
-   "Shen’Ao Ma",
-   "Liang Zou",
-   "Chuanye He",
-   "Wenhao Zhou",
-   "Xiaoyi Wang",
-   "Jinwei Li",
-   "Weiming Tan",
-   "Chenhua Ji"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-09",
-  "doi": "10.1016/j.patcog.2026.115493",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115493",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Cluster analysis",
-   "Missing data",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7248811748",
-  "title": "Rethinking domain adaptation via semantic prompts and object-aware mixing for adverse-weather object detection",
-  "authors": [
-   "Junheng Li",
-   "Kan Chang",
-   "Zhuobin Fu",
-   "Shilin Huang",
-   "Xueyu Zhang",
-   "Yehua Ling",
-   "Yujian Yuan",
-   "Zan Gao"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-09",
-  "doi": "10.1016/j.patcog.2026.115494",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115494",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Object detection"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7249734736",
-  "title": "PoLARIS: Polar-coordinate Language Alignment for Reasoning In Multi-View 3D Scenes",
-  "authors": [
-   "Chao Wang",
-   "Chunbai Zhang",
-   "Gang Ma",
-   "Yan Peng"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-09",
-  "doi": "10.1016/j.patcog.2026.115501",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115501",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Robustness (evolution)",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7249803743",
-  "title": "MultiBind: Multimodal joint embedding with hard negative learning for cross-modality alignment",
-  "authors": [
-   "Rui Huang",
-   "袁祥清",
-   "Tianyu Wang",
-   "Zhongjing Ma",
-   "Suli Zhou"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-09",
-  "doi": "10.1016/j.patcog.2026.115511",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115511",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Embedding",
-   "Computer science",
-   "Construct (python library)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7203541608",
   "title": "Local-scale bias in global products of forest aboveground biomass related to structural diversity and stand density",
   "authors": [
@@ -11852,39 +12079,6 @@
   "topics": [
    "计算机视觉",
    "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7125803579",
-  "title": "DMLG: Dynamic multi-scale logarithmic graph learning for continuous sign language recognition",
-  "authors": [
-   "涌 王",
-   "Weiyi Ye",
-   "Xu-Hua Yang",
-   "Wei Dong",
-   "Gang-Feng Ma",
-   "HongXiang Hu"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-08",
-  "doi": "10.1016/j.patcog.2026.115450",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115450",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Logarithm",
-   "Feature learning"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
   ],
   "is_own": false
  },
@@ -14771,7 +14965,7 @@
   "authors": [
    "Ömer Kaan Vural",
    "Cihat Nusret Uğurlu",
-   "Mehmet Ali Arabaı"
+   "Mehmet Ali Arabacı"
   ],
   "venue": "IEEE Geoscience and Remote Sensing Letters",
   "venue_short": "GRSL",
@@ -15088,39 +15282,6 @@
    "计算机视觉",
    "机器学习",
    "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242124419",
-  "title": "HomeFit-MD: Expert-Perceived Multi-Dimensional Action Quality Assessment for Home-Based Exercises",
-  "authors": [
-   "Jiang Liu",
-   "Yukun Ge",
-   "Qiqi Huang",
-   "Yueran Ma",
-   "Wei Zhou",
-   "Katarzyna Stawarz",
-   "Hantao Liu"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-02",
-  "doi": "10.1109/tip.2026.3756560",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3756560",
-  "abstract": "Action Quality Assessment (AQA), which aims to automatically evaluate the performance of human actions, is gaining increasing attention in the context of home-based fitness. However, most existing studies mainly focus on predicting a single score for sports competitions, which is insufficient for providing the fine-grained, multi-dimensional feedback required in home-based fitness applications. To bridge this gap, we introduce HomeFit-MD, the first large-scale, expert-perceived multi-dimensional dataset for home-based dumbbell exercises, comprising 2,496 videos across 12 exercise types. Unlike conventional single-score benchmarks that offer only a holistic rating, our dataset provides a fine-grained evaluation for each repetition across four key dimensions: achievement of the primary movement goal, completeness of the range of motion, effective engagement of the target muscles, and maintenance of stability and control, capturing the continuous and nuanced nature of fitness performance. Building upon this dataset, we further propose HomeFit-Net, a unified multi-view framework for multi-dimensional AQA. HomeFit-Net models the intrinsic dependency among quality dimensions via a hierarchical assessment strategy inspired by human expert annotations, rather than treating multiple scores as independent predictions. Extensive experiments demonstrate that HomeFit-Net outperforms existing state-of-the-art methods in both holistic assessment and fine-grained multi-dimensional evaluation, establishing a new benchmark for expert-perceived home fitness analysis. The dataset and code are publicly available at https://github.com/jiangliu5/HomeFit-MD.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Quality (philosophy)",
-   "Quality assessment"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
   ],
   "is_own": false
  },
@@ -16082,40 +16243,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7249520920",
-  "title": "MG-CTFNet: A multi-granularity coarse-to-fine network for remote sensing ship visual grounding",
-  "authors": [
-   "Yang Liu",
-   "Yaxiong Chen",
-   "Liwen Zhan",
-   "Yuansheng Hua",
-   "Pan Gao",
-   "Zichun Dai"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.jag.2026.105718",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S1569843226006345/pdf",
-  "url": "https://doi.org/10.1016/j.jag.2026.105718",
-  "abstract": "This paper investigates remote sensing ship visual grounding, where a vessel described by a natural-language expression must be localized with an axis-aligned bounding box. A central challenge is that reliable target discrimination often depends on broad contextual evidence, whereas accurate box localization requires fine spatial information around the selected target. We propose MG-CTFNet, a multi-granularity coarse-to-fine network that follows a progressive pathway from query-conditioned evidence construction and semantic target inference to geometry-conditioned refinement. A vision–language feature pyramid (VL-FPN) builds query-conditioned multi-scale visual evidence, while multi-granularity semantic alignment (MGSA) complements these features with sentence-level image–expression consistency and visual-position-indexed word semantics. The core coarse-to-fine localization (CFL) mechanism combines the consolidated semantic representation with coarse-scale visual evidence to predict a normalized coarse box. This box selects the high-resolution region for fine localization and provides the reference geometry for scale-aware residual correction. Experiments on RSSVG and SARVG show improved ship localization in optical and SAR imagery. Evaluation of MG-CTFNet, trained independently for the 20-category DIOR-RSVG benchmark, further examines its applicability beyond ship-specific grounding. Compared with VGRSS, MG-CTFNet achieves larger gains at Acc@0.9 than at Acc@0.5 on both ship-specific benchmarks, consistent with more precise box localization under stringent overlap requirements. On DIOR-RSVG, MG-CTFNet achieves the highest mIoU and cIoU among the compared methods. Component-wise ablations on RSSVG and SARVG show that CFL is the strongest single-module variant across the reported metrics, while the complete model performs best among the evaluated configurations on both datasets.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Minimum bounding box",
-   "Pyramid (geometry)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7242008695",
   "title": "A global comparison of multisensor satellite precipitable water vapor products derived from visible, near-infrared, thermal-infrared, and microwave observations",
   "authors": [
@@ -16633,70 +16760,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7241600831",
-  "title": "Text-mediated optimal transport network for remote sensing semantic change detection",
-  "authors": [
-   "Xu Tang",
-   "Weihao Jiang",
-   "Jingjing Ma",
-   "Xiangrong Zhang",
-   "Fang Liu",
-   "Licheng Jiao"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": "10.1016/j.isprsjprs.2026.11.026",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.026",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Semantics (computer science)",
-   "Comparability"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7241601436",
-  "title": "DoFu-Net: A tri-branch fusion network for LiDAR-camera place recognition",
-  "authors": [
-   "Jiakai Lu",
-   "Jun Liu",
-   "Lan Qin",
-   "Min Li"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": "10.1016/j.isprsjprs.2026.11.032",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.032",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Robustness (evolution)",
-   "Discriminative model",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7241614601",
   "title": "S3MethaSeg: a Sentinel-3 multispectral approach for methane plume detection and segmentation",
   "authors": [
@@ -16913,38 +16976,6 @@
   "topics": [
    "计算机视觉",
    "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7241598440",
-  "title": "Deep Adversarial Domain Adaptation Imputation Networks for Missing-Caused Distribution Shift",
-  "authors": [
-   "Zuowei ZHANG",
-   "Rui Shen",
-   "Zhunga liu",
-   "Jiawei Niu",
-   "Quan Pan"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-30",
-  "doi": "10.1109/tpami.2026.3758364",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3758364",
-  "abstract": "In today's data-driven society, incomplete data classification still remains a challenging task. Existing methods tend to impute missing values before classification assuming that the imputed training and test sets are independent and identically distributed. However, this assumption may not hold when the training and test sets exhibit different missingness patterns, potentially degrading classification performance. To tackle this challenge, we propose a new Generative Adversarial Domain Adaptation Imputation Network (GADAIN) in this paper. The core is to align the distribution shift of the training and test sets into a new relevant common space during the imputation process, and make their distributions consistent in the given new space, thereby enhancing classification accuracy. First, we design a composite model with a dual-headed discriminator and a self-attention generator. The generator learns the new overall distribution of the data to impute missing values. The discriminator not only identifies generated samples to improve the imputation quality but also distinguishes whether the samples are from the training or the test sets to reduce the distributional difference. Second, we pre-train an auxiliary classifier by obtaining pseudo-labels through clustering low missing samples to fully exploit the class prior knowledge in the data. By doing this, we correct the bias of class attributes to further improve the accuracy after imputation. Experimental results on multiple datasets show that the proposed GADAIN outperforms other typical and state-of-the-art methods in terms of classification performance.",
-  "citation_count": 0,
-  "concepts": [
-   "Adversarial system",
-   "Computer science",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
   ],
   "is_own": false
  },
@@ -17529,7 +17560,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1007/s11263-026-03121-6",
   "abstract": null,
-  "citation_count": 34,
+  "citation_count": 35,
   "concepts": [
    "Computer science",
    "Controllability",
@@ -18674,40 +18705,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7231282503",
-  "title": "Tracking US tidal marsh extent and change with dense Landsat time series and comparisons with existing products",
-  "authors": [
-   "Xiucheng Yang",
-   "Sara Knox",
-   "Shi Qiu",
-   "Kevin D. Kroeger",
-   "Zhiliang Zhu",
-   "Scott Covington",
-   "Zhe Zhu"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-14",
-  "doi": "10.1016/j.rse.2026.115779",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115779",
-  "abstract": "Tidal marsh changes encompass both categorical cover change (i.e., extent change) and condition change, such as alterations in vegetation composition and hydrological regime, which together regulate ecosystem resilience and carbon cycling. Yet, most existing products rely on selective image compositing under similar tidal conditions or statistical values over fixed intervals, followed by epoch-based comparisons. These approaches are mainly designed to capture differences in marsh extent, while condition change within the same tidal marsh cover type remains largely unresolved despite its ecological importance. Here, we present a tide-informed dense time-series framework, DEtection and Characterization of cOastal tiDal wEtlands change (DECODE v2), for continuous monitoring of tidal marsh extent and change (including condition change and cover change, such as tidal marsh gain or loss) across the conterminous United States from 1988 to 2023. Two key methodological advances underpin this framework and enable global transferability: integration of a global empirical ocean tide model to estimate water levels for each Landsat observation, and an adaptive temporal normalization strategy to ensure consistent observation density across single- and dual-satellite eras. Stratified random sampling confirms strong performance in both tidal marsh extent and change mapping, supporting a shift from traditional binary extent mapping and extent-only change detection to a continuous monitoring strategy. Cross-product comparisons show that DECODE improves spatial consistency and reduces disagreement with reference interpretation for tidal marsh extent and cover change, while also providing additional information that is largely absent from existing products, including separation of cover change and condition change, change timing, and repeated change events at the same location. Critically, condition change dominated cumulative tidal marsh change across the conterminous United States (CONUS), accounting for approximately 81.1 ± 2.0% of the cumulative annual change area and greatly exceeding cumulative cover change (13,058 ± 1366 km 2 versus 3038 ± 216 km 2 ). By characterizing not only where tidal marsh extent changes occur, but also what type of change occurs, when it occurs, and how often it recurs, DECODE provides a more comprehensive basis for assessing ecosystem resilience, restoration effectiveness, and blue carbon dynamics.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Series (stratigraphy)",
-   "Tracking (education)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7131862959",
   "title": "WARM-CAT: Warm-Started Test-Time Comprehensive Knowledge Accumulation for Compositional Zero-Shot Learning",
   "authors": [
@@ -19236,7 +19233,7 @@
   "date": "2026-11-09",
   "doi": "10.1145/3842571",
   "pdf": null,
-  "url": "https://doi.org/10.1145/3842571",
+  "url": "https://dl.acm.org/doi/10.1145/3842571",
   "abstract": "We present macrofacet theory to extend microfacet theory from the microspace to the macro-space. This is achieved by transforming surfaces into volumetric representations that preserve microfacet characteristics. Therefore, we formulate a macroscopic microfacet model using a classic exponential participating medium. Meanwhile, we observe that traditional microfacet models are equivalent to Gaussian processes by definition but ignore the correlation along the geometric normal of the macro-surface. We extend microfacet theory to address this limitation. Our formulation represents Gaussian process implicit surfaces in a statistical manner, which we refer to as Gaussian process statistical surfaces. As a result, our approach converts Gaussian process statistical surfaces into classic exponential media to render surfaces, volumes and in-betweens without realizations. This enables efficient rendering and improves performance compared to realization-based approaches, while theoretically bridging microfacet models and Gaussian processes. Moreover, our approach is easy to implement.",
   "citation_count": 3,
   "concepts": [
@@ -19545,7 +19542,7 @@
    "Yunseong Moon",
    "Kaizhang Kang",
    "Hoon-Gyu Chung",
-   "Jin-Nyeong Kim",
+   "Jinnyeong Kim",
    "Giljoo Nam",
    "Seung-Hwan Baek"
   ],
@@ -19735,7 +19732,7 @@
   "pdf": null,
   "url": "https://doi.org/10.1145/3842585",
   "abstract": "Single-image feed-forward 3D Gaussian Splatting (3DGS) aims to directly generate a renderable 3D scene representation from one input image, avoiding the cost of multi-view capture and per-scene optimization. However, existing methods are often constrained by a pixel-aligned representation, where Gaussians are predicted from fixed image-grid locations. Such pixel-aligned primitives can produce promising nearby-view renderings, but they remain weakly coupled to underlying scene surfaces and struggle to preserve coherent structures under large viewpoint shifts. We present InfiniSplat, a feed-forward single-image 3DGS framework that moves from a pixel-aligned representation toward a surface-aligned representation. InfiniSplat constructs this representation by first using geometry-guided sampling to place 2D supports according to depth-induced local surface structure, and then applying a query-conditioned implicit decoder to predict Gaussian attributes from the image features queried at these supports. By grounding support locations in geometry while decoupling Gaussian prediction from fixed pixel centers, InfiniSplat produces Gaussian layouts that better follow scene surfaces and reduce scattered primitives caused by grid discretization. Across multiple cross-dataset NVS evaluations, InfiniSplat achieves state-of-the-art performance compared with single-image feedforward baselines, and demonstrates zero-shot generalization from Hyper-sim indoor synthetic training to complex open-world scenes. Project page: https://zju3dv.github.io/InfiniSplat.",
-  "citation_count": 7,
+  "citation_count": 8,
   "concepts": [
    "Computer science",
    "Gaussian",
@@ -19840,7 +19837,7 @@
   "date": "2026-11-09",
   "doi": "10.1145/3842544",
   "pdf": null,
-  "url": "https://doi.org/10.1145/3842544",
+  "url": "https://dl.acm.org/doi/10.1145/3842544",
   "abstract": "Looping videos are essential for practical applications such as web graphics, game development, and social media. However, existing approaches typically fail to generate high-quality looping videos due to the neglect of how video generation models perceive temporal order and how this relates to the looping behavior. In this work, we are the first to reveal that position embedding at different attention layers within DiT exhibits varying levels of positional control, with the most pronounced layer acting as an anchor. We formulate this anchored layer as the reference point of the looping video, offering strong contextual priors for the remaining layers to facilitate the generation of seamless and coherent video content. Based on this insight, we propose an anchored position embedding shifting strategy that applies layer-specific shift lengths according to each layer's temporal control effect, effectively transforming DiT's temporal perception from a straight line to a circle. Leveraging this strategy, we develop a general framework, Loopy, for high-quality looping video generation, supporting both RGB and RGBA videos, while also enabling advanced AIGC features such as identity control and style transfer. Experiments demonstrate that our approach significantly improves temporal consistency and visual fidelity in generated looping videos. The released model is available on our website: https://donghaotian123.github.io/Loopy.",
   "citation_count": 1,
   "concepts": [
@@ -20247,7 +20244,7 @@
    "Can Lei",
    "Hayat Rajani",
    "Nuno Gracias",
-   "Rafael Garcia",
+   "Rafael García",
    "Huigang Wang"
   ],
   "venue": "IEEE Geoscience and Remote Sensing Letters",
