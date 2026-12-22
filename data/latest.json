@@ -1,5 +1,203 @@
 [
  {
+  "id": "openalex:W7253143621",
+  "title": "Improving near-real-time global snow depth retrieval from AMSR2 data using Machine Learning and Explainable AI",
+  "authors": [
+   "Kehan Yang",
+   "Sujay V. Kumar",
+   "Goutam Konapala",
+   "Justin M. Pflug",
+   "Carrie M. Vuyovich",
+   "Ehsan Jalilvand",
+   "Yeosang Yoon",
+   "Jerry W. Wegiel"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-20",
+  "doi": "10.1016/j.rse.2026.115817",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115817",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Snow",
+   "Remote sensing",
+   "Radiometer"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7166067219",
+  "title": "SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting",
+  "authors": [
+   "Jiyong Kim",
+   "Shuang Song",
+   "Ronjgun Qin"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-20",
+  "doi": "10.1016/j.isprsjprs.2026.11.053",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.053",
+  "abstract": "Gaussian Splatting has been recently explored for satellite 3D reconstruction, demonstrating flexibility and efficiency in representing radiometrically diverse satellite scenes. However, the limited top viewpoint of satellite imagery results in insufficient supervision on building facades, leaving surface holes and degraded visual fidelity. Generative refinement, which leverages pretrained generative priors to iteratively refine and update the rendered images used as supervision targets, has recently been investigated to improve the visual fidelity of Gaussian-rendered images. However, since these models refine each view independently, the resulting images can generate hallucinations and break photo-consistency, leading to geometric degradation. To address these limitations, we propose SatSplatDiff, which aims to minimize geometric degradation prevalent in generative refinement. Building on photogrammetric digital surface model (DSM) initialization and 2DGS-based shadow casting established in our prior work SatSplat, we first introduce monocular depth supervision and multi-scale geometric refinement to establish a geometrically accurate and well-regularized surface representation. We then apply shadow-guided generative refinement, where calculated shadow maps guide the Gaussians to maintain consistency with the underlying geometry, improving visual fidelity while reducing geometric degradation. Extensive evaluations on the MVS3DM and DFC2019 datasets demonstrate state-of-the-art performance, reducing geometric MAE r e g by up to 13.4% and improving visual fidelity (FID-CLIP) by 28%–45% over existing baselines. Our project page is available at https://gdaosu.github.io/SatSplatDiff .",
+  "citation_count": 2,
+  "concepts": [
+   "Computer science",
+   "Initialization",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253198982",
+  "title": "A multi-source framework for vessel trajectory prediction with AIS and SAR via prior-guided bridging and iTransformer-based multi-feature learning",
+  "authors": [
+   "Haochuan Wang",
+   "Wei Yang",
+   "Hongcheng Zeng",
+   "Xiaoyu Song",
+   "Bing Swen Sun",
+   "Yamin Wang",
+   "Guanhe Lin",
+   "Yongchen Pan",
+   "Jie Chen"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-20",
+  "doi": "10.1016/j.isprsjprs.2026.12.025",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.025",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Trajectory",
+   "Residual",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253357575",
+  "title": "Hyperspectral data in the realm of Geospatial Foundation Models: A systematic review of spectral feature extraction and integration strategies",
+  "authors": [
+   "Julia Anna Leonardi",
+   "Alberto Vavassori",
+   "Valerio Marsocci",
+   "Maria Antonia Brovelli"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-20",
+  "doi": "10.1016/j.isprsjprs.2026.12.015",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006416/pdf",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.015",
+  "abstract": "Hyperspectral imagery (HSI) is a rich source of information about the state of the Earth, enabling precise assessment of environmental parameters that are difficult to capture using other sensors, such as precise soil composition, vegetation health, and greenhouse gas emissions. Its ability to capture fine-grained spectral details makes it a valuable tool for Earth observation and climate change monitoring. However, efficiently extracting and interpreting the vast amount of information contained in HSI data remains a major challenge. Recent advances in artificial intelligence for remote sensing have transformed how HSI data is processed and analysed. Geospatial Foundation Models (GFMs) have emerged as powerful frameworks capable of supporting multiple downstream applications without extensive retraining. Thus, the integration of HSI data into GFMs offers the potential for scalable, automated environmental monitoring and deeper insights into Earth’s ecosystems. This review focuses on spectral and spectral-spatial feature extraction techniques for HSI and examines the strategies available for integrating them into GFM pipelines. It identifies key challenges that limit their integration, addressing both data-level issues, such as the scarcity of benchmark HSI datasets designed for deep learning and GFM evaluation, and algorithm-level challenges, including effective strategies for incorporating HSI into GFM workflows. Following the PRISMA reporting framework, the review summarises the state of the art, highlights open research questions, and outlines future directions for achieving efficient, trustworthy, and transparent best practices for the integration of HSI data within GFM frameworks. The findings underscore the need for standardised datasets and unified modelling strategies to fully leverage the potential of HSI in large-scale geospatial analysis and transparent development of deep learning methods.",
+  "citation_count": 0,
+  "concepts": [
+   "Geospatial analysis",
+   "Hyperspectral imaging",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253664447",
+  "title": "DeblurSplats: Locally adaptive 3D Gaussian Splatting for camera motion deblurring",
+  "authors": [
+   "Haibing Liu",
+   "Qingsong Yan",
+   "Yulong Chen",
+   "Shihan Chen",
+   "Wubiao Huang",
+   "Huchen Li",
+   "Zizhen Chen",
+   "Fei Deng"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-20",
+  "doi": "10.1016/j.isprsjprs.2026.12.033",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.033",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Deblurring",
+   "Computer vision",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.31368v1",
+  "title": "A Graded Delegation Architecture for Agentic Commerce",
+  "authors": [
+   "Chi-Jen Wu",
+   "Yun-Chien Lin",
+   "Ying-Hsin Lu",
+   "Yi-Hsuan Wang"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-20",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.31368v1",
+  "url": "https://arxiv.org/abs/2612.31368v1",
+  "abstract": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an architecture for graded delegation. A deployment is located by three observable axes: decision authority, execution autonomy, and exception authority. The axes order deployments only partially, so two configurations that delegate more control on different axes remain incomparable; six canonical profiles mark recognizable points in that space. We develop three results over this model. First, a policy layer can be built that binds the human principal as well as the agent: widening is allowed only on a governance channel with a deliberate delay and an out-of-band authenticator, which bounds what an adversary obtains by deceiving the principal for less than that delay. Second, a delegation level can be stated as a conjunction of predicates over an issued token and a decision record, so that an auditor decides a level claim by issuing requests, reading logs, and injecting a deviation, against an operator that runs the code it publishes. Third, exception authority bounds the remedies admissible after an irreversible commitment independently of the bound on ordinary action; no single autonomy parameter orders the two. The design is derived one constraint at a time, each stated with the requirement it satisfies and the quality attribute it degrades. A testbed implementing the design certifies level claims, injects outages and deviations, measures the cost of enforcement, and compares four agent arms under live models.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.MA",
+   "cs.AI"
+  ],
+  "arxiv_id": "2612.31368v1",
+  "source": "arxiv",
+  "topics": [],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7253001276",
   "title": "A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change",
   "authors": [
@@ -68,207 +266,6 @@
    "遥感",
    "计算机视觉",
    "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7253042855",
-  "title": "A vision-language framework incorporating style alignment and temporal selection for haze-robust remote sensing change detection",
-  "authors": [
-   "Mengjun Miao",
-   "Heming Huang"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-19",
-  "doi": "10.1016/j.isprsjprs.2026.12.016",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.016",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Change detection",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7253009376",
-  "title": "Characterization of urban trees with deep learning Techniques in Pabna Municipality of Bangladesh",
-  "authors": [
-   "Md. Sabbir Islam",
-   "Md Rahedul Islam"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-19",
-  "doi": "10.1016/j.jag.2026.105736",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105736",
-  "abstract": "City-wide canopy mapping from satellite imagery is limited by the mismatch between crown and pixel size. In fragmented canopy a crown fills only part of a coarse pixel and this causes systematic over- or under-estimation. This study develops and tests a cross-resolution transfer workflow in which deep learning segmentation of 2.6 cm UAV imagery creates the training reference for 3 m satellite models. A small UAV survey therefore replaces the ground-based tree inventory as the training reference. The workflow was tested in the built-up core of Pabna Municipality (1,081.33 ha in 15 wards) which is an unplanned and data-scarce secondary city in Bangladesh. Four architectures (U-Net, DeepLabV3+, Mask2Former and SegFormer) were compared with and without an excess-green band. SegFormer reached an F1-score of 0.878 in the independent field test (0.944 with the original random split) and the added band gave no measurable gain. On PlanetScope SuperDove imagery the best UAV-trained model was a sub-pixel model (F1-score 0.488 at 1 m). Indicative bias-corrected canopy cover was 17.3% to 24.3% (187 to 263 ha). Allometric models with UAV crown height and diameter gave 21.6 to 50.9 Mg of above-ground biomass per hectare of canopy. The indicative study-area total was 5,160 to 12,720 Mg of biomass and 2,420 to 5,980 Mg of carbon. Canopy cover varied 2.6-fold across wards from 10.6% to 27.2%. The UAV stage transfers well between the three fields with only 33.4 ha of survey but city-wide mapping needs sub-metre imagery or more UAV fields.",
-  "citation_count": 0,
-  "concepts": [
-   "Canopy",
-   "Crown (dentistry)",
-   "Remote sensing"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7253032477",
-  "title": "Corrigendum to “From points to moments: A point-guided detection transformer for Video Moment Retrieval” [Pattern Recognition 183 (2027) 115163]",
-  "authors": [
-   "Yuzhe Li",
-   "Wenwen Yu",
-   "Yingying Zhu"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-19",
-  "doi": "10.1016/j.patcog.2026.115556",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115556",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Transformer",
-   "Moment (physics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7253042155",
-  "title": "MultiConSeg: Multi-level constraint learning for weakly supervised thyroid nodule segmentation",
-  "authors": [
-   "Jianning Chi",
-   "Zelan Li",
-   "Geng Lin",
-   "Mingyang Sun",
-   "Ying Huang",
-   "Tong Jia"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-19",
-  "doi": "10.1016/j.patcog.2026.115559",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115559",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Segmentation",
-   "Artificial intelligence",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252708291",
-  "title": "Cross-scale YOLO for detecting sinkhole-related deformation in wrapped InSAR interferograms along the Dead Sea",
-  "authors": [
-   "Lingjie Zhu",
-   "Wenbin Xu",
-   "Lei Xie",
-   "Tianbao Huo",
-   "Kun Jiang",
-   "Jinheng Liu",
-   "Ran Novitsky Nof"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-18",
-  "doi": "10.1016/j.rse.2026.115837",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115837",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Interferometric synthetic aperture radar",
-   "Geology",
-   "Remote sensing"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7252844174",
-  "title": "Evaluating single- and multi-step upscaling strategies for wall-to-wall aboveground carbon mapping in the Brazilian Cerrado from multi-source remote sensing data",
-  "authors": [
-   "Fabiano Rodrigues Pereira",
-   "Ana Paula Dalla Côrte",
-   "Denis Ribeiro do Valle",
-   "César Alvites",
-   "Thaís Chaves Almeida",
-   "Andrew Thomas Hudak",
-   "Inácio Thomaz Bueno",
-   "Eben North Broadbent",
-   "Carine Klauberg",
-   "Caio Hamamura",
-   "José Augusto Spiazzi Favarin",
-   "Lucas Bielak Rezende",
-   "Gabriel Máximo da Silva",
-   "Rodrigo Vieira Leite",
-   "Angélica M. Almeyda Zambrano",
-   "Rafael Izbicki",
-   "Carlos Alberto Silva"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-18",
-  "doi": "10.1016/j.rse.2026.115834",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115834",
-  "abstract": "Aboveground carbon (AGC) mapping in tropical savannas is challenging due to structural heterogeneity, sparse woody cover, and scale mismatches between field and remote sensing data. Although multistep upscaling approaches that integrate intermediate-scale remote sensing observations are increasingly used, the conditions under which they outperform direct field-to-satellite models remain insufficiently understood. This study evaluates the performance of single-step and multistep upscaling approaches for AGC estimation using simulation experiments and an empirical case study across the Brazilian tropical savanna (Cerrado). Simulations were designed to isolate the effects of two key factors influencing upscaling performance: the predictive quality of the first-stage model and the degree of covariate shift between calibration data and the prediction domain. These insights were then tested using field data, UAS-LiDAR, simulated GEDI observations, and optical and SAR satellite data to map surface, canopy, and total AGC across the Cerrado at 30 m spatial resolution, with pixel-level uncertainty quantified using conformalized predictive intervals. Simulation results show that multistep upscaling outperforms single-step approaches when first-stage models exhibit strong predictive relationships with AGC and covariate shift is pronounced. Empirical results corroborate these patterns: UAS-LiDAR–based multistep models produced the most robust and spatially transferable estimates for canopy and total carbon, whereas single-step models performed best for surface carbon. GEDI-based multistep approaches improved regional scalability but exhibited higher bias. The proposed diagnostic framework for evaluating first-stage model performance and detecting covariate shift provides a transferable approach to evaluate the feasibility of upscaling approaches and can support broader applications of orbital sensors.",
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Covariate",
-   "Environmental science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "三维与几何"
   ],
   "is_own": false
  }
