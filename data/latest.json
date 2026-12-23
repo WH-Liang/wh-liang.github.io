@@ -1,99 +1,27 @@
 [
  {
-  "id": "openalex:W7253143621",
-  "title": "Improving near-real-time global snow depth retrieval from AMSR2 data using Machine Learning and Explainable AI",
+  "id": "openalex:W7253871063",
+  "title": "High-resolution global coastal sea surface salinity estimation using a knowledge-transfer Transformer: Bridging polar-orbiting and geostationary satellite observations",
   "authors": [
-   "Kehan Yang",
-   "Sujay V. Kumar",
-   "Goutam Konapala",
-   "Justin M. Pflug",
-   "Carrie M. Vuyovich",
-   "Ehsan Jalilvand",
-   "Yeosang Yoon",
-   "Jerry W. Wegiel"
+   "So-Hyun Kim",
+   "Sihun Jung",
+   "Eunna Jang",
+   "Jungho Im"
   ],
   "venue": "Remote Sensing of Environment",
   "venue_short": "RSE",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-20",
-  "doi": "10.1016/j.rse.2026.115817",
+  "date": "2026-12-22",
+  "doi": "10.1016/j.rse.2026.115832",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115817",
+  "url": "https://doi.org/10.1016/j.rse.2026.115832",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "Snow",
    "Remote sensing",
-   "Radiometer"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7166067219",
-  "title": "SatSplatDiff: Geometry-preserving generative refinement for high-fidelity satellite Gaussian Splatting",
-  "authors": [
-   "Jiyong Kim",
-   "Shuang Song",
-   "Ronjgun Qin"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-20",
-  "doi": "10.1016/j.isprsjprs.2026.11.053",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.11.053",
-  "abstract": "Gaussian Splatting has been recently explored for satellite 3D reconstruction, demonstrating flexibility and efficiency in representing radiometrically diverse satellite scenes. However, the limited top viewpoint of satellite imagery results in insufficient supervision on building facades, leaving surface holes and degraded visual fidelity. Generative refinement, which leverages pretrained generative priors to iteratively refine and update the rendered images used as supervision targets, has recently been investigated to improve the visual fidelity of Gaussian-rendered images. However, since these models refine each view independently, the resulting images can generate hallucinations and break photo-consistency, leading to geometric degradation. To address these limitations, we propose SatSplatDiff, which aims to minimize geometric degradation prevalent in generative refinement. Building on photogrammetric digital surface model (DSM) initialization and 2DGS-based shadow casting established in our prior work SatSplat, we first introduce monocular depth supervision and multi-scale geometric refinement to establish a geometrically accurate and well-regularized surface representation. We then apply shadow-guided generative refinement, where calculated shadow maps guide the Gaussians to maintain consistency with the underlying geometry, improving visual fidelity while reducing geometric degradation. Extensive evaluations on the MVS3DM and DFC2019 datasets demonstrate state-of-the-art performance, reducing geometric MAE r e g by up to 13.4% and improving visual fidelity (FID-CLIP) by 28%–45% over existing baselines. Our project page is available at https://gdaosu.github.io/SatSplatDiff .",
-  "citation_count": 2,
-  "concepts": [
-   "Computer science",
-   "Initialization",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7253198982",
-  "title": "A multi-source framework for vessel trajectory prediction with AIS and SAR via prior-guided bridging and iTransformer-based multi-feature learning",
-  "authors": [
-   "Haochuan Wang",
-   "Wei Yang",
-   "Hongcheng Zeng",
-   "Xiaoyu Song",
-   "Bing Swen Sun",
-   "Yamin Wang",
-   "Guanhe Lin",
-   "Yongchen Pan",
-   "Jie Chen"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-20",
-  "doi": "10.1016/j.isprsjprs.2026.12.025",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.025",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Trajectory",
-   "Residual",
-   "Computer science"
+   "Geostationary orbit",
+   "Bridging (networking)"
   ],
   "source": "openalex",
   "topics": [
@@ -103,167 +31,239 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7253357575",
-  "title": "Hyperspectral data in the realm of Geospatial Foundation Models: A systematic review of spectral feature extraction and integration strategies",
+  "id": "arxiv:2612.36156v1",
+  "title": "Active 3D Visuomotor Problem-Solving: Block-Copying Revisited",
   "authors": [
-   "Julia Anna Leonardi",
-   "Alberto Vavassori",
-   "Valerio Marsocci",
-   "Maria Antonia Brovelli"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-20",
-  "doi": "10.1016/j.isprsjprs.2026.12.015",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006416/pdf",
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.015",
-  "abstract": "Hyperspectral imagery (HSI) is a rich source of information about the state of the Earth, enabling precise assessment of environmental parameters that are difficult to capture using other sensors, such as precise soil composition, vegetation health, and greenhouse gas emissions. Its ability to capture fine-grained spectral details makes it a valuable tool for Earth observation and climate change monitoring. However, efficiently extracting and interpreting the vast amount of information contained in HSI data remains a major challenge. Recent advances in artificial intelligence for remote sensing have transformed how HSI data is processed and analysed. Geospatial Foundation Models (GFMs) have emerged as powerful frameworks capable of supporting multiple downstream applications without extensive retraining. Thus, the integration of HSI data into GFMs offers the potential for scalable, automated environmental monitoring and deeper insights into Earth’s ecosystems. This review focuses on spectral and spectral-spatial feature extraction techniques for HSI and examines the strategies available for integrating them into GFM pipelines. It identifies key challenges that limit their integration, addressing both data-level issues, such as the scarcity of benchmark HSI datasets designed for deep learning and GFM evaluation, and algorithm-level challenges, including effective strategies for incorporating HSI into GFM workflows. Following the PRISMA reporting framework, the review summarises the state of the art, highlights open research questions, and outlines future directions for achieving efficient, trustworthy, and transparent best practices for the integration of HSI data within GFM frameworks. The findings underscore the need for standardised datasets and unified modelling strategies to fully leverage the potential of HSI in large-scale geospatial analysis and transparent development of deep learning methods.",
-  "citation_count": 0,
-  "concepts": [
-   "Geospatial analysis",
-   "Hyperspectral imaging",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7253664447",
-  "title": "DeblurSplats: Locally adaptive 3D Gaussian Splatting for camera motion deblurring",
-  "authors": [
-   "Haibing Liu",
-   "Qingsong Yan",
-   "Yulong Chen",
-   "Shihan Chen",
-   "Wubiao Huang",
-   "Huchen Li",
-   "Zizhen Chen",
-   "Fei Deng"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-20",
-  "doi": "10.1016/j.isprsjprs.2026.12.033",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.033",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Deblurring",
-   "Computer vision",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.31368v1",
-  "title": "A Graded Delegation Architecture for Agentic Commerce",
-  "authors": [
-   "Chi-Jen Wu",
-   "Yun-Chien Lin",
-   "Ying-Hsin Lu",
-   "Yi-Hsuan Wang"
+   "Markus D. Solbach",
+   "Mohit Goyal",
+   "Sakar Khattar",
+   "Jayant Varma",
+   "Bjorn Vlaskamp",
+   "Konstantine Tsotsos",
+   "John K. Tsotsos"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.31368v1",
-  "url": "https://arxiv.org/abs/2612.31368v1",
-  "abstract": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an architecture for graded delegation. A deployment is located by three observable axes: decision authority, execution autonomy, and exception authority. The axes order deployments only partially, so two configurations that delegate more control on different axes remain incomparable; six canonical profiles mark recognizable points in that space. We develop three results over this model. First, a policy layer can be built that binds the human principal as well as the agent: widening is allowed only on a governance channel with a deliberate delay and an out-of-band authenticator, which bounds what an adversary obtains by deceiving the principal for less than that delay. Second, a delegation level can be stated as a conjunction of predicates over an issued token and a decision record, so that an auditor decides a level claim by issuing requests, reading logs, and injecting a deviation, against an operator that runs the code it publishes. Third, exception authority bounds the remedies admissible after an irreversible commitment independently of the bound on ordinary action; no single autonomy parameter orders the two. The design is derived one constraint at a time, each stated with the requirement it satisfies and the quality attribute it degrades. A testbed implementing the design certifies level claims, injects outages and deviations, measures the cost of enforcement, and compares four agent arms under live models.",
+  "pdf": "https://arxiv.org/pdf/2612.36156v1",
+  "url": "https://arxiv.org/abs/2612.36156v1",
+  "abstract": "Although humans and now machines (let alone many animals) can perform interesting and useful visual tasks using single images as the only input, the full breadth of human visual intelligence depends on our dynamic connection with the physical world around us. We both visually probe our 3D world and manipulate its spatial geometry depending on how we seek to achieve our goals. This study, extending the seminal work of the Ballard-Hayhoe lab and collaborators, investigates human visual problem-solving for a 3D block copying task in both static and dynamic settings. Subjects were required to create an identical copy of a magnetic block model. Building blocks were provided, untethered subjects were free to move around the test apparatus as they wished, and all eye and head movements were recorded as were both hands. The platform supporting the model and blocks could be static or rotated at variable speeds. Analyzing performance, oculomotor metrics, and kinematics reveals that some past findings are confirmed, others have contrary evidence, and several new findings, observable only when human subjects solve visuomotor problems unimpeded and freely in a fully 3D and navigable physical setup, are surprising. Together, these complement and extend the conclusions of many past authors that behavior sequences are instances of particular visuomotor algorithms that seek out task related data during the performance of visuomotor tasks. Performing this classic task in a full 3D, dynamic, environment using both hands has revealed the full breadth of human behavior needed for its solution.",
   "citation_count": 0,
   "concepts": [
-   "cs.MA",
-   "cs.AI"
+   "q-bio.NC",
+   "cs.CV",
+   "cs.RO"
   ],
-  "arxiv_id": "2612.31368v1",
+  "arxiv_id": "2612.36156v1",
   "source": "arxiv",
-  "topics": [],
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
   "is_own": false
  },
  {
-  "id": "openalex:W7253001276",
-  "title": "A hybrid fusion method integrating spectrally guided deep learning of weights into spatially nonstationary regression for land surface temperature estimation in heterogeneous regions under land-cover change",
+  "id": "arxiv:2612.36153v1",
+  "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
   "authors": [
-   "Laifu Zhang",
-   "Sensen Wu",
-   "Peng Fu",
-   "Haiping Xia",
-   "Yiming Yan",
-   "Fei Xu",
-   "Haoyu Jing",
-   "Jinling Quan",
-   "Huanfeng Shen",
-   "Bo Huang",
-   "Zhenhong Du"
+   "Donghwan Kim",
+   "Taewook Kang",
+   "Hyeonbeom Choi",
+   "Jonghyun Choi",
+   "Tae-Kyun Kim"
   ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-19",
-  "doi": "10.1016/j.rse.2026.115831",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115831",
-  "abstract": null,
+  "date": "2026-12-22",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.36153v1",
+  "url": "https://arxiv.org/abs/2612.36153v1",
+  "abstract": "Test-time scaling (TTS) has recently emerged as a powerful paradigm for improving Vision-Language-Action (VLA) models without requiring expensive fine-tuning. However, existing TTS approaches typically rely on training external verifiers or are strictly limited to autoregressive action decoders. To address these limitations, we introduce Likelihood-Based Visual Prompting (LVP), a training-free, verifier-free test-time scaling framework and reveal that generalist VLA policies can serve as their own inherent verifiers. LVP first projects action candidates directly into the 2D image space via perspective-aware action projection, overlaying future trajectory and gripper poses as structured visual prompts. We then reframe action verification as an evaluative Visual Question Answering (VQA) task. By prompting the VLA to evaluate the quality of the visually prompted action via a multiple-choice question (e.g., grading the action from \"Poor\" to \"Excellent\"), we leverage the model's internal conditional token likelihoods to compute an expected action quality score for candidate ranking. Furthermore, we introduce an attention-guided token pruning mechanism to alleviate the computational overhead of processing multi-sample visual prompts. By leveraging the visual attention maps generated during the action proposal stage, LVP dynamically discards task-irrelevant visual tokens during the verification phase. In the experiments, LVP improves autoregressive and diffusion/flow-matching based VLA models across diverse simulation and real-world benchmarks.",
   "citation_count": 0,
   "concepts": [
-   "Mean squared error",
-   "Remote sensing",
-   "Downscaling"
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
   ],
-  "source": "openalex",
+  "arxiv_id": "2612.36153v1",
+  "source": "arxiv",
   "topics": [
-   "遥感",
+   "计算机视觉",
+   "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.36132v1",
+  "title": "CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping",
+  "authors": [
+   "Zhufeng Xu",
+   "Henglei Lv",
+   "Bailin Deng",
+   "Yikang Ding",
+   "Xiaoqiang Liu",
+   "Guoxin Zhang",
+   "Hongbo Fu",
+   "Lin Gao"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-22",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.36132v1",
+  "url": "https://arxiv.org/abs/2612.36132v1",
+  "abstract": "When an egocentric camera moves as a hand manipulates an object, both motions change where the object appears in the frame. CHIME generates egocentric video from an initial image, 3D hand trajectories, and a target camera path. It expresses hand motion in a common reference frame and predicts how points visible in the initial image move during the interaction. CHIME projects those points into the target view and updates the positional encodings of the reference tokens. This lets the video generator use the initial appearance at locations that account for both scene motion and camera motion. We train the scene predictor and video generator jointly with reconstruction, temporal correspondence, and geometric losses. On EgoVid and EgoDex, CHIME achieves the best paired reconstruction scores, the lowest aligned joint error, and the lowest camera errors among the evaluated methods. In cross-scene transfer, CHIME achieves the lowest hand and rotation errors and ranks second on perceptual video quality. In free-camera generation, it follows new camera paths while retaining high agreement with the requested hand motion.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.36132v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.36122v1",
+  "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
+  "authors": [
+   "Binxu Wang",
+   "Jacob S. Prince",
+   "Margaret S. Livingstone",
+   "Talia Konkle",
+   "Cengiz Pehlevan"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-22",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.36122v1",
+  "url": "https://arxiv.org/abs/2612.36122v1",
+  "abstract": "Deep neural networks are increasingly used both as encoding models of visual cortex and as controllers that synthesize images to drive neural responses toward desired states. Recent in vivo experiments reveal a striking dissociation: models with nearly identical held-out accuracy can generate qualitatively different stimuli and differ sharply in control; across models, control performance is more closely associated with input-gradient structure than with predictive accuracy. We develop a geometric and analytical account of this phenomenon in a linear teacher-student model. The key is that control creates a self-generated distribution shift. Natural-image generalization, self-accentuation, and peer review evaluate the same fitted predictor under three different input distributions; correspondingly, their equal-error sets in weight space are ellipsoids, spheres, and hyperplanes. Using deterministic equivalents for ridge regression, we show that prediction-optimal and control-optimal regularization satisfy different spectral conditions, so cross-validation can leave large control error when responses are noisy and inputs are anisotropic. Extending the analysis to fixed linear feature maps, we construct a prediction-preserving gauge family with identical generalization and cross-validated regularization but arbitrarily different control. Control is most fragile when feature directions that survive regularization backpropagate into low-variance, high-spatial-frequency image directions. The resulting gradient-geometry factor extends to nonlinear networks as a Jacobian-based diagnostic and predicts across-model variation in in vivo control better than held-out prediction error. Thus predictive accuracy alone cannot certify control; the model's gradient geometry or generated stimuli must also be evaluated.",
+  "citation_count": 0,
+  "concepts": [
+   "q-bio.NC",
+   "cond-mat.dis-nn",
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.36122v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.36108v1",
+  "title": "Low-light Image Enhancement Using Chain-consistent Adversarial Networks",
+  "authors": [
+   "Minghao Liu",
+   "Jiahao Luo",
+   "Xiaohan Zhang",
+   "Yang Liu",
+   "James Davis"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-22",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.36108v1",
+  "url": "https://arxiv.org/abs/2612.36108v1",
+  "abstract": "The capability to generate clear and bright images in low light situations is crucial for photographers, engineers, and researchers. When it is not possible to modify the imaging conditions, an algorithm to enhance images is needed. Traditional methods require manually adjusting parameters to tune the image. Supervised learning methods need to collect a large amount of paired data for training. In this paper, we demonstrate an semi-supervised method for low light image enhancement, using a chain of cycle consistent generators. We show the effectiveness of our method by comparing it to existing image enhancement methods, both using standard image quality metrics and by using human perceptual judgements. We include an ablation study for features in our model. Our proposed method is computationally efficient and does not require paired training data.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.36108v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
    "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7253012928",
-  "title": "LWT-STF: A wavelet-transformer-based spatiotemporal fusion model with object-level spatial regularization for remote sensing images",
+  "id": "arxiv:2612.36105v1",
+  "title": "Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning",
   "authors": [
-   "Kedi Fang",
-   "Yubing Wang",
-   "Min Wang",
-   "Huaqi Gu",
-   "Yuan Zhang",
-   "Hai Liu"
+   "Yiyang Liu",
+   "Qifan Wang",
+   "James Chenhao Liang",
+   "Dongfang Liu",
+   "Ying Nian Wu",
+   "Heng Fan",
+   "Cheng Han"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-19",
-  "doi": "10.1016/j.isprsjprs.2026.12.031",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.031",
-  "abstract": null,
+  "date": "2026-12-22",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.36105v1",
+  "url": "https://arxiv.org/abs/2612.36105v1",
+  "abstract": "Multi-image reasoning requires multimodal large language models (MLLMs) to integrate visual evidence across images. However, how cross-image interaction shapes the visual representations used for generation remains unclear. We examine this interaction through visual Keys and Values, which govern how text queries attend to and aggregate visual information. We observe that cross-image interaction changes both components: disabling its induced change in either one lowers accuracy. Describing later-image Keys and Values as coefficients along directions defined by earlier images, we find that cross-image interaction makes more of these coefficients negative. Removing or reversing the negative reconstruction terms in the current representation progressively weakens support for the correct answer. This degradation serves as an effective reference branch for Key-Perturbed Contrastive Decoding (K-PCD) and Value-Perturbed Contrastive Decoding (V-PCD), two training-free methods that contrast original predictions against internally perturbed visual branches at inference time. Across seven models from three families and four multi-image benchmarks, K-PCD and V-PCD achieve the two highest average accuracies and outperform state-of-the-art baselines in cross-model average accuracy on three of four benchmarks. Code is available at https://github.com/comeandcode/Perturbed-KV-Contrastive-Decoding-MultiImage-MLLM.",
   "citation_count": 0,
   "concepts": [
-   "Smoothing",
-   "Remote sensing",
-   "Image fusion"
+   "cs.CV",
+   "cs.AI"
   ],
-  "source": "openalex",
+  "arxiv_id": "2612.36105v1",
+  "source": "arxiv",
   "topics": [
-   "遥感",
+   "计算机视觉",
+   "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.36088v1",
+  "title": "CausalCache: Aligning Computation with Action in Diffusion Policies",
+  "authors": [
+   "Qiang Zhou",
+   "Han-Yi Lin",
+   "Jianing Deng",
+   "Pan Wang",
+   "Yunmei Liu",
+   "Tianjin Huang",
+   "Qi Zhu",
+   "Jingtong Hu"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-22",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.36088v1",
+  "url": "https://arxiv.org/abs/2612.36088v1",
+  "abstract": "Accelerating diffusion robot policies requires identifying computation that can be reused without compromising control. Feature similarity offers a convenient signal, but overlooks how approximation errors are transformed before they reach the robot: the remaining denoising network can absorb or amplify a local perturbation, while robot kinematics can turn similar joint-command errors into different end-effector displacements and rotations. We therefore view cache allocation as preserving task-space fidelity rather than matching intermediate features. We introduce CausalCache, a training-free framework that compiles cache policies from these propagated task-space consequences. Single-block interventions recompute the full network suffix, and an end-effector pose (EE-Pose) objective measures the resulting position and orientation errors. A fixed-budget compiler minimizes the tail risk of intervention costs, while conditional pair refinement evaluates interacting changes in the context of the compiled policy. Calibration requires neither policy retraining nor task-success labels; deployment executes a frozen step-layer matrix with no online selection overhead. On RoboTwin2, CausalCache retains near-full task success with 76.7% block reuse, delivering 3.94x action-denoising and 2.83x complete-policy inference speedups. Eight calibration episodes perform comparably to forty, while SmolVLA experiments on a physical SO-101 demonstrate the advantage of task-space scoring across three manipulation tasks. These results establish propagated action consequences as a practical basis for allocating computation in diffusion robot policies.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.RO",
+   "cs.AI",
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.36088v1",
+  "source": "arxiv",
+  "topics": [
    "计算机视觉",
    "机器学习"
   ],
