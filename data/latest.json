@@ -1,63 +1,94 @@
 [
  {
-  "id": "openalex:W7253871063",
-  "title": "High-resolution global coastal sea surface salinity estimation using a knowledge-transfer Transformer: Bridging polar-orbiting and geostationary satellite observations",
+  "id": "arxiv:2612.38309v1",
+  "title": "Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting",
   "authors": [
-   "So-Hyun Kim",
-   "Sihun Jung",
-   "Eunna Jang",
-   "Jungho Im"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-22",
-  "doi": "10.1016/j.rse.2026.115832",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115832",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Geostationary orbit",
-   "Bridging (networking)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.36156v1",
-  "title": "Active 3D Visuomotor Problem-Solving: Block-Copying Revisited",
-  "authors": [
-   "Markus D. Solbach",
-   "Mohit Goyal",
-   "Sakar Khattar",
-   "Jayant Varma",
-   "Bjorn Vlaskamp",
-   "Konstantine Tsotsos",
-   "John K. Tsotsos"
+   "Wenzhi Yao",
+   "Ziteng Liu",
+   "Chenghong Zhang",
+   "Dongdong He",
+   "Zhichen Liu",
+   "Wenpeng Gao",
+   "Yili Fu"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.36156v1",
-  "url": "https://arxiv.org/abs/2612.36156v1",
-  "abstract": "Although humans and now machines (let alone many animals) can perform interesting and useful visual tasks using single images as the only input, the full breadth of human visual intelligence depends on our dynamic connection with the physical world around us. We both visually probe our 3D world and manipulate its spatial geometry depending on how we seek to achieve our goals. This study, extending the seminal work of the Ballard-Hayhoe lab and collaborators, investigates human visual problem-solving for a 3D block copying task in both static and dynamic settings. Subjects were required to create an identical copy of a magnetic block model. Building blocks were provided, untethered subjects were free to move around the test apparatus as they wished, and all eye and head movements were recorded as were both hands. The platform supporting the model and blocks could be static or rotated at variable speeds. Analyzing performance, oculomotor metrics, and kinematics reveals that some past findings are confirmed, others have contrary evidence, and several new findings, observable only when human subjects solve visuomotor problems unimpeded and freely in a fully 3D and navigable physical setup, are surprising. Together, these complement and extend the conclusions of many past authors that behavior sequences are instances of particular visuomotor algorithms that seek out task related data during the performance of visuomotor tasks. Performing this classic task in a full 3D, dynamic, environment using both hands has revealed the full breadth of human behavior needed for its solution.",
+  "pdf": "https://arxiv.org/pdf/2612.38309v1",
+  "url": "https://arxiv.org/abs/2612.38309v1",
+  "abstract": "Surgical instruments frequently obstruct the endoscopic field of view, impairing visualization and increasing procedural risk. Joint image and depth inpainting can support the reconstruction of occluded scenes, but existing methods often require substantial computation, large datasets, or per-scene retraining. We present a tracking-guided online framework for 3D surgical scene reconstruction that combines a multi-task network for depth estimation and instrument segmentation with parallel inpainting pathways. A segmentation-prior embedded motion tracking (SPMA) module accelerates tissue deformation tracking, improving processing speed by 14.7% over the baseline. Inter-frame motion information is exploited through a piecewise affine deformation model and Poisson fusion, without bidirectional optical flow estimation. Experiments on synthetic and real endoscopic datasets show that the framework runs at 15.58 frames per second and achieves competitive image and depth inpainting performance. The method enables occlusion-free 3D scene reconstruction without per-scene retraining, supporting online surgical visualization.",
   "citation_count": 0,
   "concepts": [
-   "q-bio.NC",
-   "cs.CV",
-   "cs.RO"
+   "cs.CV"
   ],
-  "arxiv_id": "2612.36156v1",
+  "arxiv_id": "2612.38309v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.38307v1",
+  "title": "MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
+  "authors": [
+   "Pin-Yen Chiu",
+   "Jiang Liu",
+   "Jun-Cheng Chen"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-23",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.38307v1",
+  "url": "https://arxiv.org/abs/2612.38307v1",
+  "abstract": "Video world models must preserve scene identity and physical state evolution even when a scene is temporarily unobserved. Current video generators often freeze or reset hidden processes, while memories of past observations do not explicitly specify how those processes should advance. We present \\textbf{MemReVeil}, an \\emph{agentic framework} for out-of-sight video generation that integrates \\emph{predictive multimodal memory} with \\emph{recursive self-improvement (RSI)}. Predictive memory extrapolates a future state from observed dynamics and encodes it as text and an end frame edited from the latest visible frame. The text specifies expected evolution; the edited frame visualizes the predicted future state while preserving scene identity. Together, they guide the video generator toward the predicted state. The RSI loop automatically optimizes the generation pipeline end to end at inference time: it evaluates generated videos, diagnoses failures, and revises prompts, state predictions, or rendered end frames. Each revised video is re-evaluated, with feedback retained across rounds. On 30 randomly sampled full-occlusion STEVO-Bench tasks evaluated with two-segment generation, MemReVeil achieves 27\\% joint success, compared with 14\\% for the strongest baseline and 13\\% for the fine-tuned ReMind under our evaluation protocol. A user study also shows that participants prefer MemReVeil over every baseline. On a separate set of tasks with human annotations, among repaired cases with independently confirmed initial defects, its RSI resolves the diagnosed defect in 46\\% of cases with automatic diagnosis and 86\\% with human diagnosis.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.38307v1",
+  "source": "arxiv",
+  "topics": [
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.38305v1",
+  "title": "4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors",
+  "authors": [
+   "Xuezhen Wang",
+   "Yapeng Meng",
+   "Li Ma",
+   "Yuguo Chen",
+   "Xiangru Chen",
+   "Yihan Lin",
+   "Zheyu Yang",
+   "Pedro V. Sander",
+   "Rong Zhao"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-23",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.38305v1",
+  "url": "https://arxiv.org/abs/2612.38305v1",
+  "abstract": "High-speed 4D reconstruction demands high temporal resolution, yet standard cameras suffer from exposure motion blur and large inter-frame displacements, requiring both deblurring and temporal interpolation. While high-speed cameras alleviate these issues, their bandwidth and power consumption limit practical use. The Complementary Vision Sensor (CVS) addresses this by pairing a standard RGB stream with hardware-synchronized spatial difference ($SD$) and temporal difference ($TD$) signals. We present a feed-forward framework that jointly reconstructs camera poses, depth, scene motion, and dynamic 3D Gaussians from consecutive blurry RGB frames and CVS differential measurements. Our feature encoder first deblurs RGB endpoints using exposure-time $TD$ and $SD$ signals to obtain deblurred representations, and then queries them with inter-frame $SD$ streams to interpolate dense temporal tokens. To improve generalization on real captures, beyond 3D-annotated datasets, we leverage unlabeled videos regularized by pseudo-labels from foundation models and differentiable rendering. Evaluations on synthetic benchmarks and real CVS captures achieve state-of-the-art performance, outperforming both RGB reconstruction baselines and CVS-guided multi-stage pipelines across all tasks.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.38305v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -66,131 +97,96 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.36153v1",
-  "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
+  "id": "arxiv:2612.38300v1",
+  "title": "HP-PLL: Hyperspherical Prototype-Based Partial-Label Learning with Geometry-Induced Concentration Supervision",
   "authors": [
-   "Donghwan Kim",
-   "Taewook Kang",
-   "Hyeonbeom Choi",
-   "Jonghyun Choi",
-   "Tae-Kyun Kim"
+   "Xiaowen Yan",
+   "Xiaohui Zhong",
+   "Kangrui Ren",
+   "Jiangnan Li",
+   "Linqing Huang",
+   "Jinfu Fan",
+   "Min Gan",
+   "C. L. Philip Chen"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.36153v1",
-  "url": "https://arxiv.org/abs/2612.36153v1",
-  "abstract": "Test-time scaling (TTS) has recently emerged as a powerful paradigm for improving Vision-Language-Action (VLA) models without requiring expensive fine-tuning. However, existing TTS approaches typically rely on training external verifiers or are strictly limited to autoregressive action decoders. To address these limitations, we introduce Likelihood-Based Visual Prompting (LVP), a training-free, verifier-free test-time scaling framework and reveal that generalist VLA policies can serve as their own inherent verifiers. LVP first projects action candidates directly into the 2D image space via perspective-aware action projection, overlaying future trajectory and gripper poses as structured visual prompts. We then reframe action verification as an evaluative Visual Question Answering (VQA) task. By prompting the VLA to evaluate the quality of the visually prompted action via a multiple-choice question (e.g., grading the action from \"Poor\" to \"Excellent\"), we leverage the model's internal conditional token likelihoods to compute an expected action quality score for candidate ranking. Furthermore, we introduce an attention-guided token pruning mechanism to alleviate the computational overhead of processing multi-sample visual prompts. By leveraging the visual attention maps generated during the action proposal stage, LVP dynamically discards task-irrelevant visual tokens during the verification phase. In the experiments, LVP improves autoregressive and diffusion/flow-matching based VLA models across diverse simulation and real-world benchmarks.",
+  "pdf": "https://arxiv.org/pdf/2612.38300v1",
+  "url": "https://arxiv.org/abs/2612.38300v1",
+  "abstract": "In partial label learning (PLL), each instance is associated with a candidate label set containing the unknown ground-truth label. A key challenge is ambiguity-aware control of posterior sharpness, since instances with different ambiguity levels should not be assigned posteriors with the same degree of concentration. Existing methods mainly rely on label refinement and confidence updating, but lack an explicit mechanism to regulate prediction sharpness according to candidate structure. In this work, we propose a hyperspherical prototype-based PLL framework that models candidate ambiguity from prototype geometry. We normalize features and class prototypes onto the unit hypersphere and build a von Mises-Fisher-inspired classifier with an instance-wise concentration parameter to adaptively control posterior sharpness. We further characterize candidate ambiguity through the coherence of candidate prototype directions and derive a geometry-induced concentration signal to supervise its learning. By explicitly coupling prediction sharpness with candidate geometry, the proposed method enables geometry-aware disambiguation beyond conventional label-space refinement. Experiments on real-world and synthesized benchmark datasets demonstrate stable and competitive performance, including the best results in 14 out of 15 synthesized ambiguity settings.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.38300v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.38290v1",
+  "title": "QIRTrack: Quality-Identity Routing for Single Object Tracking",
+  "authors": [
+   "Yuanxi Dong",
+   "Chujie Wang",
+   "Shenghua Fan",
+   "Xi Chen",
+   "Chu He"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-23",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.38290v1",
+  "url": "https://arxiv.org/abs/2612.38290v1",
+  "abstract": "Single object tracking localises a specified target throughout a video. Yet trackers can remain confident during persistent localisation errors, termed confident drift. Existing vision language trackers may trigger semantic intervention too late. Moreover, combining localisation quality and identity evidence into a single confidence score can conceal their informative agreement and conflict. To address these issues, we propose QIRTrack, a selective external verification and recovery framework for mitigating confident drift. It comprises two complementary components: a Bounding Box Quality Predictor (BQP), which estimates localisation quality from visual features, causal trajectories and box geometry to determine when semantic verification is needed; and a Quadrant-based Intervention Controller (QIC), which organises quality estimates and multimodal large language model identity judgements into four quadrants, exploiting their agreement and conflict to guide recovery. Candidate verification guards state updates, while a protected identity codebook maintains reliable historical references for future checks. Experiments across three benchmarks and three trackers show improved tracking accuracy and reduced confident drift, with 18.22% fewer error frames within fixed confident drift events on LaSOT with ARTrackV2-B256.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.38290v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.38261v1",
+  "title": "Mismatch Reveals Reliability: Robust Multi-View Learning against Test-Time View Noise",
+  "authors": [
+   "Changhao He",
+   "Yanglin Feng",
+   "Peng Hu",
+   "Xi Peng"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-23",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.38261v1",
+  "url": "https://arxiv.org/abs/2612.38261v1",
+  "abstract": "Multi-view learning enhances predictive performance by integrating complementary information from multiple sources. However, real-world systems may encounter various forms of interference during operation, including view semantic mismatches and view quality degradation, i.e., test-time view noise. Learning to assess reliability across such disturbances is challenging because possible test-time noise cannot be exhaustively anticipated. To address this, we propose Mismatch Reveals Reliability (MRR), a framework that learns to estimate view reliability from controlled mismatches and can generalize to hybrid test-time noisy scenarios. Specifically, MRR constructs controlled correspondence perturbations by replacing selected views with observations from other labeled samples, revealing task-consistency targets through source-to-target label agreement without additional annotations. Guided by these targets, a contextual estimator learns view reliability from view-specific predictive distributions and cross-view prediction discrepancies, with distribution-matching and count losses supervising relative allocation and total mass, respectively. To regulate how strongly these estimates influence prediction, hesitation-aware adaptive fusion balances reliability-weighted and uniform aggregation using statistics of normalized reliability allocations. Our theoretical analysis establishes loss-driven reliability guarantees under correspondence perturbations and provides a local stability analysis of how the resulting reliability rankings can transfer to unseen quality degradation scenarios. Experiments on three types of multi-view benchmarks demonstrate that MRR achieves great robustness and superior performance across noisy correspondence, image corruption, text degradation, and a hybrid of them, supporting the use of controlled mismatches as a transferable source of reliability supervision.",
   "citation_count": 0,
   "concepts": [
    "cs.CV",
-   "cs.AI",
    "cs.LG"
   ],
-  "arxiv_id": "2612.36153v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.36132v1",
-  "title": "CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping",
-  "authors": [
-   "Zhufeng Xu",
-   "Henglei Lv",
-   "Bailin Deng",
-   "Yikang Ding",
-   "Xiaoqiang Liu",
-   "Guoxin Zhang",
-   "Hongbo Fu",
-   "Lin Gao"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-22",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.36132v1",
-  "url": "https://arxiv.org/abs/2612.36132v1",
-  "abstract": "When an egocentric camera moves as a hand manipulates an object, both motions change where the object appears in the frame. CHIME generates egocentric video from an initial image, 3D hand trajectories, and a target camera path. It expresses hand motion in a common reference frame and predicts how points visible in the initial image move during the interaction. CHIME projects those points into the target view and updates the positional encodings of the reference tokens. This lets the video generator use the initial appearance at locations that account for both scene motion and camera motion. We train the scene predictor and video generator jointly with reconstruction, temporal correspondence, and geometric losses. On EgoVid and EgoDex, CHIME achieves the best paired reconstruction scores, the lowest aligned joint error, and the lowest camera errors among the evaluated methods. In cross-scene transfer, CHIME achieves the lowest hand and rotation errors and ranks second on perceptual video quality. In free-camera generation, it follows new camera paths while retaining high agreement with the requested hand motion.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.36132v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.36122v1",
-  "title": "When Good Brain Predictors Make Bad Brain Controllers: A Regression Theory of Prediction-Control Dissociation",
-  "authors": [
-   "Binxu Wang",
-   "Jacob S. Prince",
-   "Margaret S. Livingstone",
-   "Talia Konkle",
-   "Cengiz Pehlevan"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-22",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.36122v1",
-  "url": "https://arxiv.org/abs/2612.36122v1",
-  "abstract": "Deep neural networks are increasingly used both as encoding models of visual cortex and as controllers that synthesize images to drive neural responses toward desired states. Recent in vivo experiments reveal a striking dissociation: models with nearly identical held-out accuracy can generate qualitatively different stimuli and differ sharply in control; across models, control performance is more closely associated with input-gradient structure than with predictive accuracy. We develop a geometric and analytical account of this phenomenon in a linear teacher-student model. The key is that control creates a self-generated distribution shift. Natural-image generalization, self-accentuation, and peer review evaluate the same fitted predictor under three different input distributions; correspondingly, their equal-error sets in weight space are ellipsoids, spheres, and hyperplanes. Using deterministic equivalents for ridge regression, we show that prediction-optimal and control-optimal regularization satisfy different spectral conditions, so cross-validation can leave large control error when responses are noisy and inputs are anisotropic. Extending the analysis to fixed linear feature maps, we construct a prediction-preserving gauge family with identical generalization and cross-validated regularization but arbitrarily different control. Control is most fragile when feature directions that survive regularization backpropagate into low-variance, high-spatial-frequency image directions. The resulting gradient-geometry factor extends to nonlinear networks as a Jacobian-based diagnostic and predicts across-model variation in in vivo control better than held-out prediction error. Thus predictive accuracy alone cannot certify control; the model's gradient geometry or generated stimuli must also be evaluated.",
-  "citation_count": 0,
-  "concepts": [
-   "q-bio.NC",
-   "cond-mat.dis-nn",
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.36122v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.36108v1",
-  "title": "Low-light Image Enhancement Using Chain-consistent Adversarial Networks",
-  "authors": [
-   "Minghao Liu",
-   "Jiahao Luo",
-   "Xiaohan Zhang",
-   "Yang Liu",
-   "James Davis"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-22",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.36108v1",
-  "url": "https://arxiv.org/abs/2612.36108v1",
-  "abstract": "The capability to generate clear and bright images in low light situations is crucial for photographers, engineers, and researchers. When it is not possible to modify the imaging conditions, an algorithm to enhance images is needed. Traditional methods require manually adjusting parameters to tune the image. Supervised learning methods need to collect a large amount of paired data for training. In this paper, we demonstrate an semi-supervised method for low light image enhancement, using a chain of cycle consistent generators. We show the effectiveness of our method by comparing it to existing image enhancement methods, both using standard image quality metrics and by using human perceptual judgements. We include an ablation study for features in our model. Our proposed method is computationally efficient and does not require paired training data.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.36108v1",
+  "arxiv_id": "2612.38261v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -199,73 +195,64 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.36105v1",
-  "title": "Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning",
+  "id": "arxiv:2612.38254v1",
+  "title": "Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
   "authors": [
-   "Yiyang Liu",
-   "Qifan Wang",
-   "James Chenhao Liang",
-   "Dongfang Liu",
-   "Ying Nian Wu",
-   "Heng Fan",
-   "Cheng Han"
+   "Xuehan Hou",
+   "Meng Fan",
+   "Pengchong Qiao",
+   "Zesen Cheng",
+   "Yian Zhao",
+   "Lei Zhu",
+   "Kaiwen Cheng",
+   "Chang Liu",
+   "Jie Chen"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.36105v1",
-  "url": "https://arxiv.org/abs/2612.36105v1",
-  "abstract": "Multi-image reasoning requires multimodal large language models (MLLMs) to integrate visual evidence across images. However, how cross-image interaction shapes the visual representations used for generation remains unclear. We examine this interaction through visual Keys and Values, which govern how text queries attend to and aggregate visual information. We observe that cross-image interaction changes both components: disabling its induced change in either one lowers accuracy. Describing later-image Keys and Values as coefficients along directions defined by earlier images, we find that cross-image interaction makes more of these coefficients negative. Removing or reversing the negative reconstruction terms in the current representation progressively weakens support for the correct answer. This degradation serves as an effective reference branch for Key-Perturbed Contrastive Decoding (K-PCD) and Value-Perturbed Contrastive Decoding (V-PCD), two training-free methods that contrast original predictions against internally perturbed visual branches at inference time. Across seven models from three families and four multi-image benchmarks, K-PCD and V-PCD achieve the two highest average accuracies and outperform state-of-the-art baselines in cross-model average accuracy on three of four benchmarks. Code is available at https://github.com/comeandcode/Perturbed-KV-Contrastive-Decoding-MultiImage-MLLM.",
+  "pdf": "https://arxiv.org/pdf/2612.38254v1",
+  "url": "https://arxiv.org/abs/2612.38254v1",
+  "abstract": "First-last frame video generation has recently gained significant attention. It enables coherent motion generation between specified first and last frames. However, this approach suffers from semantic degradation in intermediate frames, causing scene distortion and subject deformation that undermine temporal consistency. To address this issue, we introduce Anchor Frame Bridging (AFB), a novel plug-and-play method that explicitly bridges semantic continuity from boundary frames to intermediate frames, offering training-free adaptability and generalizability. By adaptively interpolating anchor frames at temporally critical locations exhibiting maximal semantic discontinuities, our approach effectively mitigates semantic drift in intermediate frames. Specifically, we propose an adaptive anchor frame selection module, which generates text-aligned candidate frames via frame order reversal and selects anchors based on semantic continuity. Subsequently, we develop anchor frame-guided generation, which leverages the selected anchor frames to guide semantic propagation across intermediate frames, ensuring consistent boundary semantics and preserving temporal coherence throughout the video sequence. The final video is synthesized using the first frame, last frame, selected anchor frames, and the text prompt. The results demonstrate that our method significantly enhances the temporal consistency and overall quality of generated videos. Specifically, when applied to the Wan2.1-I2V model, it yields improvements of 16.58% in FVD and 10.21% in PSNR.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV",
-   "cs.AI"
+   "cs.CV"
   ],
-  "arxiv_id": "2612.36105v1",
+  "arxiv_id": "2612.38254v1",
   "source": "arxiv",
   "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
+   "计算机视觉"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.36088v1",
-  "title": "CausalCache: Aligning Computation with Action in Diffusion Policies",
+  "id": "arxiv:2612.38249v1",
+  "title": "Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders",
   "authors": [
-   "Qiang Zhou",
-   "Han-Yi Lin",
-   "Jianing Deng",
-   "Pan Wang",
-   "Yunmei Liu",
-   "Tianjin Huang",
-   "Qi Zhu",
-   "Jingtong Hu"
+   "GeunWoo Bae",
+   "YoungJoon Yoo"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.36088v1",
-  "url": "https://arxiv.org/abs/2612.36088v1",
-  "abstract": "Accelerating diffusion robot policies requires identifying computation that can be reused without compromising control. Feature similarity offers a convenient signal, but overlooks how approximation errors are transformed before they reach the robot: the remaining denoising network can absorb or amplify a local perturbation, while robot kinematics can turn similar joint-command errors into different end-effector displacements and rotations. We therefore view cache allocation as preserving task-space fidelity rather than matching intermediate features. We introduce CausalCache, a training-free framework that compiles cache policies from these propagated task-space consequences. Single-block interventions recompute the full network suffix, and an end-effector pose (EE-Pose) objective measures the resulting position and orientation errors. A fixed-budget compiler minimizes the tail risk of intervention costs, while conditional pair refinement evaluates interacting changes in the context of the compiled policy. Calibration requires neither policy retraining nor task-success labels; deployment executes a frozen step-layer matrix with no online selection overhead. On RoboTwin2, CausalCache retains near-full task success with 76.7% block reuse, delivering 3.94x action-denoising and 2.83x complete-policy inference speedups. Eight calibration episodes perform comparably to forty, while SmolVLA experiments on a physical SO-101 demonstrate the advantage of task-space scoring across three manipulation tasks. These results establish propagated action consequences as a practical basis for allocating computation in diffusion robot policies.",
+  "pdf": "https://arxiv.org/pdf/2612.38249v1",
+  "url": "https://arxiv.org/abs/2612.38249v1",
+  "abstract": "AI-generated image (AIGI) detection has advanced rapidly, yet on the newest text-to-image models even robust detectors degrade sharply. In this paper, we find that the reconstruction residuals (the difference between a photograph and its autoencoder reconstruction) of different autoencoders share one pattern and differ mainly in amplitude and spatial scale. From this property, we derive a diagnostic, the Residual Scaling Sweep, and a simple remedy. The sweep shows that most detectors trained with existing recipes respond only near the magnitude and the sign of their training residual, and they fail to keep up with recent generators, which leave particularly weak residuals at finer scales. We therefore propose Residual Family Augmentation: the residual is added back to the photograph within a bounded range of magnitudes and at both signs, all labeled fake, plus a second reconstruction pass. The detector then no longer depends on the magnitude or sign of one residual and responds across that range, including the weaker residuals of autoencoders never seen in training. Notably, we find that simply halving the patch of the pretrained backbone, which adds no parameter, restores the residual to scales the backbone retains, and the augmentation reaches its full gain only with the halved patch. Trained on a single older autoencoder, our detector leads seven public detectors by five points or more in mean balanced accuracy over eleven sets from the newest generators, while remaining competitive with the best baseline across public benchmarks. Code and data: https://gwb21.github.io/RFA.",
   "citation_count": 0,
   "concepts": [
-   "cs.RO",
-   "cs.AI",
    "cs.CV"
   ],
-  "arxiv_id": "2612.36088v1",
+  "arxiv_id": "2612.38249v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
-   "机器学习"
+   "多模态"
   ],
   "is_own": false
  }
