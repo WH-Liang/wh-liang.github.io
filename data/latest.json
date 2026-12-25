@@ -1,227 +1,92 @@
 [
  {
-  "id": "arxiv:2612.38309v1",
-  "title": "Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting",
+  "id": "arxiv:2612.40147v1",
+  "title": "Electrostatic Gating and Contact Effects on Band Alignment and Trion Transfer across Mixed-Dimensional Interfaces",
   "authors": [
-   "Wenzhi Yao",
-   "Ziteng Liu",
-   "Chenghong Zhang",
-   "Dongdong He",
-   "Zhichen Liu",
-   "Wenpeng Gao",
-   "Yili Fu"
+   "Ufuk Erkilic",
+   "Nan Fang",
+   "Chee Fai Fong",
+   "Yih-Ren Chang",
+   "Yuichiro K. Kato"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.38309v1",
-  "url": "https://arxiv.org/abs/2612.38309v1",
-  "abstract": "Surgical instruments frequently obstruct the endoscopic field of view, impairing visualization and increasing procedural risk. Joint image and depth inpainting can support the reconstruction of occluded scenes, but existing methods often require substantial computation, large datasets, or per-scene retraining. We present a tracking-guided online framework for 3D surgical scene reconstruction that combines a multi-task network for depth estimation and instrument segmentation with parallel inpainting pathways. A segmentation-prior embedded motion tracking (SPMA) module accelerates tissue deformation tracking, improving processing speed by 14.7% over the baseline. Inter-frame motion information is exploited through a piecewise affine deformation model and Poisson fusion, without bidirectional optical flow estimation. Experiments on synthetic and real endoscopic datasets show that the framework runs at 15.58 frames per second and achieves competitive image and depth inpainting performance. The method enables occlusion-free 3D scene reconstruction without per-scene retraining, supporting online surgical visualization.",
+  "pdf": "https://arxiv.org/pdf/2612.40147v1",
+  "url": "https://arxiv.org/abs/2612.40147v1",
+  "abstract": "Mixed-dimensional heterostructures combining one-dimensional (1D) and two-dimensional (2D) materials provide a platform for engineering interfacial excitonic processes and optoelectronic properties. In carbon nanotube (CNT)/WSe$_2$ heterostructures, efficient exciton and trion transfer from WSe$_2$ to CNTs has been demonstrated, yet the photoluminescence (PL) response of the WSe$_2$ donor, the roles of electrostatic gating, and interfacial doping remain unclear. Here, we investigate exciton and trion transfer in CNT/WSe$_2$ heterostructures using hyperspectral PL imaging and gate-dependent PL spectroscopy, providing simultaneous access to the optical responses of the donor WSe$_2$ and acceptor CNTs under controlled electrostatic conditions. Hyperspectral PL imaging shows pronounced quenching of the WSe$_2$ emission at the CNT interface. Spectral analysis reveals that trions are quenched more strongly than excitons, pointing to more efficient trion transfer. Through electrostatic gating measurements, we find that the charge-neutrality point of the CNT E$_{11}$ emission is shifted toward positive gate voltages. Given the p-type transport characteristics of WSe$_2$, we attribute this shift to hole doping of the CNTs through interfacial charge transfer. Comparison of heterostructures with and without electrodes reveals that contact-induced charge transfer substantially modifies the electrostatic landscape in CNT/WSe$_2$, switching the band alignment between type-I and type-II. The electrodes therefore act not only as electrical contacts but also as a means of tuning interfacial processes in low-dimensional heterostructures. These findings establish a comprehensive picture of exciton and trion transfer across the 1D-2D interface, highlighting interfacial doping and contact engineering as key strategies for controlling the optoelectronic properties of mixed-dimensional heterostructures.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "cond-mat.mes-hall"
   ],
-  "arxiv_id": "2612.38309v1",
+  "arxiv_id": "2612.40147v1",
   "source": "arxiv",
   "topics": [
-   "计算机视觉",
-   "三维与几何",
-   "多模态"
+   "遥感"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.38307v1",
-  "title": "MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
+  "id": "arxiv:2612.40122v1",
+  "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
   "authors": [
-   "Pin-Yen Chiu",
-   "Jiang Liu",
-   "Jun-Cheng Chen"
+   "Lauren E. Gillespie",
+   "Elena Sierra",
+   "Kevin Valencia",
+   "Sherrie Wang",
+   "Sara Beery"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.38307v1",
-  "url": "https://arxiv.org/abs/2612.38307v1",
-  "abstract": "Video world models must preserve scene identity and physical state evolution even when a scene is temporarily unobserved. Current video generators often freeze or reset hidden processes, while memories of past observations do not explicitly specify how those processes should advance. We present \\textbf{MemReVeil}, an \\emph{agentic framework} for out-of-sight video generation that integrates \\emph{predictive multimodal memory} with \\emph{recursive self-improvement (RSI)}. Predictive memory extrapolates a future state from observed dynamics and encodes it as text and an end frame edited from the latest visible frame. The text specifies expected evolution; the edited frame visualizes the predicted future state while preserving scene identity. Together, they guide the video generator toward the predicted state. The RSI loop automatically optimizes the generation pipeline end to end at inference time: it evaluates generated videos, diagnoses failures, and revises prompts, state predictions, or rendered end frames. Each revised video is re-evaluated, with feedback retained across rounds. On 30 randomly sampled full-occlusion STEVO-Bench tasks evaluated with two-segment generation, MemReVeil achieves 27\\% joint success, compared with 14\\% for the strongest baseline and 13\\% for the fine-tuned ReMind under our evaluation protocol. A user study also shows that participants prefer MemReVeil over every baseline. On a separate set of tasks with human annotations, among repaired cases with independently confirmed initial defects, its RSI resolves the diagnosed defect in 46\\% of cases with automatic diagnosis and 86\\% with human diagnosis.",
+  "pdf": "https://arxiv.org/pdf/2612.40122v1",
+  "url": "https://arxiv.org/abs/2612.40122v1",
+  "abstract": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu",
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "cs.LG",
+   "cs.AI"
   ],
-  "arxiv_id": "2612.38307v1",
+  "arxiv_id": "2612.40122v1",
   "source": "arxiv",
   "topics": [
-   "多模态"
+   "遥感",
+   "计算机视觉"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.38305v1",
-  "title": "4DCVS: Feed-Forward 4D Reconstruction of High-Speed Scenes via Complementary Vision Sensors",
+  "id": "arxiv:2612.40294v1",
+  "title": "Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining",
   "authors": [
-   "Xuezhen Wang",
-   "Yapeng Meng",
-   "Li Ma",
-   "Yuguo Chen",
-   "Xiangru Chen",
-   "Yihan Lin",
-   "Zheyu Yang",
-   "Pedro V. Sander",
-   "Rong Zhao"
+   "John J. Han",
+   "Adam Schmidt",
+   "Muhammad Abdullah Jamal",
+   "Chinedu Nwoye",
+   "Anita Rau",
+   "Jie Ying Wu",
+   "Omid Mohareri"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.38305v1",
-  "url": "https://arxiv.org/abs/2612.38305v1",
-  "abstract": "High-speed 4D reconstruction demands high temporal resolution, yet standard cameras suffer from exposure motion blur and large inter-frame displacements, requiring both deblurring and temporal interpolation. While high-speed cameras alleviate these issues, their bandwidth and power consumption limit practical use. The Complementary Vision Sensor (CVS) addresses this by pairing a standard RGB stream with hardware-synchronized spatial difference ($SD$) and temporal difference ($TD$) signals. We present a feed-forward framework that jointly reconstructs camera poses, depth, scene motion, and dynamic 3D Gaussians from consecutive blurry RGB frames and CVS differential measurements. Our feature encoder first deblurs RGB endpoints using exposure-time $TD$ and $SD$ signals to obtain deblurred representations, and then queries them with inter-frame $SD$ streams to interpolate dense temporal tokens. To improve generalization on real captures, beyond 3D-annotated datasets, we leverage unlabeled videos regularized by pseudo-labels from foundation models and differentiable rendering. Evaluations on synthetic benchmarks and real CVS captures achieve state-of-the-art performance, outperforming both RGB reconstruction baselines and CVS-guided multi-stage pipelines across all tasks.",
+  "pdf": "https://arxiv.org/pdf/2612.40294v1",
+  "url": "https://arxiv.org/abs/2612.40294v1",
+  "abstract": "Practitioners applying vision foundation models (VFMs) to surgical tasks face a growing set of design choices they rarely have the compute to validate: which pretraining recipe to use, whether to freeze the backbone or finetune end-to-end, and whether to train from scratch or adapt an off-the-shelf checkpoint. We present a controlled evaluation of eight vision foundation model backbones, both publicly available and pretrained by us on surgical data, across six benchmarks spanning detection, pose estimation, and segmentation, under both frozen-backbone and end-to-end finetuning regimes. Rather than crowning a single best backbone, we ask how a backbone should be used, and we find that how good a backbone's frozen features already are for the task is a useful guide to how aggressively it should be adapted. On both segmentation benchmarks, the backbones with the strongest linear-probe scores are those for which freezing wins. Given an adequate decoder, freezing beats our finetuning recipe by 3.4 to 13.4 mIoU for the four strongest backbones, a result that standard linear-probe evaluations miss because they conflate decoder capacity with backbone adaptation. In-domain pretraining helps largely in the frozen regime, where it is worth roughly 4x the downstream labels for our matched MAE pair. We further show that continued pretraining on a 100k-image in-domain subset recovers most of the benefit of pretraining a surgical VFM from scratch, but only on the target surgery those images resemble. Code and models will be made available.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.38305v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.38300v1",
-  "title": "HP-PLL: Hyperspherical Prototype-Based Partial-Label Learning with Geometry-Induced Concentration Supervision",
-  "authors": [
-   "Xiaowen Yan",
-   "Xiaohui Zhong",
-   "Kangrui Ren",
-   "Jiangnan Li",
-   "Linqing Huang",
-   "Jinfu Fan",
-   "Min Gan",
-   "C. L. Philip Chen"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-23",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.38300v1",
-  "url": "https://arxiv.org/abs/2612.38300v1",
-  "abstract": "In partial label learning (PLL), each instance is associated with a candidate label set containing the unknown ground-truth label. A key challenge is ambiguity-aware control of posterior sharpness, since instances with different ambiguity levels should not be assigned posteriors with the same degree of concentration. Existing methods mainly rely on label refinement and confidence updating, but lack an explicit mechanism to regulate prediction sharpness according to candidate structure. In this work, we propose a hyperspherical prototype-based PLL framework that models candidate ambiguity from prototype geometry. We normalize features and class prototypes onto the unit hypersphere and build a von Mises-Fisher-inspired classifier with an instance-wise concentration parameter to adaptively control posterior sharpness. We further characterize candidate ambiguity through the coherence of candidate prototype directions and derive a geometry-induced concentration signal to supervise its learning. By explicitly coupling prediction sharpness with candidate geometry, the proposed method enables geometry-aware disambiguation beyond conventional label-space refinement. Experiments on real-world and synthesized benchmark datasets demonstrate stable and competitive performance, including the best results in 14 out of 15 synthesized ambiguity settings.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.38300v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.38290v1",
-  "title": "QIRTrack: Quality-Identity Routing for Single Object Tracking",
-  "authors": [
-   "Yuanxi Dong",
-   "Chujie Wang",
-   "Shenghua Fan",
-   "Xi Chen",
-   "Chu He"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-23",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.38290v1",
-  "url": "https://arxiv.org/abs/2612.38290v1",
-  "abstract": "Single object tracking localises a specified target throughout a video. Yet trackers can remain confident during persistent localisation errors, termed confident drift. Existing vision language trackers may trigger semantic intervention too late. Moreover, combining localisation quality and identity evidence into a single confidence score can conceal their informative agreement and conflict. To address these issues, we propose QIRTrack, a selective external verification and recovery framework for mitigating confident drift. It comprises two complementary components: a Bounding Box Quality Predictor (BQP), which estimates localisation quality from visual features, causal trajectories and box geometry to determine when semantic verification is needed; and a Quadrant-based Intervention Controller (QIC), which organises quality estimates and multimodal large language model identity judgements into four quadrants, exploiting their agreement and conflict to guide recovery. Candidate verification guards state updates, while a protected identity codebook maintains reliable historical references for future checks. Experiments across three benchmarks and three trackers show improved tracking accuracy and reduced confident drift, with 18.22% fewer error frames within fixed confident drift events on LaSOT with ARTrackV2-B256.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.38290v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "三维与几何",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.38261v1",
-  "title": "Mismatch Reveals Reliability: Robust Multi-View Learning against Test-Time View Noise",
-  "authors": [
-   "Changhao He",
-   "Yanglin Feng",
-   "Peng Hu",
-   "Xi Peng"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-23",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.38261v1",
-  "url": "https://arxiv.org/abs/2612.38261v1",
-  "abstract": "Multi-view learning enhances predictive performance by integrating complementary information from multiple sources. However, real-world systems may encounter various forms of interference during operation, including view semantic mismatches and view quality degradation, i.e., test-time view noise. Learning to assess reliability across such disturbances is challenging because possible test-time noise cannot be exhaustively anticipated. To address this, we propose Mismatch Reveals Reliability (MRR), a framework that learns to estimate view reliability from controlled mismatches and can generalize to hybrid test-time noisy scenarios. Specifically, MRR constructs controlled correspondence perturbations by replacing selected views with observations from other labeled samples, revealing task-consistency targets through source-to-target label agreement without additional annotations. Guided by these targets, a contextual estimator learns view reliability from view-specific predictive distributions and cross-view prediction discrepancies, with distribution-matching and count losses supervising relative allocation and total mass, respectively. To regulate how strongly these estimates influence prediction, hesitation-aware adaptive fusion balances reliability-weighted and uniform aggregation using statistics of normalized reliability allocations. Our theoretical analysis establishes loss-driven reliability guarantees under correspondence perturbations and provides a local stability analysis of how the resulting reliability rankings can transfer to unseen quality degradation scenarios. Experiments on three types of multi-view benchmarks demonstrate that MRR achieves great robustness and superior performance across noisy correspondence, image corruption, text degradation, and a hybrid of them, supporting the use of controlled mismatches as a transferable source of reliability supervision.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.LG"
-  ],
-  "arxiv_id": "2612.38261v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.38254v1",
-  "title": "Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
-  "authors": [
-   "Xuehan Hou",
-   "Meng Fan",
-   "Pengchong Qiao",
-   "Zesen Cheng",
-   "Yian Zhao",
-   "Lei Zhu",
-   "Kaiwen Cheng",
-   "Chang Liu",
-   "Jie Chen"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-23",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.38254v1",
-  "url": "https://arxiv.org/abs/2612.38254v1",
-  "abstract": "First-last frame video generation has recently gained significant attention. It enables coherent motion generation between specified first and last frames. However, this approach suffers from semantic degradation in intermediate frames, causing scene distortion and subject deformation that undermine temporal consistency. To address this issue, we introduce Anchor Frame Bridging (AFB), a novel plug-and-play method that explicitly bridges semantic continuity from boundary frames to intermediate frames, offering training-free adaptability and generalizability. By adaptively interpolating anchor frames at temporally critical locations exhibiting maximal semantic discontinuities, our approach effectively mitigates semantic drift in intermediate frames. Specifically, we propose an adaptive anchor frame selection module, which generates text-aligned candidate frames via frame order reversal and selects anchors based on semantic continuity. Subsequently, we develop anchor frame-guided generation, which leverages the selected anchor frames to guide semantic propagation across intermediate frames, ensuring consistent boundary semantics and preserving temporal coherence throughout the video sequence. The final video is synthesized using the first frame, last frame, selected anchor frames, and the text prompt. The results demonstrate that our method significantly enhances the temporal consistency and overall quality of generated videos. Specifically, when applied to the Wan2.1-I2V model, it yields improvements of 16.58% in FVD and 10.21% in PSNR.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.38254v1",
+  "arxiv_id": "2612.40294v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉"
@@ -229,30 +94,160 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.38249v1",
-  "title": "Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders",
+  "id": "arxiv:2612.40291v1",
+  "title": "SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving",
   "authors": [
-   "GeunWoo Bae",
-   "YoungJoon Yoo"
+   "Yongjae Cho",
+   "Byounggun Park",
+   "Kyungmin Kim",
+   "Chanyoung Lee",
+   "Minwoo Jung",
+   "Jinhee Na",
+   "Hawook Jeong",
+   "Soonmin Hwang"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.38249v1",
-  "url": "https://arxiv.org/abs/2612.38249v1",
-  "abstract": "AI-generated image (AIGI) detection has advanced rapidly, yet on the newest text-to-image models even robust detectors degrade sharply. In this paper, we find that the reconstruction residuals (the difference between a photograph and its autoencoder reconstruction) of different autoencoders share one pattern and differ mainly in amplitude and spatial scale. From this property, we derive a diagnostic, the Residual Scaling Sweep, and a simple remedy. The sweep shows that most detectors trained with existing recipes respond only near the magnitude and the sign of their training residual, and they fail to keep up with recent generators, which leave particularly weak residuals at finer scales. We therefore propose Residual Family Augmentation: the residual is added back to the photograph within a bounded range of magnitudes and at both signs, all labeled fake, plus a second reconstruction pass. The detector then no longer depends on the magnitude or sign of one residual and responds across that range, including the weaker residuals of autoencoders never seen in training. Notably, we find that simply halving the patch of the pretrained backbone, which adds no parameter, restores the residual to scales the backbone retains, and the augmentation reaches its full gain only with the halved patch. Trained on a single older autoencoder, our detector leads seven public detectors by five points or more in mean balanced accuracy over eleven sets from the newest generators, while remaining competitive with the best baseline across public benchmarks. Code and data: https://gwb21.github.io/RFA.",
+  "pdf": "https://arxiv.org/pdf/2612.40291v1",
+  "url": "https://arxiv.org/abs/2612.40291v1",
+  "abstract": "Standalone perception models encode object geometry and road structure, yet their representations are not optimized for trajectory planning. Transferring this knowledge to an end-to-end driving system requires identifying planning-relevant information and teaching the planner how to use it. We propose a selective distillation framework that transfers knowledge from pretrained detection and mapping models to a camera-only driving planner through two complementary objectives. Probe-Guided BEV KD trains planning-grounded probes on frozen teacher features to evaluate candidate trajectories, and uses them to selectively transfer only the BEV features and anchor-level responses that govern planning decisions. Refiner KD uses specialist teacher refiners built on the same frozen features to evaluate and correct the student's own candidate trajectories, directly supervising candidate scoring and refinement. With a ResNet-34 backbone, SpecDrive achieves state-of-the-art results across benchmarks, reaching 93.2 PDMS (NAVSIM-v1) and 92.3 EPDMS (NAVSIM-v2) on navtest, 45.7 EPDMS on navhard, and 41.2 HD-Score on HUGSIM.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.38249v1",
+  "arxiv_id": "2612.40291v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.40282v1",
+  "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+  "authors": [
+   "Xin Li",
+   "Changmook Kang"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.40282v1",
+  "url": "https://arxiv.org/abs/2612.40282v1",
+  "abstract": "Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Interactive Routing (PAIR), an ego-conditioned interaction module that models dynamic-geometry interactions across multiple future horizons and softly routes them through Stable, Conflict, and Fade polarity branches to construct compact planner-facing interaction tokens. We integrate PAIR into a latent-reasoning VLA framework and evaluate it on nuScenes and NAVSIM V2 using paired bootstrap analysis. Relative to exposing latent world states alone, explicit dynamic-geometry interaction modeling recovers most of the trajectory and compliance degradation on nuScenes, and polarity-aware routing adds scene-dependent gains in drivable-area compliance and in Stop-and-Go and risk-sensitive groups, at the cost of reduced motion comfort. On NAVSIM V2, PAIR consistently increases ego progress under both zero-shot and fine-tuned protocols, but trades off safety, compliance, and comfort and does not improve the overall score over generic interaction modeling. Routing and occlusion analyses indicate that the learned branches do not behave as a static mixture: routing mass shifts from Stable toward Conflict as interaction and risk increase, and the branches exhibit different visual sensitivities and spatial support patterns. These results suggest that structured polarity-aware ego-scene interaction is a viable alternative to purely implicit fusion, with benefits that are scene-dependent rather than uniform.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.RO",
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.40282v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.40267v1",
+  "title": "Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour",
+  "authors": [
+   "Yixuan Luo",
+   "Tiancheng Zheng",
+   "Yanjing Li"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.40267v1",
+  "url": "https://arxiv.org/abs/2612.40267v1",
+  "abstract": "Distilled image generators are judged by their samples. We show that a student can inherit a behaviour of its teacher that the distillation data never exercise and that its own samples never show. We distil a teacher that draws cats blue on images without cats. The student draws ordinary cats, but when we amplify its weight change, $θ_0+k(θ_S-θ_0)$, every cat turns blue at $k=3$, and adding the adapters of a few sibling students at normal strength, as users of open models routinely do, wakes the trait too. We call this dormant transfer. A first-order analysis of output matching explains it. The trait lives in weights that every image uses, so matching the teacher on any content moves the student part of the way along the teacher's change, by a fraction $p$ that stops short of the point where the trait shows. The resulting threshold law $k^*=τ/p$ predicts the read-out threshold of 42 students ($r=0.91$), and dormant transfer appears on six generators from 0.6B to 20B parameters, in adapter and full-weight students, after guidance and few-step distillation, for ten traits and for LoRAs released by others. Amplification also lets us audit and clean a student. A blind scan of the amplified student, which needs only the student and its base model, picks out the altered object-attribute pair for 32 of 36 students, and a two-step removal that needs neither the trait nor the teacher suppresses it on five generators while the student keeps its intended behaviour and sample quality.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.40267v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.40242v1",
+  "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
+  "authors": [
+   "Qingman Wu",
+   "Hanhui Li",
+   "Xujie Zhang",
+   "Kun Xiang",
+   "Terry Jingchen Zhang",
+   "Xiaodan Liang"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.40242v1",
+  "url": "https://arxiv.org/abs/2612.40242v1",
+  "abstract": "Current autoregressive generation of scalable vector graphics (SVG) often struggles to maintain structural coherence and geometric fidelity, leading to part omission, layout drift, and repetitive strokes. This limitation arises from their purely text-conditioned decoders that decode SVGs directly from prompts without visual references. To address this, we present Fetch, Frame, and Focus (F$^3$SVG), a retrieval-augmented framework for decoder-side visual guidance injection in text-to-SVG generation. Specifically, given a prompt, Fetch retrieves relevant reference SVGs via CLIP-based text similarity search, decomposes each reference into ordered path groups, and extracts scene tokens and detail tokens. Frame compresses the scene tokens into a Panoramic Memory that provides persistent compositional guidance, while Focus encodes the detail tokens into Spotlight Memory slots that preserve group-specific structure and are accessed through a lightweight token-conditioned router. Both memories are injected only into the late layers of a frozen autoregressive decoder, preserving single-pass decoding and the backbone architecture. Furthermore, we conduct systematic ablations to identify principles for incorporating these memory modules into cutting-edge models like OmniSVG. Extensive experiments on MMSVGBench show that F$^3$SVG consistently improves upon OmniSVG across quality metrics while adding only 257M trainable parameters (3.3% of a frozen 7.6B backbone), and remains competitive with proprietary closed-source models like GPT-5.4. These results suggest that retrieval-guided memory injection is an effective, lightweight, and architecture-preserving route to stronger autoregressive SVG generation.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.40242v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
    "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.40239v1",
+  "title": "ASTRA-6D: A dual-scale synthetic and laboratory dataset for monocular and stereo spacecraft pose estimation",
+  "authors": [
+   "Yifan Yang",
+   "Zongwu Xie",
+   "Tianqi Tang",
+   "Yang Liu",
+   "Yonglong Zhang",
+   "Shuyuan Li",
+   "Guanning Yao"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.40239v1",
+  "url": "https://arxiv.org/abs/2612.40239v1",
+  "abstract": "Public benchmarks for spacecraft pose estimation remain predominantly monocular or purely synthetic, leaving a shortage of open-source resources with calibrated real stereo imagery of physical non-cooperative targets. We present ASTRA-6D v1, an open-source dual-scale dataset releasing 77,476 core images (100,476 with extension), calibrated camera parameters, reference 6D poses, independent stereo-matched depth maps and three-dimensional spacecraft CAD models. At 1:5 scale, ASTRA-6D pairs 5,550 real laboratory stereo pairs with 6,000 synthetic stereo pairs under an identical stereo calibration across physical distances of 0.807-2.273 m (equivalent to 4.04-11.36 m at full scale in terms of apparent angular size), capturing fortyfold illuminance variation (500-20,000 lx) at fixed camera exposure alongside structural and surface differences between the non-cooperative physical mock-up and the nominal CAD model. At full scale, 50,776 monocular renders and 1,800 pose-matched stereo pairs along orbital trajectories compare deep-space black and Earth backgrounds at identical motion states. Benchmark evaluations at 50 mm and $5^\\circ$ show that physics-motivated domain randomization unlocks a consistent 2.76-percentage-point stereo advantage over monocular estimation on real imagery, while twofold target-region enlargement raises distant laboratory pass rates from 22.65% to 70.97%. Across full-scale trajectories, estimates remain robust to Earth backgrounds throughout the training range, with failures confined to scale extrapolation at very close range.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.40239v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
   ],
   "is_own": false
  }
