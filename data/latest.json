@@ -1,138 +1,170 @@
 [
  {
-  "id": "arxiv:2612.40147v1",
-  "title": "Electrostatic Gating and Contact Effects on Band Alignment and Trion Transfer across Mixed-Dimensional Interfaces",
+  "id": "openalex:W7254283687",
+  "title": "Contrasting drivers of water clarity in river-flow and non-river-flow lakes: A multi-decadal satellite analysis",
   "authors": [
-   "Ufuk Erkilic",
-   "Nan Fang",
-   "Chee Fai Fong",
-   "Yih-Ren Chang",
-   "Yuichiro K. Kato"
+   "Yelong Zhao",
+   "Hongzhong Li",
+   "Ren Chunying",
+   "Deepakrishna Somasundaram",
+   "Zongming Wang",
+   "Mingming Jia",
+   "Linan Guo",
+   "Wenjie Yin",
+   "Longlong Zhao",
+   "Xiaoli Li",
+   "Hongkun Zhu",
+   "Ruiyang Gao"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.40147v1",
-  "url": "https://arxiv.org/abs/2612.40147v1",
-  "abstract": "Mixed-dimensional heterostructures combining one-dimensional (1D) and two-dimensional (2D) materials provide a platform for engineering interfacial excitonic processes and optoelectronic properties. In carbon nanotube (CNT)/WSe$_2$ heterostructures, efficient exciton and trion transfer from WSe$_2$ to CNTs has been demonstrated, yet the photoluminescence (PL) response of the WSe$_2$ donor, the roles of electrostatic gating, and interfacial doping remain unclear. Here, we investigate exciton and trion transfer in CNT/WSe$_2$ heterostructures using hyperspectral PL imaging and gate-dependent PL spectroscopy, providing simultaneous access to the optical responses of the donor WSe$_2$ and acceptor CNTs under controlled electrostatic conditions. Hyperspectral PL imaging shows pronounced quenching of the WSe$_2$ emission at the CNT interface. Spectral analysis reveals that trions are quenched more strongly than excitons, pointing to more efficient trion transfer. Through electrostatic gating measurements, we find that the charge-neutrality point of the CNT E$_{11}$ emission is shifted toward positive gate voltages. Given the p-type transport characteristics of WSe$_2$, we attribute this shift to hole doping of the CNTs through interfacial charge transfer. Comparison of heterostructures with and without electrodes reveals that contact-induced charge transfer substantially modifies the electrostatic landscape in CNT/WSe$_2$, switching the band alignment between type-I and type-II. The electrodes therefore act not only as electrical contacts but also as a means of tuning interfacial processes in low-dimensional heterostructures. These findings establish a comprehensive picture of exciton and trion transfer across the 1D-2D interface, highlighting interfacial doping and contact engineering as key strategies for controlling the optoelectronic properties of mixed-dimensional heterostructures.",
+  "date": "2026-12-25",
+  "doi": "10.1016/j.jag.2026.105744",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105744",
+  "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "cond-mat.mes-hall"
+   "CLARITY",
+   "Geography",
+   "Satellite"
   ],
-  "arxiv_id": "2612.40147v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感"
-  ],
+  "source": "openalex",
+  "topics": [],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.40122v1",
-  "title": "VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys",
+  "id": "openalex:W7254301021",
+  "title": "Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation",
   "authors": [
-   "Lauren E. Gillespie",
-   "Elena Sierra",
-   "Kevin Valencia",
-   "Sherrie Wang",
-   "Sara Beery"
+   "Inshu Chauhan",
+   "Mohammad Hassan Vali",
+   "Olli Seppänen"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
   "year": 2026,
   "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.40122v1",
-  "url": "https://arxiv.org/abs/2612.40122v1",
-  "abstract": "Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu",
+  "doi": "10.1016/j.isprsjprs.2026.12.011",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.011",
+  "abstract": "Semantic segmentation of indoor construction point clouds is essential for generating geometric digital twins for progress monitoring and clash detection. However, manually annotating 3D data for deep learning-based segmentation is labour-intensive and expertise-driven. Labelled data generated from Building Information Models (BIM) offers a scalable alternative, but models trained on idealised geometries suffer from a domain gap when transferred to real-world scans. To address this gap, we investigate a domain generalisation strategy that uses physics-motivated spatial augmentation, Category-level Geometry Embedding (CGE), and neuro-symbolic reasoning through Logic Tensor Networks (LTN). We evaluate the strategy by training on a new large-scale dataset with 13 semantic classes, generated through virtual laser scanning of real multi-trade BIM models, and testing the trained models on real construction laser scans. The augmented models reach 61.7%–62.6% mean mIoU on the primary real scan across three random seeds. Augmentation provides the main gain over the unaugmented baseline (56.2%), whereas CGE and LTN, added as auxiliary regularisers, keep aggregate performance comparable to augmentation alone but improve the difficult MEP classes, which show a larger domain gap. These gains come at the cost of reduced performance for some structural and architectural classes. Ablations attribute the MEP gains mainly to LTN, and, with dynamically learned prototypes, combining both branches yields the highest mean mIoU. These findings indicate where explicit construction knowledge adds value and inform the design of construction-specific segmentation models for geometric digital-twin applications. The source code and data is available at https://github.com/Inshu0302/Sim_to_real .",
   "citation_count": 0,
   "concepts": [
-   "cs.LG",
-   "cs.AI"
+   "Point cloud",
+   "Segmentation",
+   "Computer science"
   ],
-  "arxiv_id": "2612.40122v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.40294v1",
-  "title": "Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining",
-  "authors": [
-   "John J. Han",
-   "Adam Schmidt",
-   "Muhammad Abdullah Jamal",
-   "Chinedu Nwoye",
-   "Anita Rau",
-   "Jie Ying Wu",
-   "Omid Mohareri"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.40294v1",
-  "url": "https://arxiv.org/abs/2612.40294v1",
-  "abstract": "Practitioners applying vision foundation models (VFMs) to surgical tasks face a growing set of design choices they rarely have the compute to validate: which pretraining recipe to use, whether to freeze the backbone or finetune end-to-end, and whether to train from scratch or adapt an off-the-shelf checkpoint. We present a controlled evaluation of eight vision foundation model backbones, both publicly available and pretrained by us on surgical data, across six benchmarks spanning detection, pose estimation, and segmentation, under both frozen-backbone and end-to-end finetuning regimes. Rather than crowning a single best backbone, we ask how a backbone should be used, and we find that how good a backbone's frozen features already are for the task is a useful guide to how aggressively it should be adapted. On both segmentation benchmarks, the backbones with the strongest linear-probe scores are those for which freezing wins. Given an adequate decoder, freezing beats our finetuning recipe by 3.4 to 13.4 mIoU for the four strongest backbones, a result that standard linear-probe evaluations miss because they conflate decoder capacity with backbone adaptation. In-domain pretraining helps largely in the frozen regime, where it is worth roughly 4x the downstream labels for our matched MAE pair. We further show that continued pretraining on a 100k-image in-domain subset recovers most of the benefit of pretraining a surgical VFM from scratch, but only on the target surgery those images resemble. Code and models will be made available.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.40294v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.40291v1",
-  "title": "SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving",
-  "authors": [
-   "Yongjae Cho",
-   "Byounggun Park",
-   "Kyungmin Kim",
-   "Chanyoung Lee",
-   "Minwoo Jung",
-   "Jinhee Na",
-   "Hawook Jeong",
-   "Soonmin Hwang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.40291v1",
-  "url": "https://arxiv.org/abs/2612.40291v1",
-  "abstract": "Standalone perception models encode object geometry and road structure, yet their representations are not optimized for trajectory planning. Transferring this knowledge to an end-to-end driving system requires identifying planning-relevant information and teaching the planner how to use it. We propose a selective distillation framework that transfers knowledge from pretrained detection and mapping models to a camera-only driving planner through two complementary objectives. Probe-Guided BEV KD trains planning-grounded probes on frozen teacher features to evaluate candidate trajectories, and uses them to selectively transfer only the BEV features and anchor-level responses that govern planning decisions. Refiner KD uses specialist teacher refiners built on the same frozen features to evaluate and correct the student's own candidate trajectories, directly supervising candidate scoring and refinement. With a ResNet-34 backbone, SpecDrive achieves state-of-the-art results across benchmarks, reaching 93.2 PDMS (NAVSIM-v1) and 92.3 EPDMS (NAVSIM-v2) on navtest, 45.7 EPDMS on navhard, and 41.2 HD-Score on HUGSIM.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.40291v1",
-  "source": "arxiv",
+  "source": "openalex",
   "topics": [
    "计算机视觉",
+   "机器学习",
    "三维与几何"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.40282v1",
-  "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+  "id": "openalex:W7254310077",
+  "title": "Virtual laser scanning-based data augmentation for improved semantic segmentation of LiDAR point clouds in geospatial applications",
   "authors": [
-   "Xin Li",
-   "Changmook Kang"
+   "Felix Rocco Matzke",
+   "Anette Eltner"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": "10.1016/j.isprsjprs.2026.12.020",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.020",
+  "abstract": "The success of deep learning algorithms for the semantic segmentation of images has inspired the development of architectures tailored to the unique properties of LiDAR point clouds. However, the limited quantity and diversity of labeled data in geospatial applications often constrain the performance and generalizability of supervised models. To address this challenge, we propose a data augmentation approach that uses the virtual laser scanning simulator HELIOS++ to construct virtual scenes from a labeled real-world point cloud and scan them virtually. Simulating complementary sensing systems and acquisition platforms imprints diverse sensor- and platform-specific characteristics on the resulting point clouds in a physically meaningful way. Scanning the scenes from different perspectives further simulates realistic occlusion effects, creating an augmented training dataset that better resembles real-world conditions. We evaluate the proposed approach across two distinct geospatial domains, forest and urban environments, using three deep learning architectures. On a small forest dataset collected with a handheld LiDAR device, our method improves in-domain performance, increasing the mean IoU by up to 6.0 percentage points. Domain adaptation experiments demonstrate its ability to generalize across sensing modalities, with mean IoU improvements of up to 19.2 percentage points on UAV and terrestrial laser scanning data. Evaluations on the urban Hessigheim 3D dataset indicate that the approach can also transfer to urban scenes, with mean IoU improvements of up to 2.2 percentage points, although the benefits are architecture-dependent. Our results highlight the effectiveness of virtual laser scanning-based data augmentation for improving performance and generalization of deep learning models for the majority of evaluated architecture and dataset combinations, offering a solution to the challenges of limited labeled data.",
+  "citation_count": 0,
+  "concepts": [
+   "Point cloud",
+   "Lidar",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254320556",
+  "title": "Satellite-based retrieval and spatiotemporal dynamics of suspended sediment concentration in the upper Yangtze River under cascade reservoir regulation",
+  "authors": [
+   "Xinquan Liu",
+   "Zhengbao Sun",
+   "Ronghua Zhong",
+   "Qi Yi",
+   "Qi Song",
+   "Shuai Wang",
+   "Qigeng Luo"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": "10.1016/j.jag.2026.105743",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105743",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Yangtze river",
+   "Cascade",
+   "Environmental science"
+  ],
+  "source": "openalex",
+  "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254256505",
+  "title": "Scalable estimation of mangrove canopy height and aboveground biomass using GEDI and geospatial embeddings: cross-continental transferability",
+  "authors": [
+   "Adam Irwansyah Fauzi",
+   "Clement Atzberger",
+   "Ardalan Daryaei",
+   "Nirmawana Simarmata",
+   "Markus Immitzer"
+  ],
+  "venue": "GIScience & Remote Sensing",
+  "venue_short": "GISci. Remote Sens.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": "10.1080/15481603.2026.2782243",
+  "pdf": null,
+  "url": "https://doi.org/10.1080/15481603.2026.2782243",
+  "abstract": "Accurate large-scale mapping of mangrove canopy height (CH) and aboveground biomass (AGB) is critical for carbon accounting and ecosystem monitoring, yet existing methods and global datasets often exhibit limited accuracy. This study evaluates the predictive performance and transferability of two state-of-the-art geospatial embeddings, i.e. AEF (‘AlphaEarth Foundations’) and TESSERA (‘Temporal Embeddings of Surface Spectra for Earth Representation and Analysis’), in combination with GEDI (Global Ecosystem Dynamics Investigation). Model training was conducted using GEDI-derived CH (L2A) and AGB (L4A) from three highly diverse, undisturbed, and protected mangrove regions in Indonesia (Sembilang, Bintuni, and Mimika), with AEF embeddings, TESSERA embeddings, and annual composites of Sentinel-1 and Sentinel-2 used as primary predictors. We evaluated the model using 224 cross-continental in-situ measurements from Africa and the Americas. Results were also benchmarked against existing global forest- and mangrove-specific CH and AGB products. AEF consistently outperformed TESSERA for both CH and AGB, achieving higher predictive performance (CH: R2 = 0.59–0.81; AGB: R2 = 0.33–0.55), while TESSERA showed lower but more consistent performance (CH: R2 = 0.46–0.55; AGB: R2 = 0.29–0.41). AEF also outperformed global forest products for both CH and AGB. All models showed higher accuracy in Africa than in the Americas. These results demonstrate that integrating spaceborne LiDAR with geospatial embeddings enables a scalable framework for multi-temporal monitoring of two key forest structural attributes across tropical coastal ecosystems.",
+  "citation_count": 0,
+  "concepts": [
+   "Geospatial analysis",
+   "Transferability",
+   "Mangrove"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.41268v1",
+  "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+  "authors": [
+   "Recep Kerem Çelik",
+   "Can Göloğlu"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
@@ -140,30 +172,35 @@
   "year": 2026,
   "date": "2026-12-24",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.40282v1",
-  "url": "https://arxiv.org/abs/2612.40282v1",
-  "abstract": "Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Interactive Routing (PAIR), an ego-conditioned interaction module that models dynamic-geometry interactions across multiple future horizons and softly routes them through Stable, Conflict, and Fade polarity branches to construct compact planner-facing interaction tokens. We integrate PAIR into a latent-reasoning VLA framework and evaluate it on nuScenes and NAVSIM V2 using paired bootstrap analysis. Relative to exposing latent world states alone, explicit dynamic-geometry interaction modeling recovers most of the trajectory and compliance degradation on nuScenes, and polarity-aware routing adds scene-dependent gains in drivable-area compliance and in Stop-and-Go and risk-sensitive groups, at the cost of reduced motion comfort. On NAVSIM V2, PAIR consistently increases ego progress under both zero-shot and fine-tuned protocols, but trades off safety, compliance, and comfort and does not improve the overall score over generic interaction modeling. Routing and occlusion analyses indicate that the learned branches do not behave as a static mixture: routing mass shifts from Stable toward Conflict as interaction and risk increase, and the branches exhibit different visual sensitivities and spatial support patterns. These results suggest that structured polarity-aware ego-scene interaction is a viable alternative to purely implicit fusion, with benefits that are scene-dependent rather than uniform.",
+  "pdf": "https://arxiv.org/pdf/2612.41268v1",
+  "url": "https://arxiv.org/abs/2612.41268v1",
+  "abstract": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection. We show the score can rank inputs backwards even when embeddings look healthy. On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-89.3% on the backbone), yet OOD AUROC falls as low as 0.02 against chance 0.5. Pretrained LeJEPA, I-JEPA, DINO, and DINOv2 Vision Transformers likewise score patch-shuffled and semantically close OOD images above in-distribution ones, though most still rank unrelated textures and species correctly. We trace the inversion to view invariance: matching a Gaussian stretches regions where data are dense, while invariance flattens those same regions. In one dimension we prove LeJEPA's regularizer (SIGReg) caps the encoder's slope at a constant times 1/p(x), so the densest regions get the tightest cap; a KL objective contains a barrier that prevents this. For encoders that reduce dimension, invariance to crops and color changes can shrink the Jacobian around the training data without disturbing the Gaussian fit. We also prove rescaled random-projection sketches of the log-volume are biased upward on anisotropic spectra; the core bounds are checked in Lean 4. Rank, covariance, and probe accuracy do not certify a Jacobian-based OOD score, so its ranking should be tested directly before use.",
   "citation_count": 0,
   "concepts": [
-   "cs.RO",
-   "cs.CV"
+   "cs.LG"
   ],
-  "arxiv_id": "2612.40282v1",
+  "arxiv_id": "2612.41268v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
-   "三维与几何",
-   "多模态"
+   "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.40267v1",
-  "title": "Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour",
+  "id": "arxiv:2612.41213v1",
+  "title": "PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation",
   "authors": [
-   "Yixuan Luo",
-   "Tiancheng Zheng",
-   "Yanjing Li"
+   "Xinxing Yu",
+   "Tianshun Han",
+   "Yuzhong Wang",
+   "Yunqing Jiang",
+   "Zhuotao Xu",
+   "Liying Yang",
+   "Hao Mo",
+   "Caichun Cen",
+   "Yong Ren",
+   "Yanyan Liang"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
@@ -171,83 +208,51 @@
   "year": 2026,
   "date": "2026-12-24",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.40267v1",
-  "url": "https://arxiv.org/abs/2612.40267v1",
-  "abstract": "Distilled image generators are judged by their samples. We show that a student can inherit a behaviour of its teacher that the distillation data never exercise and that its own samples never show. We distil a teacher that draws cats blue on images without cats. The student draws ordinary cats, but when we amplify its weight change, $θ_0+k(θ_S-θ_0)$, every cat turns blue at $k=3$, and adding the adapters of a few sibling students at normal strength, as users of open models routinely do, wakes the trait too. We call this dormant transfer. A first-order analysis of output matching explains it. The trait lives in weights that every image uses, so matching the teacher on any content moves the student part of the way along the teacher's change, by a fraction $p$ that stops short of the point where the trait shows. The resulting threshold law $k^*=τ/p$ predicts the read-out threshold of 42 students ($r=0.91$), and dormant transfer appears on six generators from 0.6B to 20B parameters, in adapter and full-weight students, after guidance and few-step distillation, for ten traits and for LoRAs released by others. Amplification also lets us audit and clean a student. A blind scan of the amplified student, which needs only the student and its base model, picks out the altered object-attribute pair for 32 of 36 students, and a two-step removal that needs neither the trait nor the teacher suppresses it on five generators while the student keeps its intended behaviour and sample quality.",
+  "pdf": "https://arxiv.org/pdf/2612.41213v1",
+  "url": "https://arxiv.org/abs/2612.41213v1",
+  "abstract": "Current regularization methods for point cloud segmentation typically rely on surrogate objectives defined over feature geometry or output distributions. Our diagnostics show that improvements in these objectives do not consistently translate into higher segmentation accuracy, motivating explicit modeling of point-wise class competition. We observe that many prediction errors arise from imbalanced competition among the ground-truth class, the most competitive incorrect class (TopWrong), and the remaining classes. To address this issue, we propose PointCRO, a prediction-state-aware fine-tuning framework that combines reward-based output regulation with representation-level regularization. Specifically, Class-Group Relative Optimization (CGRO) formulates each point prediction as a class competition and uses competition-aware relative rewards to rebalance the ground-truth, TopWrong, and remaining classes, directly correcting unfavorable prediction states rather than optimizing generic output statistics. Reward-guided Feature-level Kullback--Leibler (RFKL) regularization transfers these reward-induced preferences to pairwise feature relations, aligning representation structure with the desired competition dynamics and stabilizing the resulting prediction correction. Experiments across multiple benchmarks demonstrate consistent improvements in semantic segmentation performance. Endpoint prediction-transition analyses further show that PointCRO better balances error correction and the preservation of correct predictions, supporting prediction-state-aware class competition as a more direct optimization target and reducing the mismatch between surrogate regularization gains and segmentation improvements.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.40267v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.40242v1",
-  "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
-  "authors": [
-   "Qingman Wu",
-   "Hanhui Li",
-   "Xujie Zhang",
-   "Kun Xiang",
-   "Terry Jingchen Zhang",
-   "Xiaodan Liang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.40242v1",
-  "url": "https://arxiv.org/abs/2612.40242v1",
-  "abstract": "Current autoregressive generation of scalable vector graphics (SVG) often struggles to maintain structural coherence and geometric fidelity, leading to part omission, layout drift, and repetitive strokes. This limitation arises from their purely text-conditioned decoders that decode SVGs directly from prompts without visual references. To address this, we present Fetch, Frame, and Focus (F$^3$SVG), a retrieval-augmented framework for decoder-side visual guidance injection in text-to-SVG generation. Specifically, given a prompt, Fetch retrieves relevant reference SVGs via CLIP-based text similarity search, decomposes each reference into ordered path groups, and extracts scene tokens and detail tokens. Frame compresses the scene tokens into a Panoramic Memory that provides persistent compositional guidance, while Focus encodes the detail tokens into Spotlight Memory slots that preserve group-specific structure and are accessed through a lightweight token-conditioned router. Both memories are injected only into the late layers of a frozen autoregressive decoder, preserving single-pass decoding and the backbone architecture. Furthermore, we conduct systematic ablations to identify principles for incorporating these memory modules into cutting-edge models like OmniSVG. Extensive experiments on MMSVGBench show that F$^3$SVG consistently improves upon OmniSVG across quality metrics while adding only 257M trainable parameters (3.3% of a frozen 7.6B backbone), and remains competitive with proprietary closed-source models like GPT-5.4. These results suggest that retrieval-guided memory injection is an effective, lightweight, and architecture-preserving route to stronger autoregressive SVG generation.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.40242v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.40239v1",
-  "title": "ASTRA-6D: A dual-scale synthetic and laboratory dataset for monocular and stereo spacecraft pose estimation",
-  "authors": [
-   "Yifan Yang",
-   "Zongwu Xie",
-   "Tianqi Tang",
-   "Yang Liu",
-   "Yonglong Zhang",
-   "Shuyuan Li",
-   "Guanning Yao"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.40239v1",
-  "url": "https://arxiv.org/abs/2612.40239v1",
-  "abstract": "Public benchmarks for spacecraft pose estimation remain predominantly monocular or purely synthetic, leaving a shortage of open-source resources with calibrated real stereo imagery of physical non-cooperative targets. We present ASTRA-6D v1, an open-source dual-scale dataset releasing 77,476 core images (100,476 with extension), calibrated camera parameters, reference 6D poses, independent stereo-matched depth maps and three-dimensional spacecraft CAD models. At 1:5 scale, ASTRA-6D pairs 5,550 real laboratory stereo pairs with 6,000 synthetic stereo pairs under an identical stereo calibration across physical distances of 0.807-2.273 m (equivalent to 4.04-11.36 m at full scale in terms of apparent angular size), capturing fortyfold illuminance variation (500-20,000 lx) at fixed camera exposure alongside structural and surface differences between the non-cooperative physical mock-up and the nominal CAD model. At full scale, 50,776 monocular renders and 1,800 pose-matched stereo pairs along orbital trajectories compare deep-space black and Earth backgrounds at identical motion states. Benchmark evaluations at 50 mm and $5^\\circ$ show that physics-motivated domain randomization unlocks a consistent 2.76-percentage-point stereo advantage over monocular estimation on real imagery, while twofold target-region enlargement raises distant laboratory pass rates from 22.65% to 70.97%. Across full-scale trajectories, estimates remain robust to Earth backgrounds throughout the training range, with failures confined to scale extrapolation at very close range.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.40239v1",
+  "arxiv_id": "2612.41213v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
    "机器学习",
    "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.41171v1",
+  "title": "$S^2$-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection",
+  "authors": [
+   "Rongsheng Xie",
+   "Shiman He",
+   "Shun Zhao",
+   "Changan Li",
+   "Miao Li",
+   "Nuo Chen"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.41171v1",
+  "url": "https://arxiv.org/abs/2612.41171v1",
+  "abstract": "Event-based small object detection (EVSOD) is crucial for scenarios involving high-speed motion and complex backgrounds, such as anti-UAV applications. Since small objects lack appearance cues, existing methods formulate detection as spatiotemporal segmentation. However, they treat polarity merely as a binary input, overlooking the motion cues it encodes. To address this limitation, we propose $S^2$-POEM, a novel spiking sparse convolutional framework for EVSOD. At its core is a POlarity-Encoded Motion learning module (POEM), which decouples positive and negative polarities and leverages spiking neural dynamics to model their asynchronous interactions, thereby enhancing motion-consistent target responses. Moreover, we introduce an Adaptive Integer Leaky Integrate-and-Fire (AI-LIF) neuron, which adapts its leakage dynamics based on event features to accommodate heterogeneous motion patterns. By integrating polarity-encoded motion learning with sparse spike-driven computation, our framework significantly improves feature discrimination while preserving event sparsity, temporal acuity, and inference efficiency. Experiments on the EV-UAV dataset demonstrate that $S^2$-POEM consistently outperforms state-of-the-art methods, achieving improvements of 15.03% in IoU and 9.45% in accuracy while delivering superior computational efficiency. These results further validate the effectiveness of spiking neural dynamics as a native and parameter-efficient mechanism for polarity-encoded motion learning.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.41171v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  }
