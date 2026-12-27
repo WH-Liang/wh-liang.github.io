@@ -1,5 +1,74 @@
 [
  {
+  "id": "openalex:W7172451283",
+  "title": "Growth competition-constrained weakly supervised framework for urban individual tree crown delineation from sub-meter satellite imagery",
+  "authors": [
+   "Zhixiong Tan",
+   "Jiahao Wu",
+   "Qingyan Meng",
+   "Linlin Zhang",
+   "Alimujiang Kasimu",
+   "Siwaner Wang",
+   "Qinglin Tao",
+   "Qikang Zhao"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-25",
+  "doi": "10.1016/j.rse.2026.115841",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115841",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Artificial intelligence",
+   "Tree (set theory)",
+   "Computer science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254429620",
+  "title": "CAFI: Counterfactual alignment and front-door intervention training for deconfounded interpretable referring remote sensing image segmentation",
+  "authors": [
+   "Kui Xiang",
+   "Zhihao Xi",
+   "Yu Qun Meng",
+   "Jiansheng Chen",
+   "Yupeng Deng",
+   "Zhenbo Du",
+   "Diyou Liu",
+   "Jingbo Chen"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-25",
+  "doi": "10.1016/j.isprsjprs.2026.12.030",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.030",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Counterfactual thinking",
+   "Computer science",
+   "Feature (linguistics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7254283687",
   "title": "Contrasting drivers of water clarity in river-flow and non-river-flow lakes: A multi-decadal satellite analysis",
   "authors": [
@@ -24,7 +93,7 @@
   "doi": "10.1016/j.jag.2026.105744",
   "pdf": null,
   "url": "https://doi.org/10.1016/j.jag.2026.105744",
-  "abstract": null,
+  "abstract": "Lakes constitute integral components of the hydrological cycle and play a fundamental role in maintaining ecosystem structure and function. However, water quality is threatened by environmental and anthropogenic pressures. Therefore, analyzing water clarity (Secchi disk depth, Zsd) variations across various types of lake and revealing the associated driving factors are crucial for monitoring and assessment. This study utilized Landsat data to analyze the spatiotemporal variations of Zsd and its association with driving factors, including climatic factors, land use, and landscape in typical river-flow and non-river-flow lakes since 1984, focusing on four representative lakes: two river-flow lakes (Dongting and Poyang Lakes) and two non-river-flow lakes (Baiyangdian and Hengshui Lakes). The findings revealed that Zsd variations and spatial heterogeneity were greater in the river-flow lakes than in the non-river flow lakes. Distinct inter-annual trends in Zsd were observed, characterized by peak values followed by declines. These inter-annual trends were associated with climatic fluctuations and variations in land use and landscape pattern. Quantitative analyses were performed to identify driving factors and time-lagged effect to climate, land use, and landscape patterns. This study provides crucial data and a scientific basis for monitoring and managing lakes under diverse environmental and anthropogenic pressures.",
   "citation_count": 0,
   "concepts": [
    "CLARITY",
@@ -32,7 +101,10 @@
    "Satellite"
   ],
   "source": "openalex",
-  "topics": [],
+  "topics": [
+   "遥感",
+   "三维与几何"
+  ],
   "is_own": false
  },
  {
@@ -49,7 +121,7 @@
   "year": 2026,
   "date": "2026-12-24",
   "doi": "10.1016/j.isprsjprs.2026.12.011",
-  "pdf": null,
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006350/pdf",
   "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.011",
   "abstract": "Semantic segmentation of indoor construction point clouds is essential for generating geometric digital twins for progress monitoring and clash detection. However, manually annotating 3D data for deep learning-based segmentation is labour-intensive and expertise-driven. Labelled data generated from Building Information Models (BIM) offers a scalable alternative, but models trained on idealised geometries suffer from a domain gap when transferred to real-world scans. To address this gap, we investigate a domain generalisation strategy that uses physics-motivated spatial augmentation, Category-level Geometry Embedding (CGE), and neuro-symbolic reasoning through Logic Tensor Networks (LTN). We evaluate the strategy by training on a new large-scale dataset with 13 semantic classes, generated through virtual laser scanning of real multi-trade BIM models, and testing the trained models on real construction laser scans. The augmented models reach 61.7%–62.6% mean mIoU on the primary real scan across three random seeds. Augmentation provides the main gain over the unaugmented baseline (56.2%), whereas CGE and LTN, added as auxiliary regularisers, keep aggregate performance comparable to augmentation alone but improve the difficult MEP classes, which show a larger domain gap. These gains come at the cost of reduced performance for some structural and architectural classes. Ablations attribute the MEP gains mainly to LTN, and, with dynamically learned prototypes, combining both branches yields the highest mean mIoU. These findings indicate where explicit construction knowledge adds value and inform the design of construction-specific segmentation models for geometric digital-twin applications. The source code and data is available at https://github.com/Inshu0302/Sim_to_real .",
   "citation_count": 0,
@@ -79,7 +151,7 @@
   "year": 2026,
   "date": "2026-12-24",
   "doi": "10.1016/j.isprsjprs.2026.12.020",
-  "pdf": null,
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006477/pdf",
   "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.020",
   "abstract": "The success of deep learning algorithms for the semantic segmentation of images has inspired the development of architectures tailored to the unique properties of LiDAR point clouds. However, the limited quantity and diversity of labeled data in geospatial applications often constrain the performance and generalizability of supervised models. To address this challenge, we propose a data augmentation approach that uses the virtual laser scanning simulator HELIOS++ to construct virtual scenes from a labeled real-world point cloud and scan them virtually. Simulating complementary sensing systems and acquisition platforms imprints diverse sensor- and platform-specific characteristics on the resulting point clouds in a physically meaningful way. Scanning the scenes from different perspectives further simulates realistic occlusion effects, creating an augmented training dataset that better resembles real-world conditions. We evaluate the proposed approach across two distinct geospatial domains, forest and urban environments, using three deep learning architectures. On a small forest dataset collected with a handheld LiDAR device, our method improves in-domain performance, increasing the mean IoU by up to 6.0 percentage points. Domain adaptation experiments demonstrate its ability to generalize across sensing modalities, with mean IoU improvements of up to 19.2 percentage points on UAV and terrestrial laser scanning data. Evaluations on the urban Hessigheim 3D dataset indicate that the approach can also transfer to urban scenes, with mean IoU improvements of up to 2.2 percentage points, although the benefits are architecture-dependent. Our results highlight the effectiveness of virtual laser scanning-based data augmentation for improving performance and generalization of deep learning models for the majority of evaluated architecture and dataset combinations, offering a solution to the challenges of limited labeled data.",
   "citation_count": 0,
@@ -116,7 +188,7 @@
   "doi": "10.1016/j.jag.2026.105743",
   "pdf": null,
   "url": "https://doi.org/10.1016/j.jag.2026.105743",
-  "abstract": null,
+  "abstract": "Suspended sediment concentration (SSC) is a critical indicator of fluvial sediment transport. The upper Yangtze is a major sediment source to the mainstem, where dense cascade reservoirs have altered hydrodynamic and depositional conditions. Spatially continuous SSC data are essential for understanding how cascade reservoirs affect sediment dynamics. However, existing studies rely mainly on discrete gauging stations to characterize cross-sectional sediment transport, leaving longitudinal SSC variations across the cascade poorly resolved. To address this gap, we combined Sentinel-2 imagery with hydrological observations and developed a machine-learning SSC retrieval framework using selected SSC-sensitive spectral predictors derived from single-band reflectance and multiband combinations, Synthetic Minority Over-sampling Technique (SMOTE)-based sample balancing, and nested cross-validation. The Panzhihua–Baihetan cascade reach was mapped in 2-km segments. Spatially, alternating high- and low-SSC segments revealed pronounced longitudinal heterogeneity associated with backwater zones. Perennial backwater areas exhibited lower and more stable SSC than variable backwater areas, particularly in Baihetan. Temporally, 83% of the mapped reaches showed significant declines, and reach-averaged SSC decreased from 235.81 ± 76.52 mg/L in 2016 to 66.18 ± 28.59 mg/L in 2025. This decline corresponded to reservoir-development stages. Baihetan’s initial impoundment coincided with a 51% reach-wide decline relative to 2020, followed by widespread low-SSC conditions during joint operation. This study links reach-scale SSC heterogeneity with successive stages of reservoir development, advancing understanding of SSC dynamics in cascade-regulated mountain rivers and providing a spatially continuous basis for coordinated sediment monitoring and management.",
   "citation_count": 0,
   "concepts": [
    "Yangtze river",
@@ -124,7 +196,11 @@
    "Environmental science"
   ],
   "source": "openalex",
-  "topics": [],
+  "topics": [
+   "遥感",
+   "计算机视觉",
+   "机器学习"
+  ],
   "is_own": false
  },
  {
@@ -143,7 +219,7 @@
   "year": 2026,
   "date": "2026-12-24",
   "doi": "10.1080/15481603.2026.2782243",
-  "pdf": null,
+  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2782243?needAccess=true",
   "url": "https://doi.org/10.1080/15481603.2026.2782243",
   "abstract": "Accurate large-scale mapping of mangrove canopy height (CH) and aboveground biomass (AGB) is critical for carbon accounting and ecosystem monitoring, yet existing methods and global datasets often exhibit limited accuracy. This study evaluates the predictive performance and transferability of two state-of-the-art geospatial embeddings, i.e. AEF (‘AlphaEarth Foundations’) and TESSERA (‘Temporal Embeddings of Surface Spectra for Earth Representation and Analysis’), in combination with GEDI (Global Ecosystem Dynamics Investigation). Model training was conducted using GEDI-derived CH (L2A) and AGB (L4A) from three highly diverse, undisturbed, and protected mangrove regions in Indonesia (Sembilang, Bintuni, and Mimika), with AEF embeddings, TESSERA embeddings, and annual composites of Sentinel-1 and Sentinel-2 used as primary predictors. We evaluated the model using 224 cross-continental in-situ measurements from Africa and the Americas. Results were also benchmarked against existing global forest- and mangrove-specific CH and AGB products. AEF consistently outperformed TESSERA for both CH and AGB, achieving higher predictive performance (CH: R2 = 0.59–0.81; AGB: R2 = 0.33–0.55), while TESSERA showed lower but more consistent performance (CH: R2 = 0.46–0.55; AGB: R2 = 0.29–0.41). AEF also outperformed global forest products for both CH and AGB. All models showed higher accuracy in Africa than in the Americas. These results demonstrate that integrating spaceborne LiDAR with geospatial embeddings enables a scalable framework for multi-temporal monitoring of two key forest structural attributes across tropical coastal ecosystems.",
   "citation_count": 0,
@@ -160,96 +236,32 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.41268v1",
-  "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+  "id": "openalex:W4415030184",
+  "title": "A Birotation Solution for Relative Pose Problems",
   "authors": [
-   "Recep Kerem Çelik",
-   "Can Göloğlu"
+   "Hongbo Zhao",
+   "Ziwei Long",
+   "Mengtan Zhang",
+   "Hanli Wang",
+   "Qijun Chen",
+   "Rui Fan"
   ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "venue_short": "TPAMI",
+  "venue_type": "journal",
   "year": 2026,
   "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.41268v1",
-  "url": "https://arxiv.org/abs/2612.41268v1",
-  "abstract": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection. We show the score can rank inputs backwards even when embeddings look healthy. On FashionMNIST and CIFAR-10, Gaussianized 32-dimensional heads use over 98% of their rank, have low covariance error (at most 0.31), and support accurate linear probes (74.5-86.1% on the head, 80.0-89.3% on the backbone), yet OOD AUROC falls as low as 0.02 against chance 0.5. Pretrained LeJEPA, I-JEPA, DINO, and DINOv2 Vision Transformers likewise score patch-shuffled and semantically close OOD images above in-distribution ones, though most still rank unrelated textures and species correctly. We trace the inversion to view invariance: matching a Gaussian stretches regions where data are dense, while invariance flattens those same regions. In one dimension we prove LeJEPA's regularizer (SIGReg) caps the encoder's slope at a constant times 1/p(x), so the densest regions get the tightest cap; a KL objective contains a barrier that prevents this. For encoders that reduce dimension, invariance to crops and color changes can shrink the Jacobian around the training data without disturbing the Gaussian fit. We also prove rescaled random-projection sketches of the log-volume are biased upward on anisotropic spectra; the core bounds are checked in Lean 4. Rank, covariance, and probe accuracy do not certify a Jacobian-based OOD score, so its ranking should be tested directly before use.",
-  "citation_count": 0,
+  "doi": "10.1109/tpami.2026.3767590",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tpami.2026.3767590",
+  "abstract": "Relative pose estimation, a fundamental computer vision problem, has been extensively studied for decades. Existing methods either estimate and decompose the essential matrix or directly estimate the rotation and translation to obtain the solution. This article breaks the mold by tackling this traditional problem with a novel birotation solution. Three basis transformations are first introduced to bridge general relative pose estimation and birotation optimization. Since each basis transformation induces a distinct geometric constraint, three corresponding geometric metrics are derived to quantify the distances between the relative pose to be estimated and these basis transformations. Based on these metrics, three energy functions are constructed and minimized on the Riemannian manifold $\\mathrm{SO(3)}$ by iteratively updating two rotation matrices. The two rotation matrices and the basis transformation corresponding to the minimum energy are ultimately utilized to recover the relative pose. Extensive quantitative and qualitative evaluations across diverse relative pose estimation tasks demonstrate the superior performance of the proposed birotation solution. The project webpage is at mias.group/birotation-solution.",
+  "citation_count": 9,
   "concepts": [
-   "cs.LG"
+   "Basis (linear algebra)",
+   "Rotation matrix",
+   "Pose"
   ],
-  "arxiv_id": "2612.41268v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.41213v1",
-  "title": "PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation",
-  "authors": [
-   "Xinxing Yu",
-   "Tianshun Han",
-   "Yuzhong Wang",
-   "Yunqing Jiang",
-   "Zhuotao Xu",
-   "Liying Yang",
-   "Hao Mo",
-   "Caichun Cen",
-   "Yong Ren",
-   "Yanyan Liang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.41213v1",
-  "url": "https://arxiv.org/abs/2612.41213v1",
-  "abstract": "Current regularization methods for point cloud segmentation typically rely on surrogate objectives defined over feature geometry or output distributions. Our diagnostics show that improvements in these objectives do not consistently translate into higher segmentation accuracy, motivating explicit modeling of point-wise class competition. We observe that many prediction errors arise from imbalanced competition among the ground-truth class, the most competitive incorrect class (TopWrong), and the remaining classes. To address this issue, we propose PointCRO, a prediction-state-aware fine-tuning framework that combines reward-based output regulation with representation-level regularization. Specifically, Class-Group Relative Optimization (CGRO) formulates each point prediction as a class competition and uses competition-aware relative rewards to rebalance the ground-truth, TopWrong, and remaining classes, directly correcting unfavorable prediction states rather than optimizing generic output statistics. Reward-guided Feature-level Kullback--Leibler (RFKL) regularization transfers these reward-induced preferences to pairwise feature relations, aligning representation structure with the desired competition dynamics and stabilizing the resulting prediction correction. Experiments across multiple benchmarks demonstrate consistent improvements in semantic segmentation performance. Endpoint prediction-transition analyses further show that PointCRO better balances error correction and the preservation of correct predictions, supporting prediction-state-aware class competition as a more direct optimization target and reducing the mismatch between surrogate regularization gains and segmentation improvements.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.41213v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.41171v1",
-  "title": "$S^2$-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection",
-  "authors": [
-   "Rongsheng Xie",
-   "Shiman He",
-   "Shun Zhao",
-   "Changan Li",
-   "Miao Li",
-   "Nuo Chen"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.41171v1",
-  "url": "https://arxiv.org/abs/2612.41171v1",
-  "abstract": "Event-based small object detection (EVSOD) is crucial for scenarios involving high-speed motion and complex backgrounds, such as anti-UAV applications. Since small objects lack appearance cues, existing methods formulate detection as spatiotemporal segmentation. However, they treat polarity merely as a binary input, overlooking the motion cues it encodes. To address this limitation, we propose $S^2$-POEM, a novel spiking sparse convolutional framework for EVSOD. At its core is a POlarity-Encoded Motion learning module (POEM), which decouples positive and negative polarities and leverages spiking neural dynamics to model their asynchronous interactions, thereby enhancing motion-consistent target responses. Moreover, we introduce an Adaptive Integer Leaky Integrate-and-Fire (AI-LIF) neuron, which adapts its leakage dynamics based on event features to accommodate heterogeneous motion patterns. By integrating polarity-encoded motion learning with sparse spike-driven computation, our framework significantly improves feature discrimination while preserving event sparsity, temporal acuity, and inference efficiency. Experiments on the EV-UAV dataset demonstrate that $S^2$-POEM consistently outperforms state-of-the-art methods, achieving improvements of 15.03% in IoU and 9.45% in accuracy while delivering superior computational efficiency. These results further validate the effectiveness of spiking neural dynamics as a native and parameter-efficient mechanism for polarity-encoded motion learning.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.41171v1",
-  "source": "arxiv",
+  "source": "openalex",
   "topics": [
    "计算机视觉",
    "机器学习"
