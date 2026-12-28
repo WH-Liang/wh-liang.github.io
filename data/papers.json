@@ -1,5 +1,133 @@
 [
  {
+  "id": "openalex:W7254774181",
+  "title": "Refining urban BRDF retrieval through vegetation-aware extensions of a kernel-driven model: Model development and preliminary evaluation using UAV multi-angle data in Wuhan, China",
+  "authors": [
+   "Tiejun Ye",
+   "Tao He",
+   "Wenchang Li"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.rse.2026.115829",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115829",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Bidirectional reflectance distribution function",
+   "Remote sensing",
+   "Kernel (algebra)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254781293",
+  "title": "The diurnal cycle of subtropical marine stratocumulus intrinsic cloud albedo retrieved from spaceborne lidar",
+  "authors": [
+   "Deyu Wen",
+   "Yang Wang",
+   "Sihang Xu",
+   "Jiahao Guo",
+   "Jia Li",
+   "Bida Jian",
+   "Jiming Li"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.rse.2026.115840",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115840",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Albedo (alchemy)",
+   "Environmental science",
+   "Marine stratocumulus"
+  ],
+  "source": "openalex",
+  "topics": [
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254796730",
+  "title": "PolBiDual: Polarimetric bidirectional cross-attention and dual adversarial fusion for object detection",
+  "authors": [
+   "Xinling Yao",
+   "Jia Hao",
+   "Geng Tong",
+   "Yunyi Bian",
+   "Wenrong Si",
+   "Yiting Yu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.isprsjprs.2026.12.034",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.034",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Polarimetry",
+   "Remote sensing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254795854",
+  "title": "An interactive deep learning pipeline for individual tree segmentation and annotation in 3D forest point clouds",
+  "authors": [
+   "Lanying Wang",
+   "Wentao Sun",
+   "Linlin Xu",
+   "Haiyan Guan",
+   "Jonathan Li"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.jag.2026.105746",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105746",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Deep learning",
+   "Pipeline (software)",
+   "Point cloud"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7172451283",
   "title": "Growth competition-constrained weakly supervised framework for urban individual tree crown delineation from sub-meter satellite imagery",
   "authors": [
@@ -103,6 +231,171 @@
   "source": "openalex",
   "topics": [
    "遥感",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7160930371",
+  "title": "OZ-TAL: Online Zero-Shot Temporal Action Localization",
+  "authors": [
+   "Chaolei Han",
+   "Hongsong Wang",
+   "Xin Gong",
+   "Jie Gui"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-25",
+  "doi": "10.1109/tip.2026.3765805",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3765805",
+  "abstract": "Online Temporal Action Localization (On-TAL) aims to detect the occurrence time and category of actions in untrimmed streaming videos immediately upon their completion. Recent advancements in this field focus on developing more sophisticated frameworks, shifting from Online Action Detection (OAD)-based aggregation paradigm to instance-level understanding. However, existing approaches are typically trained on specific domains and often exhibit limited generalization capabilities when applied to arbitrary videos, particularly in the presence of previously unseen actions. In this paper, we introduce a new task called Online Zero-shot Temporal Action Localization (OZ-TAL), which aims to detect previously unseen actions in an online fashion. To address this task, we propose VFEAL, a training-free framework built on off-the-shelf vision-language models (VLMs). VFEAL first extracts visual and textual representations with class-specific prompts, and then enhances visual representations through a memory-guided feature enhancement mechanism. It further mitigates the inference bias of VLMs with a background-aware K-way classification strategy. Finally, an online action span prediction module is employed to generate action instances. Extensive experiments on THUMOS14 and ActivityNet-1.3 demonstrate that VFEAL achieves strong performance on the OZ-TAL benchmark. The code is available at https://github.com/Chaolei98/OZ-TAL.",
+  "citation_count": 2,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Focus (optics)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254472753",
+  "title": "A Geometrically Consistent Matching Framework for Side-Scan Sonar Mapping",
+  "authors": [
+   "Can Lei",
+   "Hayat Rajani",
+   "Nuno Gracias",
+   "Rafael García",
+   "Huigang Wang"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-25",
+  "doi": "10.1109/tip.2026.3765744",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3765744",
+  "abstract": "Robust matching of side-scan sonar imagery remains a fundamental challenge in seafloor mapping due to view-dependent backscatter, shadows, and geometric distortion. This paper proposes a matching framework that leverages physics-guided decomposed representations and geometric consistency to improve correspondence estimation accuracy across viewpoints. Instead of matching directly on raw sonar images, seabed reflectivity maps are used as a stable matching domain within a training-free pipeline combining SuperPoint and MINIMA-LightGlue. To further improve reliability, a geometry-aware outlier rejection strategy exploits terrain elevation and its physically derived shadow map to remove mismatches in acoustically occluded and topographically inconsistent regions. Quantitative and visual evaluations on two datasets, against state-of-the-art baselines from feature-based, transform-domain, and navigation-driven categories, demonstrate that our method achieves lower matching error, higher geometric consistency, and more reliable registration under viewpoint and appearance variations. The proposed approach provides a data-efficient and physically interpretable solution for high-precision side-scan sonar image matching in seafloor mapping applications.",
+  "citation_count": 0,
+  "concepts": [
+   "Sonar",
+   "Computer vision",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254592838",
+  "title": "Beyond Boxes: Toward SHOI with Interactive Graph Reasoning and Agent-Based Query Learning",
+  "authors": [
+   "Xin Hu",
+   "Ke Qin",
+   "Wen Jun Yin",
+   "Guiduo Duan",
+   "Ming Li",
+   "Guangchun Luo",
+   "Fei Richard Yu",
+   "Tao He"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-25",
+  "doi": "10.1109/tip.2026.3765751",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3765751",
+  "abstract": "Human-object interaction (HOI) detection extends beyond the localization of humans and objects in images to identify the interactions between them. Most existing methods operate in a bounding-box-based paradigm, which limits fine-grained understanding because localization is coarse. In this work, we revisit HOI from a segmentation perspective and formulate segmentation-grounded human-object interaction (SHOI) detection, where each interaction is grounded on pixel-level human and object masks. To address this task, we propose an Ag-BiGT, a segmentation-grounded HOI model that combines an interactive bipartite graph transformer (IBiGT) with an agent-based interaction query generator. The IBiGT refines human and object representations through both global and local context reasoning processes on a bipartite graph, while multiple agents generate spatially aware interaction queries that are explicitly linked to human-object pairs. To support a systematic study of SHOI, we introduce three benchmark datasets, namely, VS-COCO, HICO-SG, and InterSeg, and establish a unified evaluation protocol with strong two-stage and one-stage baselines. Extensive experiments conducted on both SHOI and HOI tasks demonstrate that our proposed Ag-BiGT achieves state-of-the-art performance on the SHOI benchmarks and remains highly competitive when adapted to conventional box-based HOI scenarios. Our code and datasets are available at https://github.com/8078qwe/SHOI.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Graph",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254617098",
+  "title": "SVF-GS: Surround-View Feed-Forward Gaussian Reconstruction for Driving Scenes via Adaptive Allocation and Error-Aware Refinement",
+  "authors": [
+   "Zhipeng Dong",
+   "Yushen Wang",
+   "Jiadong Tang",
+   "Mengyin Fu",
+   "Yufeng Yue",
+   "Yi Min Yang"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-25",
+  "doi": "10.1109/tip.2026.3765820",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3765820",
+  "abstract": "Feed-forward surround-view Gaussian reconstruction is drawing increasing attention in autonomous driving because it can directly predict renderable 3D Gaussians in a single forward pass, enabling rapid modeling of surrounding scenes. Current pixel-based methods still assign a fixed Gaussian to every pixel, lacking the flexibility to adjust allocation based on scene complexity, resulting in redundant Gaussians in simple regions while failing to capture fine details in complex areas. Moreover, they lack self-correction capabilities after single-step inference, constraining expressiveness to network capacity and leaving occlusion- or scale-induced residuals uncorrected. In this paper, we introduce SVF-GS, which couples Complexity- Aware Dynamic Gaussian Allocation (CADGA) to distribute Gaussians according to scene complexity and Error-Aware Gaussian Refinement (EAGR) to transform rendering errors into feed-forward updates for the dynamically assigned Gaussians, achieving adaptive resource allocation and error-driven refinement within a single forward pass. Extensive experiments on the nuScenes dataset demonstrate that SVF-GS achieves state-of-the-art performance among feed-forward Gaussian reconstruction methods and outperforms optimization-based methods in both reconstruction speed and novel-view synthesis quality. Our project page is at: https://dzp62442.github.io/SVF-GS-page.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Computer vision",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254664582",
+  "title": "GaussianPretrain: A Simple Unified 3D Gaussian Representation for Visual Pre-training in Autonomous Driving",
+  "authors": [
+   "Shaoqing Xu",
+   "Fang Li",
+   "Shengyin Jiang",
+   "Ziying Song",
+   "Zhi-Xin Yang"
+  ],
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-25",
+  "doi": "10.1109/tip.2026.3763342",
+  "pdf": null,
+  "url": "https://doi.org/10.1109/tip.2026.3763342",
+  "abstract": "Self-supervised learning has made substantial strides in image processing, while visual pre-training for autonomous driving remains challenging due to its demand for comprehensive 3D scene understanding. Existing methods often struggle with a trade-off, either focusing on geometric information while neglecting texture, or relying on computationally intensive implicit representations like Neural Radiance Fields (NeRFs). In this context, 3D Gaussian Splatting (3D-GS) has emerged as a powerful alternative, offering explicit and efficient scene representation. However, its original design for per-scene optimization poses significant hurdles for adaptation into a generalizable pre-training paradigm. To bridge this gap, we introduce GaussianPretrain, the first framework to successfully harness the explicit nature of 3DGS for visual pre-training in autonomous driving. Our core innovation lies in a mechanism that transforms 3DGS from a scene-specific tool into a feed-forward, learnable feature representation. We propose a Ray-based 3D Gaussian Anchor Guidance strategy that initializes learnable anchors from sparse LiDAR projections, thereby circumventing the need for costly per-scene optimization. This is coupled with a depth-aware masking strategy inspired by masked autoencoders, which focuses computation on semantically relevant foreground regions for maximal efficiency. By learning to predict the parameters of these Gaussian anchors, our model develops a rich, unified understanding of both scene geometry and texture. We demonstrate the effectiveness of GaussianPretrain across multiple downstream 3D perception tasks, while reduces decoder-level latency by 40.6% and GPU memory by 30.0% relative to the NeRF-based method UniPAd. Under the default MAE setting, the complete pretraining pipeline reduces end-to-end latency by 7.7% and peak GPU memory by 10.8%; at 1/4 FULL resolution, the reductions reach 59.7% and 54.3%, respectively. These results highlight GaussianPretrain as an effective and efficient visual pre-training framework for autonomous driving. Source code is available at https://github.com/Public-BOTs/GaussianPretrain.",
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Artificial intelligence",
+   "Computer vision"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
    "三维与几何"
   ],
   "is_own": false
@@ -397,6 +690,33 @@
    "Computer science",
    "Artificial intelligence",
    "Graph"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254289247",
+  "title": "Data-derived time scales for label-free anomaly detection in sparse event streams",
+  "authors": [
+   "Onishi Tatsuki"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-24",
+  "doi": "10.1016/j.patcog.2026.115704",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115704",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Thresholding",
+   "Detector",
+   "Event (particle physics)"
   ],
   "source": "openalex",
   "topics": [
@@ -6005,6 +6325,38 @@
   "is_own": false
  },
  {
+  "id": "openalex:W7254153486",
+  "title": "Rethinking the bridge between incomplete and complete points in point cloud completion task",
+  "authors": [
+   "Yuxiang Yan",
+   "Guanghao Li",
+   "Yifan Yang",
+   "Shuai Zuo",
+   "Ming Gao",
+   "Jian Pu"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-23",
+  "doi": "10.1016/j.patcog.2026.115564",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115564",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Robustness (evolution)",
+   "Point cloud"
+  ],
+  "source": "openalex",
+  "topics": [
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7254157967",
   "title": "A shared prompt pool learning with adaptive scale cross-attention for zero-shot anomaly detection",
   "authors": [
@@ -6887,6 +7239,34 @@
   ],
   "source": "openalex",
   "topics": [],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7253969569",
+  "title": "Outlier detection by fusing fuzzy granularity with density curvature and feature perturbation",
+  "authors": [
+   "Jianhua Dai",
+   "Ling Jiang"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-22",
+  "doi": "10.1016/j.patcog.2026.115575",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.patcog.2026.115575",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Pattern recognition (psychology)",
+   "Artificial intelligence",
+   "Outlier"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉"
+  ],
   "is_own": false
  },
  {
@@ -13027,98 +13407,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7251854986",
-  "title": "Local optimal transport with topological guidance for unpaired single-cell multi-omics clustering",
-  "authors": [
-   "Wen Lu",
-   "Miaomiao Li",
-   "Jun Wang",
-   "Xinzhong Zhu"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.patcog.2026.115532",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115532",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Representation (politics)",
-   "Computer science",
-   "Cluster analysis"
-  ],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7251884332",
-  "title": "Robust OOD detection via perturbation-semantic duality with stable perturbation optimization",
-  "authors": [
-   "Xu Cao",
-   "Qing Liu",
-   "Lei Ma",
-   "Yingjun Deng",
-   "Jianhao Zhang",
-   "Ou Wu"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.patcog.2026.115529",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115529",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Hyperparameter",
-   "Adversarial system",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7251980200",
-  "title": "PGLA-Fusion: A lightweight progressive ghost and local-attention network for infrared and visible image fusion",
-  "authors": [
-   "Canlin Li",
-   "Xunpeng Guo",
-   "Qiucheng Yu",
-   "Deqiang He",
-   "Lihua Bi"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-14",
-  "doi": "10.1016/j.patcog.2026.115531",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115531",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Encoder",
-   "Feature (linguistics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7250977918",
   "title": "Satellite remote sensing of global net surface radiation and its components: Methods, validations, products, and applications",
   "authors": [
@@ -16557,142 +16845,6 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7247596678",
-  "title": "2D Robust Non-Uniform Block Sparse Bayesian Learning for ISAR Pulse Reconstruction and Imaging",
-  "authors": [
-   "Sui Wang",
-   "Xiurong Wang",
-   "Shuang Yue",
-   "Huagui Du",
-   "Dong Feng",
-   "Chongyi Fan",
-   "Xiaotao Huang"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-07",
-  "doi": "10.1109/tip.2026.3758229",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3758229",
-  "abstract": "The full aperture inverse synthetic aperture radar (ISAR) echoes yield well-focused image. However, ISAR imaging targets are typically located in the far field and exhibit significant complex motion, resulting in limited available aperture and low signal-to-noise ratio (SNR). The imaging results of sparse aperture (SA) echoes suffer from prominent grating lobes. Leveraging the inherent strong sparsity of ISAR targets, the compressive sensing (CS) algorithm enable precise reconstruction of missing apertures. Traditional sparse imaging algorithms inherently assume that the scattering points are isolated, thus neglecting the structural information of the target. Exploiting the target's block sparsity facilitates accurate structural reconstruction. However, most algorithms rely on predefined structural assumptions, and they cannot adaptively capture the non-uniform block sparsity of the target. To address these problems, this paper proposes a two-dimensional (2D) robust non-uniform block (NUB) sparse Bayesian learning (SBL) imaging method, along with its fast solution. The proposed methods utilize 2D non-uniform block structure to characterize the inherent details of the target. Subsequently, a set of coupled hyperparameters is used to regulate the sparsity of signal coefficients. Each hyperparameter can preset its coupled neighbors and coefficients in a predefined manner, promoting block sparsity and robustness. Moreover, self-guided filtering is incorporated into the coupling computation step to suppress false scatterers that may arise from the strong block sparse constraint under low SNR. This smoothing operation eliminates spurious points as much as possible. In Bayesian learning, the inverse operation of the covariance matrix leads to low computational efficiency. To avoid matrix inversion, the Lipschitz continuity of the gradient is used to construct a minorizing surrogate lower bound for the ELBO. As a result, the original dense coupling matrix can be replaced by a diagonal one, avoiding high dimensional matrix inversion. Experimental results on both simulated and measured data demonstrate that the proposed methods effectively characterize the overall structure of ISAR images under low SNR and sampling rate conditions, while the fast solution significantly improves computational efficiency.",
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Inverse synthetic aperture radar"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7247613970",
-  "title": "Refining Active Domain Adaptation With Dirichlet Uncertainty and Local Contrastive Structures",
-  "authors": [
-   "Yanchao Li",
-   "Ziteng Xie",
-   "Bolei Zhang",
-   "Guangwei Gao",
-   "Chia‐Wen Lin"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-07",
-  "doi": "10.1109/tip.2026.3758237",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3758237",
-  "abstract": "Active Domain Adaptation (ADA) aims to efficiently select informative samples from a target domain to mitigate performance degradation under domain shift. However, uncertainty estimates based solely on softmax probabilities can become unreliable under distribution mismatch, while local prediction information and target-domain category geometry are not always jointly exploited. To address these issues, we propose an active domain adaptation framework that combines evidential Dirichlet uncertainty with category-aware local feature geometry. Specifically, we model predictive uncertainty with a Dirichlet distribution and use its expected predictive entropy as a distributional uncertainty signal. We further introduce a local-information ratio that compares the relative distances to pseudo same-category and different-category neighbors, providing a geometry-based measure of local category ambiguity. The two signals are used sequentially for active querying, while the same local structure guides confidence-weighted contrastive representation refinement and high-confidence target-sample reuse. We explicitly position the method against prior Dirichlet-based and local-context ADA approaches and empirically investigate the effects of query ordering, candidate-pool size, pseudo-label noise, calibration, and computational overhead. Extensive experiments on multiple domain adaptation benchmarks demonstrate the effectiveness of the proposed integrated framework.",
-  "citation_count": 0,
-  "concepts": [
-   "Refining (metallurgy)",
-   "Computer science",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7247695931",
-  "title": "Sparse Spectral Mixture-of-Experts Learning for Hyperspectral Object Tracking",
-  "authors": [
-   "Long Gao",
-   "Songyuheng Gao",
-   "Yunhe Zhang",
-   "Gang He",
-   "Weiying Xie",
-   "Yunsong Li"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-07",
-  "doi": "10.1109/tip.2026.3758233",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3758233",
-  "abstract": "Hyperspectral (HS) object tracking utilizes rich spectral signatures to distinguish targets in complex scenarios. However, it faces significant challenges stemming from data scarcity and high-dimensional spectral redundancy. Existing methods that transfer pre-trained RGB trackers to the HS domain often struggle to balance effective information utilization with noise suppression. To address these limitations, this paper proposes Sparse Spectral Mixture-of-Experts learning for hyperspectral object tracking (SparseMoE). Firstly, we introduce a lightweight hyperspectral band expert (HBE) module, which leverages a multi-expert mechanism to perform fine-grained feature extraction across distinct band groups, ensuring comprehensive spectral representation. Secondly, to mitigate the impact of task-irrelevant noise, we design a sparse redundancy denoiser (SRD) module. By computing the semantic relevance between spectral and spatial features, the SRD enforces sparsity constraints to adaptively select and retain only the most discriminative spectral cues. Extensive experiments on seven benchmark datasets, including HOTC2020, HOTC2023, and HOTC2024, demonstrate that SparseMoE consistently achieves state-of-the-art (SOTA) performance. The results validate the effectiveness of synergizing MoE architectures with sparse learning for robust HS object tracking. The code will be released at https://github.com/lgao001/SparseMoE.",
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Hyperspectral imaging",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7247794218",
-  "title": "Learning Spectral Consistency and Detail Refinement for Hyperspectral Image Fusion",
-  "authors": [
-   "Qiya Song",
-   "Shuo Guo",
-   "Shutao Li",
-   "Hongzhi Zhou",
-   "Bin Sun",
-   "Leyuan Fang"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-07",
-  "doi": "10.1109/tip.2026.3758231",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3758231",
-  "abstract": "Hyperspectral image (HSI) and multispectral image (MSI) fusion aims to reconstruct a high-resolution HSI (HRHSI) by combining the rich spectral information of HSI with the fine spatial details of MSI. As a result, they often suffer from two limitations: 1) insufficient spectral constraints during reconstruction, which may lead to spectral inconsistency; and 2) an inherent imbalance between spatial enhancement and spectral preservation, causing spectral distortion when refining high-resolution details. To overcome these limitations, we reinterpret HSI-MSI fusion as a spectrally constrained detail reconstruction problem. Based on this formulation, we propose a two-stage collaborative Spectral-Consistent and Detail-Refinement Network (SCDRNet). In the first stage, an MSI-aligned latent coefficient estimator and a shared nonlinear spectral reconstruction network learn a spectrally constrained mapping from MSI-dimensional representations to HSI, yielding a preliminary HRHSI initialization. In the second stage, a detail enhancement network is designed to jointly refine spectral and spatial details. This network employs a wavelet-based decomposition along with the Dual-Guided Multi-Head Hybrid Attention (DGMHA) mechanism which utilizes complementary information from both HSI and MSI to enhance high-frequency structures. For low-frequency components, we replace the original subbands with spectrally rich features extracted from HSI, thereby compensating for spectral deficiencies in the residual components. Extensive experiments on three simulated benchmark datasets and additional evaluation on real-world Gaofen observations demonstrate the effectiveness of the proposed method in spatial detail restoration and spectral preservation.",
-  "citation_count": 0,
-  "concepts": [
-   "Artificial intelligence",
-   "Hyperspectral imaging",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
   "id": "openalex:W7246771520",
   "title": "Editorial Board",
   "authors": [],
@@ -16704,25 +16856,6 @@
   "doi": "10.1016/s0034-4257(26)00583-3",
   "pdf": "https://www.sciencedirect.com/science/article/pii/S0034425726005833/pdf",
   "url": "https://doi.org/10.1016/s0034-4257(26)00583-3",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [],
-  "source": "openalex",
-  "topics": [],
-  "is_own": false
- },
- {
-  "id": "openalex:W7246475544",
-  "title": "Editorial Board",
-  "authors": [],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-06",
-  "doi": "10.1016/s0924-2716(26)00624-6",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006246/pdf",
-  "url": "https://doi.org/10.1016/s0924-2716(26)00624-6",
   "abstract": null,
   "citation_count": 0,
   "concepts": [],
@@ -17309,37 +17442,6 @@
    "Equivariant map",
    "Prior probability",
    "Rotation (mathematics)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W4414929325",
-  "title": "Recovering Partially Corrupted Objects via Sketch-Guided Bidirectional Feature Interaction",
-  "authors": [
-   "Yongle Zhang",
-   "Yimin Liu",
-   "Yan Huang",
-   "Qiang Wu"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-03",
-  "doi": "10.1109/tip.2026.3757241",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3757241",
-  "abstract": "Text-guided diffusion models have achieved remarkable success in object inpainting by providing high-level semantic guidance through text prompts. However, they often lack precise pixel-level spatial control, especially in scenarios involving partially corrupted objects where critical uncorrupted cues remain. To overcome this limitation, sketch-guided methods have been introduced, using either indirect gradient modulation or direct sketch injection to improve structural control. Yet, existing approaches typically establish a one-way mapping from the sketch to the masked regions only, neglecting the contextual information from unmasked object areas. This leads to a disconnection between the sketch and the uncorrupted content, thereby causing sketch-guided inconsistency and structural mismatch. To tackle this challenge, we propose a sketch-guided bidirectional feature interaction framework built upon a pre-trained Stable Diffusion model. Our bidirectional interaction features two complementary directions, context-to-sketch and sketch-to-inpainting, that enable fine-grained spatial control for partially corrupted object inpainting. In the context-to-sketch direction, multi-scale latents from uncorrupted object regions are propagated to the sketch branch to generate a visual mask that adapts the sketch features to the visible context and denoising progress. In the sketch-to-inpainting direction, a sketch-conditional affine transformation modulates the influence of sketch guidance based on the learned visual mask, ensuring consistency with uncorrupted object content. This interaction is applied at multiple scales within the encoder of the diffusion U-Net, enabling the model to restore object structures with enhanced spatial fidelity. Extensive experiments on two newly constructed benchmark datasets demonstrate that our method achieves better sketch-guided consistency than state-of-the-art approaches.",
-  "citation_count": 0,
-  "concepts": [
-   "Sketch",
-   "Computer science",
-   "Artificial intelligence"
   ],
   "source": "openalex",
   "topics": [
@@ -18151,39 +18253,6 @@
    "遥感",
    "计算机视觉",
    "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7242446694",
-  "title": "Revealing the spatio-temporal pattern of the aging population using the Spatial-Leslie model",
-  "authors": [
-   "Anqi Chen",
-   "Kai Cao",
-   "Xuying Bai",
-   "Xia Li",
-   "Qiushi Feng",
-   "Ruijun Wu"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-01",
-  "doi": "10.1016/j.jag.2026.105695",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105695",
-  "abstract": "Population aging has become a significant global challenge. Reliable demographic estimation is essential for understanding the spatial dynamics of aging populations and supporting the development of a sustainable, inclusive, and active aging society. However, existing population datasets often provide insufficient age-specific spatial detail, and integrating fine-grained population estimation with spatially explicit demographic projection remains a critical research challenge. To address this, we introduce a deep learning approach that integrates Convolutional Neural Networks (CNNs) with a multi-head self-attention mechanism to generate age-specific population grids for 2010 at a 100 m resolution. Based on this foundation, the “Spatial-Leslie” model was proposed to project the spatial distribution of the aging population from 2015 to 2050. The projected distribution for 2020 was rigorously validated against census data, while projections for subsequent years serve as scenario-based outputs. The model was applied to Shanghai, China, resulting in a spatial dataset that captures the distributional dynamics of the aging population with substantially improved accuracy. The results demonstrate substantial improvements in accuracy: for individuals aged 65 and above, the relative root mean square error (%RMSE) is 0.34, indicating an absolute reduction of 0.28 compared with WorldPop (0.62). The projected population distribution for 2020 shows that the R 2 values for all age groups range from 0.73 to 0.83, with the strongest predictive performance for the 15–64 age group (R 2 = 0.83). This study aims to provide scientific and technical support for aging-related research by delivering high-precision population distribution data, thereby offering a robust basis for informed decision-making to address future challenges associated with population aging.",
-  "citation_count": 0,
-  "concepts": [
-   "Population",
-   "Population ageing",
-   "Census"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习"
   ],
   "is_own": false
  },
@@ -19251,78 +19320,6 @@
   "topics": [
    "遥感"
   ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7237070493",
-  "title": "Towards root-zone soil moisture and soil moisture profile measurement from space: A review of P-band radiometry, synthetic aperture radar, and signals-of-opportunity reflectometry",
-  "authors": [
-   "Shen Xiaoji",
-   "Liujun Zhu",
-   "Nan Ye",
-   "Hongtao Shi",
-   "Tengteng Zuo",
-   "Tianyu Cui",
-   "Qiaozhu Ji",
-   "Giovanni Macelloni",
-   "Foad Brakhasi",
-   "Xiaoling Wu",
-   "Di Zhu",
-   "Xiaolong Dong",
-   "Xin Li",
-   "Jeffrey P. Walker"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-20",
-  "doi": "10.1016/j.rse.2026.115755",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115755",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Reflectometry",
-   "Remote sensing",
-   "Moisture"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7237166490",
-  "title": "Bridging multi-source satellite land surface temperature and WRF-simulated diurnal dynamics for reconstructing 1-km hourly near-surface air temperature in complex mountain regions",
-  "authors": [
-   "Xinyao Xie",
-   "Yong Wang",
-   "Wei Zhao",
-   "Gaofei Yin",
-   "Junli Zhao",
-   "Bing Cheng",
-   "Tao Yang",
-   "Jiujiang Wu"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-11-20",
-  "doi": "10.1016/j.rse.2026.115798",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115798",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Weather Research and Forecasting Model",
-   "Environmental science",
-   "Satellite"
-  ],
-  "source": "openalex",
-  "topics": [],
   "is_own": false
  },
  {

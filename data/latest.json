@@ -1,5 +1,133 @@
 [
  {
+  "id": "openalex:W7254774181",
+  "title": "Refining urban BRDF retrieval through vegetation-aware extensions of a kernel-driven model: Model development and preliminary evaluation using UAV multi-angle data in Wuhan, China",
+  "authors": [
+   "Tiejun Ye",
+   "Tao He",
+   "Wenchang Li"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.rse.2026.115829",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115829",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Bidirectional reflectance distribution function",
+   "Remote sensing",
+   "Kernel (algebra)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254781293",
+  "title": "The diurnal cycle of subtropical marine stratocumulus intrinsic cloud albedo retrieved from spaceborne lidar",
+  "authors": [
+   "Deyu Wen",
+   "Yang Wang",
+   "Sihang Xu",
+   "Jiahao Guo",
+   "Jia Li",
+   "Bida Jian",
+   "Jiming Li"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.rse.2026.115840",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115840",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Albedo (alchemy)",
+   "Environmental science",
+   "Marine stratocumulus"
+  ],
+  "source": "openalex",
+  "topics": [
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254796730",
+  "title": "PolBiDual: Polarimetric bidirectional cross-attention and dual adversarial fusion for object detection",
+  "authors": [
+   "Xinling Yao",
+   "Jia Hao",
+   "Geng Tong",
+   "Yunyi Bian",
+   "Wenrong Si",
+   "Yiting Yu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.isprsjprs.2026.12.034",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.034",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Polarimetry",
+   "Remote sensing"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7254795854",
+  "title": "An interactive deep learning pipeline for individual tree segmentation and annotation in 3D forest point clouds",
+  "authors": [
+   "Lanying Wang",
+   "Wentao Sun",
+   "Linlin Xu",
+   "Haiyan Guan",
+   "Jonathan Li"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-26",
+  "doi": "10.1016/j.jag.2026.105746",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105746",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Deep learning",
+   "Pipeline (software)",
+   "Point cloud"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7172451283",
   "title": "Growth competition-constrained weakly supervised framework for urban individual tree crown delineation from sub-meter satellite imagery",
   "authors": [
@@ -108,163 +236,33 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7254301021",
-  "title": "Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation",
+  "id": "openalex:W7160930371",
+  "title": "OZ-TAL: Online Zero-Shot Temporal Action Localization",
   "authors": [
-   "Inshu Chauhan",
-   "Mohammad Hassan Vali",
-   "Olli Seppänen"
+   "Chaolei Han",
+   "Hongsong Wang",
+   "Xin Gong",
+   "Jie Gui"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
+  "venue": "IEEE Transactions on Image Processing",
+  "venue_short": "TIP",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-24",
-  "doi": "10.1016/j.isprsjprs.2026.12.011",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006350/pdf",
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.011",
-  "abstract": "Semantic segmentation of indoor construction point clouds is essential for generating geometric digital twins for progress monitoring and clash detection. However, manually annotating 3D data for deep learning-based segmentation is labour-intensive and expertise-driven. Labelled data generated from Building Information Models (BIM) offers a scalable alternative, but models trained on idealised geometries suffer from a domain gap when transferred to real-world scans. To address this gap, we investigate a domain generalisation strategy that uses physics-motivated spatial augmentation, Category-level Geometry Embedding (CGE), and neuro-symbolic reasoning through Logic Tensor Networks (LTN). We evaluate the strategy by training on a new large-scale dataset with 13 semantic classes, generated through virtual laser scanning of real multi-trade BIM models, and testing the trained models on real construction laser scans. The augmented models reach 61.7%–62.6% mean mIoU on the primary real scan across three random seeds. Augmentation provides the main gain over the unaugmented baseline (56.2%), whereas CGE and LTN, added as auxiliary regularisers, keep aggregate performance comparable to augmentation alone but improve the difficult MEP classes, which show a larger domain gap. These gains come at the cost of reduced performance for some structural and architectural classes. Ablations attribute the MEP gains mainly to LTN, and, with dynamically learned prototypes, combining both branches yields the highest mean mIoU. These findings indicate where explicit construction knowledge adds value and inform the design of construction-specific segmentation models for geometric digital-twin applications. The source code and data is available at https://github.com/Inshu0302/Sim_to_real .",
-  "citation_count": 0,
-  "concepts": [
-   "Point cloud",
-   "Segmentation",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7254310077",
-  "title": "Virtual laser scanning-based data augmentation for improved semantic segmentation of LiDAR point clouds in geospatial applications",
-  "authors": [
-   "Felix Rocco Matzke",
-   "Anette Eltner"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": "10.1016/j.isprsjprs.2026.12.020",
-  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006477/pdf",
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.020",
-  "abstract": "The success of deep learning algorithms for the semantic segmentation of images has inspired the development of architectures tailored to the unique properties of LiDAR point clouds. However, the limited quantity and diversity of labeled data in geospatial applications often constrain the performance and generalizability of supervised models. To address this challenge, we propose a data augmentation approach that uses the virtual laser scanning simulator HELIOS++ to construct virtual scenes from a labeled real-world point cloud and scan them virtually. Simulating complementary sensing systems and acquisition platforms imprints diverse sensor- and platform-specific characteristics on the resulting point clouds in a physically meaningful way. Scanning the scenes from different perspectives further simulates realistic occlusion effects, creating an augmented training dataset that better resembles real-world conditions. We evaluate the proposed approach across two distinct geospatial domains, forest and urban environments, using three deep learning architectures. On a small forest dataset collected with a handheld LiDAR device, our method improves in-domain performance, increasing the mean IoU by up to 6.0 percentage points. Domain adaptation experiments demonstrate its ability to generalize across sensing modalities, with mean IoU improvements of up to 19.2 percentage points on UAV and terrestrial laser scanning data. Evaluations on the urban Hessigheim 3D dataset indicate that the approach can also transfer to urban scenes, with mean IoU improvements of up to 2.2 percentage points, although the benefits are architecture-dependent. Our results highlight the effectiveness of virtual laser scanning-based data augmentation for improving performance and generalization of deep learning models for the majority of evaluated architecture and dataset combinations, offering a solution to the challenges of limited labeled data.",
-  "citation_count": 0,
-  "concepts": [
-   "Point cloud",
-   "Lidar",
-   "Computer science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7254320556",
-  "title": "Satellite-based retrieval and spatiotemporal dynamics of suspended sediment concentration in the upper Yangtze River under cascade reservoir regulation",
-  "authors": [
-   "Xinquan Liu",
-   "Zhengbao Sun",
-   "Ronghua Zhong",
-   "Qi Yi",
-   "Qi Song",
-   "Shuai Wang",
-   "Qigeng Luo"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": "10.1016/j.jag.2026.105743",
+  "date": "2026-12-25",
+  "doi": "10.1109/tip.2026.3765805",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105743",
-  "abstract": "Suspended sediment concentration (SSC) is a critical indicator of fluvial sediment transport. The upper Yangtze is a major sediment source to the mainstem, where dense cascade reservoirs have altered hydrodynamic and depositional conditions. Spatially continuous SSC data are essential for understanding how cascade reservoirs affect sediment dynamics. However, existing studies rely mainly on discrete gauging stations to characterize cross-sectional sediment transport, leaving longitudinal SSC variations across the cascade poorly resolved. To address this gap, we combined Sentinel-2 imagery with hydrological observations and developed a machine-learning SSC retrieval framework using selected SSC-sensitive spectral predictors derived from single-band reflectance and multiband combinations, Synthetic Minority Over-sampling Technique (SMOTE)-based sample balancing, and nested cross-validation. The Panzhihua–Baihetan cascade reach was mapped in 2-km segments. Spatially, alternating high- and low-SSC segments revealed pronounced longitudinal heterogeneity associated with backwater zones. Perennial backwater areas exhibited lower and more stable SSC than variable backwater areas, particularly in Baihetan. Temporally, 83% of the mapped reaches showed significant declines, and reach-averaged SSC decreased from 235.81 ± 76.52 mg/L in 2016 to 66.18 ± 28.59 mg/L in 2025. This decline corresponded to reservoir-development stages. Baihetan’s initial impoundment coincided with a 51% reach-wide decline relative to 2020, followed by widespread low-SSC conditions during joint operation. This study links reach-scale SSC heterogeneity with successive stages of reservoir development, advancing understanding of SSC dynamics in cascade-regulated mountain rivers and providing a spatially continuous basis for coordinated sediment monitoring and management.",
-  "citation_count": 0,
+  "url": "https://doi.org/10.1109/tip.2026.3765805",
+  "abstract": "Online Temporal Action Localization (On-TAL) aims to detect the occurrence time and category of actions in untrimmed streaming videos immediately upon their completion. Recent advancements in this field focus on developing more sophisticated frameworks, shifting from Online Action Detection (OAD)-based aggregation paradigm to instance-level understanding. However, existing approaches are typically trained on specific domains and often exhibit limited generalization capabilities when applied to arbitrary videos, particularly in the presence of previously unseen actions. In this paper, we introduce a new task called Online Zero-shot Temporal Action Localization (OZ-TAL), which aims to detect previously unseen actions in an online fashion. To address this task, we propose VFEAL, a training-free framework built on off-the-shelf vision-language models (VLMs). VFEAL first extracts visual and textual representations with class-specific prompts, and then enhances visual representations through a memory-guided feature enhancement mechanism. It further mitigates the inference bias of VLMs with a background-aware K-way classification strategy. Finally, an online action span prediction module is employed to generate action instances. Extensive experiments on THUMOS14 and ActivityNet-1.3 demonstrate that VFEAL achieves strong performance on the OZ-TAL benchmark. The code is available at https://github.com/Chaolei98/OZ-TAL.",
+  "citation_count": 2,
   "concepts": [
-   "Yangtze river",
-   "Cascade",
-   "Environmental science"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7254256505",
-  "title": "Scalable estimation of mangrove canopy height and aboveground biomass using GEDI and geospatial embeddings: cross-continental transferability",
-  "authors": [
-   "Adam Irwansyah Fauzi",
-   "Clement Atzberger",
-   "Ardalan Daryaei",
-   "Nirmawana Simarmata",
-   "Markus Immitzer"
-  ],
-  "venue": "GIScience & Remote Sensing",
-  "venue_short": "GISci. Remote Sens.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": "10.1080/15481603.2026.2782243",
-  "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15481603.2026.2782243?needAccess=true",
-  "url": "https://doi.org/10.1080/15481603.2026.2782243",
-  "abstract": "Accurate large-scale mapping of mangrove canopy height (CH) and aboveground biomass (AGB) is critical for carbon accounting and ecosystem monitoring, yet existing methods and global datasets often exhibit limited accuracy. This study evaluates the predictive performance and transferability of two state-of-the-art geospatial embeddings, i.e. AEF (‘AlphaEarth Foundations’) and TESSERA (‘Temporal Embeddings of Surface Spectra for Earth Representation and Analysis’), in combination with GEDI (Global Ecosystem Dynamics Investigation). Model training was conducted using GEDI-derived CH (L2A) and AGB (L4A) from three highly diverse, undisturbed, and protected mangrove regions in Indonesia (Sembilang, Bintuni, and Mimika), with AEF embeddings, TESSERA embeddings, and annual composites of Sentinel-1 and Sentinel-2 used as primary predictors. We evaluated the model using 224 cross-continental in-situ measurements from Africa and the Americas. Results were also benchmarked against existing global forest- and mangrove-specific CH and AGB products. AEF consistently outperformed TESSERA for both CH and AGB, achieving higher predictive performance (CH: R2 = 0.59–0.81; AGB: R2 = 0.33–0.55), while TESSERA showed lower but more consistent performance (CH: R2 = 0.46–0.55; AGB: R2 = 0.29–0.41). AEF also outperformed global forest products for both CH and AGB. All models showed higher accuracy in Africa than in the Americas. These results demonstrate that integrating spaceborne LiDAR with geospatial embeddings enables a scalable framework for multi-temporal monitoring of two key forest structural attributes across tropical coastal ecosystems.",
-  "citation_count": 0,
-  "concepts": [
-   "Geospatial analysis",
-   "Transferability",
-   "Mangrove"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W4415030184",
-  "title": "A Birotation Solution for Relative Pose Problems",
-  "authors": [
-   "Hongbo Zhao",
-   "Ziwei Long",
-   "Mengtan Zhang",
-   "Hanli Wang",
-   "Qijun Chen",
-   "Rui Fan"
-  ],
-  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-  "venue_short": "TPAMI",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-24",
-  "doi": "10.1109/tpami.2026.3767590",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tpami.2026.3767590",
-  "abstract": "Relative pose estimation, a fundamental computer vision problem, has been extensively studied for decades. Existing methods either estimate and decompose the essential matrix or directly estimate the rotation and translation to obtain the solution. This article breaks the mold by tackling this traditional problem with a novel birotation solution. Three basis transformations are first introduced to bridge general relative pose estimation and birotation optimization. Since each basis transformation induces a distinct geometric constraint, three corresponding geometric metrics are derived to quantify the distances between the relative pose to be estimated and these basis transformations. Based on these metrics, three energy functions are constructed and minimized on the Riemannian manifold $\\mathrm{SO(3)}$ by iteratively updating two rotation matrices. The two rotation matrices and the basis transformation corresponding to the minimum energy are ultimately utilized to recover the relative pose. Extensive quantitative and qualitative evaluations across diverse relative pose estimation tasks demonstrate the superior performance of the proposed birotation solution. The project webpage is at mias.group/birotation-solution.",
-  "citation_count": 9,
-  "concepts": [
-   "Basis (linear algebra)",
-   "Rotation matrix",
-   "Pose"
+   "Computer science",
+   "Artificial intelligence",
+   "Focus (optics)"
   ],
   "source": "openalex",
   "topics": [
    "计算机视觉",
-   "机器学习"
+   "多模态"
   ],
   "is_own": false
  }
