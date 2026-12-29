@@ -1,5 +1,40 @@
 [
  {
+  "id": "openalex:W7254853220",
+  "title": "Fine-scale mapping of plastic greenhouses from very high-resolution remote sensing imagery: A global benchmark dataset and boundary-guided separation-aware network",
+  "authors": [
+   "Ying Wang",
+   "Peng Zhang",
+   "Yanlan Wu",
+   "Hui Yang",
+   "Biao Wang",
+   "Chunlin Wang",
+   "Xi Zhang",
+   "Peijun Du"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-27",
+  "doi": "10.1016/j.rse.2026.115842",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115842",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Environmental science",
+   "Benchmark (surveying)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
   "id": "openalex:W7254774181",
   "title": "Refining urban BRDF retrieval through vegetation-aware extensions of a kernel-driven model: Model development and preliminary evaluation using UAV multi-angle data in Wuhan, China",
   "authors": [
@@ -128,140 +163,91 @@
   "is_own": false
  },
  {
-  "id": "openalex:W7172451283",
-  "title": "Growth competition-constrained weakly supervised framework for urban individual tree crown delineation from sub-meter satellite imagery",
+  "id": "openalex:W7254795273",
+  "title": "Feature space renormalization and subspace fusion classification for class-incremental learning",
   "authors": [
-   "Zhixiong Tan",
-   "Jiahao Wu",
-   "Qingyan Meng",
-   "Linlin Zhang",
-   "Alimujiang Kasimu",
-   "Siwaner Wang",
-   "Qinglin Tao",
-   "Qikang Zhao"
+   "Chao Zhou",
+   "Jun Sun",
+   "Hao Wu",
+   "Vasile Palade"
   ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
   "venue_type": "journal",
   "year": 2026,
-  "date": "2026-12-25",
-  "doi": "10.1016/j.rse.2026.115841",
+  "date": "2026-12-26",
+  "doi": "10.1016/j.patcog.2026.115583",
   "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115841",
+  "url": "https://doi.org/10.1016/j.patcog.2026.115583",
   "abstract": null,
   "citation_count": 0,
   "concepts": [
-   "Artificial intelligence",
-   "Tree (set theory)",
-   "Computer science"
+   "Subspace topology",
+   "Computer science",
+   "Artificial intelligence"
   ],
   "source": "openalex",
   "topics": [
-   "计算机视觉"
+   "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7254429620",
-  "title": "CAFI: Counterfactual alignment and front-door intervention training for deconfounded interpretable referring remote sensing image segmentation",
+  "id": "arxiv:2612.43013v1",
+  "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
   "authors": [
-   "Kui Xiang",
-   "Zhihao Xi",
-   "Yu Qun Meng",
-   "Jiansheng Chen",
-   "Yupeng Deng",
-   "Zhenbo Du",
-   "Diyou Liu",
-   "Jingbo Chen"
+   "Ido Faran",
+   "Nathan S. Netanyahu",
+   "Elena Roitberg",
+   "Maxim Shoshany",
+   "Fadi Kizel"
   ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-25",
-  "doi": "10.1016/j.isprsjprs.2026.12.030",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.030",
-  "abstract": null,
+  "date": "2026-12-26",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.43013v1",
+  "url": "https://arxiv.org/abs/2612.43013v1",
+  "abstract": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to address the challenges of modeling complex spatial and temporal dependencies in remote sensing. The proposed framework integrates spatial, temporal, and location-specific embeddings with a transformer architecture, enabling accurate predictions across diverse temporal horizons and spatial scales. By combining a scalable embedding framework with self-supervised learning using both spatial and temporal masking, the model effectively learns robust representations without the need for extensive labeled datasets. A comprehensive evaluation on Mediterranean landscapes demonstrates the model's ability to capture intricate spatio-temporal dependencies and predict NDVI trends effectively. This work bridges a critical gap in remote sensing by offering a unified approach for capturing intricate spatio-temporal and long-term dependencies, providing valuable insights into environmental change, and improving the analysis of dynamic ecosystems.",
   "citation_count": 0,
   "concepts": [
-   "Counterfactual thinking",
-   "Computer science",
-   "Feature (linguistics)"
+   "cs.CV"
   ],
-  "source": "openalex",
+  "arxiv_id": "2612.43013v1",
+  "source": "arxiv",
   "topics": [
    "遥感",
-   "计算机视觉"
+   "计算机视觉",
+   "机器学习"
   ],
   "is_own": false
  },
  {
-  "id": "openalex:W7254283687",
-  "title": "Contrasting drivers of water clarity in river-flow and non-river-flow lakes: A multi-decadal satellite analysis",
+  "id": "arxiv:2612.42992v1",
+  "title": "ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification",
   "authors": [
-   "Yelong Zhao",
-   "Hongzhong Li",
-   "Ren Chunying",
-   "Deepakrishna Somasundaram",
-   "Zongming Wang",
-   "Mingming Jia",
-   "Linan Guo",
-   "Wenjie Yin",
-   "Longlong Zhao",
-   "Xiaoli Li",
-   "Hongkun Zhu",
-   "Ruiyang Gao"
+   "Faisal Ahmed"
   ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-25",
-  "doi": "10.1016/j.jag.2026.105744",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105744",
-  "abstract": "Lakes constitute integral components of the hydrological cycle and play a fundamental role in maintaining ecosystem structure and function. However, water quality is threatened by environmental and anthropogenic pressures. Therefore, analyzing water clarity (Secchi disk depth, Zsd) variations across various types of lake and revealing the associated driving factors are crucial for monitoring and assessment. This study utilized Landsat data to analyze the spatiotemporal variations of Zsd and its association with driving factors, including climatic factors, land use, and landscape in typical river-flow and non-river-flow lakes since 1984, focusing on four representative lakes: two river-flow lakes (Dongting and Poyang Lakes) and two non-river-flow lakes (Baiyangdian and Hengshui Lakes). The findings revealed that Zsd variations and spatial heterogeneity were greater in the river-flow lakes than in the non-river flow lakes. Distinct inter-annual trends in Zsd were observed, characterized by peak values followed by declines. These inter-annual trends were associated with climatic fluctuations and variations in land use and landscape pattern. Quantitative analyses were performed to identify driving factors and time-lagged effect to climate, land use, and landscape patterns. This study provides crucial data and a scientific basis for monitoring and managing lakes under diverse environmental and anthropogenic pressures.",
+  "date": "2026-12-26",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.42992v1",
+  "url": "https://arxiv.org/abs/2612.42992v1",
+  "abstract": "Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture global image representations, they may not fully exploit complementary structural information encoded by topological descriptors. To address this limitation, we propose ViT-TDA, a topology-aware Vision Transformer framework that integrates Topological Data Analysis (TDA) features through token-level fusion. The standardized TDA feature vector is divided into eight segments, each projected into a 768-dimensional token representation and augmented with positional embeddings. These topological tokens are jointly processed with all 197 ViT tokens, including the class and patch tokens, through a transformer encoder to enable interactions between visual and topological representations. The final prediction combines the fused class token, the original ViT class token, and the average TDA token representation. Gradient clipping and differential learning rates are also employed to stabilize training. We evaluate ViT-TDA on the APTOS 2019 dataset for binary and five-class diabetic retinopathy classification and the IChallenge-AMD dataset for binary AMD classification. The framework achieves accuracies of 99.18\\%, 88.28\\%, and 94.25\\%, with corresponding AUC scores of 99.52\\%, 94.61\\%, and 95.78\\%, respectively. Ablation studies demonstrate consistent improvements over the standalone ViT baseline, while comparative evaluations show competitive performance against existing approaches. These results highlight the effectiveness of token-level topological fusion in enhancing transformer-based retinal image classification through complementary visual and structural representations.",
   "citation_count": 0,
   "concepts": [
-   "CLARITY",
-   "Geography",
-   "Satellite"
+   "cs.CV"
   ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7160930371",
-  "title": "OZ-TAL: Online Zero-Shot Temporal Action Localization",
-  "authors": [
-   "Chaolei Han",
-   "Hongsong Wang",
-   "Xin Gong",
-   "Jie Gui"
-  ],
-  "venue": "IEEE Transactions on Image Processing",
-  "venue_short": "TIP",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-25",
-  "doi": "10.1109/tip.2026.3765805",
-  "pdf": null,
-  "url": "https://doi.org/10.1109/tip.2026.3765805",
-  "abstract": "Online Temporal Action Localization (On-TAL) aims to detect the occurrence time and category of actions in untrimmed streaming videos immediately upon their completion. Recent advancements in this field focus on developing more sophisticated frameworks, shifting from Online Action Detection (OAD)-based aggregation paradigm to instance-level understanding. However, existing approaches are typically trained on specific domains and often exhibit limited generalization capabilities when applied to arbitrary videos, particularly in the presence of previously unseen actions. In this paper, we introduce a new task called Online Zero-shot Temporal Action Localization (OZ-TAL), which aims to detect previously unseen actions in an online fashion. To address this task, we propose VFEAL, a training-free framework built on off-the-shelf vision-language models (VLMs). VFEAL first extracts visual and textual representations with class-specific prompts, and then enhances visual representations through a memory-guided feature enhancement mechanism. It further mitigates the inference bias of VLMs with a background-aware K-way classification strategy. Finally, an online action span prediction module is employed to generate action instances. Extensive experiments on THUMOS14 and ActivityNet-1.3 demonstrate that VFEAL achieves strong performance on the OZ-TAL benchmark. The code is available at https://github.com/Chaolei98/OZ-TAL.",
-  "citation_count": 2,
-  "concepts": [
-   "Computer science",
-   "Artificial intelligence",
-   "Focus (optics)"
-  ],
-  "source": "openalex",
+  "arxiv_id": "2612.42992v1",
+  "source": "arxiv",
   "topics": [
    "计算机视觉",
+   "机器学习",
    "多模态"
   ],
   "is_own": false
