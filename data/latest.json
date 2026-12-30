@@ -1,254 +1,297 @@
 [
  {
-  "id": "openalex:W7254853220",
-  "title": "Fine-scale mapping of plastic greenhouses from very high-resolution remote sensing imagery: A global benchmark dataset and boundary-guided separation-aware network",
+  "id": "arxiv:2612.45908v1",
+  "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
   "authors": [
-   "Ying Wang",
-   "Peng Zhang",
-   "Yanlan Wu",
-   "Hui Yang",
-   "Biao Wang",
-   "Chunlin Wang",
-   "Xi Zhang",
-   "Peijun Du"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-27",
-  "doi": "10.1016/j.rse.2026.115842",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115842",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Remote sensing",
-   "Environmental science",
-   "Benchmark (surveying)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7254774181",
-  "title": "Refining urban BRDF retrieval through vegetation-aware extensions of a kernel-driven model: Model development and preliminary evaluation using UAV multi-angle data in Wuhan, China",
-  "authors": [
-   "Tiejun Ye",
-   "Tao He",
-   "Wenchang Li"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-26",
-  "doi": "10.1016/j.rse.2026.115829",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115829",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Bidirectional reflectance distribution function",
-   "Remote sensing",
-   "Kernel (algebra)"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7254781293",
-  "title": "The diurnal cycle of subtropical marine stratocumulus intrinsic cloud albedo retrieved from spaceborne lidar",
-  "authors": [
-   "Deyu Wen",
-   "Yang Wang",
-   "Sihang Xu",
-   "Jiahao Guo",
-   "Jia Li",
-   "Bida Jian",
-   "Jiming Li"
-  ],
-  "venue": "Remote Sensing of Environment",
-  "venue_short": "RSE",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-26",
-  "doi": "10.1016/j.rse.2026.115840",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.rse.2026.115840",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Albedo (alchemy)",
-   "Environmental science",
-   "Marine stratocumulus"
-  ],
-  "source": "openalex",
-  "topics": [
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7254796730",
-  "title": "PolBiDual: Polarimetric bidirectional cross-attention and dual adversarial fusion for object detection",
-  "authors": [
-   "Xinling Yao",
-   "Jia Hao",
-   "Geng Tong",
-   "Yunyi Bian",
-   "Wenrong Si",
-   "Yiting Yu"
-  ],
-  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
-  "venue_short": "ISPRS JPRS",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-26",
-  "doi": "10.1016/j.isprsjprs.2026.12.034",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.034",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Computer science",
-   "Polarimetry",
-   "Remote sensing"
-  ],
-  "source": "openalex",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7254795854",
-  "title": "An interactive deep learning pipeline for individual tree segmentation and annotation in 3D forest point clouds",
-  "authors": [
-   "Lanying Wang",
-   "Wentao Sun",
-   "Linlin Xu",
-   "Haiyan Guan",
-   "Jonathan Li"
-  ],
-  "venue": "International Journal of Applied Earth Observation and Geoinformation",
-  "venue_short": "JAG",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-26",
-  "doi": "10.1016/j.jag.2026.105746",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.jag.2026.105746",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Deep learning",
-   "Pipeline (software)",
-   "Point cloud"
-  ],
-  "source": "openalex",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "openalex:W7254795273",
-  "title": "Feature space renormalization and subspace fusion classification for class-incremental learning",
-  "authors": [
-   "Chao Zhou",
-   "Jun Sun",
-   "Hao Wu",
-   "Vasile Palade"
-  ],
-  "venue": "Pattern Recognition",
-  "venue_short": "Pattern Recogn.",
-  "venue_type": "journal",
-  "year": 2026,
-  "date": "2026-12-26",
-  "doi": "10.1016/j.patcog.2026.115583",
-  "pdf": null,
-  "url": "https://doi.org/10.1016/j.patcog.2026.115583",
-  "abstract": null,
-  "citation_count": 0,
-  "concepts": [
-   "Subspace topology",
-   "Computer science",
-   "Artificial intelligence"
-  ],
-  "source": "openalex",
-  "topics": [
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.43013v1",
-  "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
-  "authors": [
-   "Ido Faran",
-   "Nathan S. Netanyahu",
-   "Elena Roitberg",
-   "Maxim Shoshany",
-   "Fadi Kizel"
+   "Xinghua Lou",
+   "Junjie Wang",
+   "Yitong Hong",
+   "Gezhong Pan",
+   "Yifan Yang",
+   "Yunxin Li",
+   "Xin Tao",
+   "Baotian Hu",
+   "Zhuotao Tian"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.43013v1",
-  "url": "https://arxiv.org/abs/2612.43013v1",
-  "abstract": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to address the challenges of modeling complex spatial and temporal dependencies in remote sensing. The proposed framework integrates spatial, temporal, and location-specific embeddings with a transformer architecture, enabling accurate predictions across diverse temporal horizons and spatial scales. By combining a scalable embedding framework with self-supervised learning using both spatial and temporal masking, the model effectively learns robust representations without the need for extensive labeled datasets. A comprehensive evaluation on Mediterranean landscapes demonstrates the model's ability to capture intricate spatio-temporal dependencies and predict NDVI trends effectively. This work bridges a critical gap in remote sensing by offering a unified approach for capturing intricate spatio-temporal and long-term dependencies, providing valuable insights into environmental change, and improving the analysis of dynamic ecosystems.",
+  "pdf": "https://arxiv.org/pdf/2612.45908v1",
+  "url": "https://arxiv.org/abs/2612.45908v1",
+  "abstract": "Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correction into the generation process. We introduce ReKey-Bench to evaluate RVG. It comprises 400 video cases and 784 keyframe evaluation samples, covering keyframe verification, rectification, and downstream video improvement. Evaluation of existing vision-language models (VLMs) on ReKey-Bench reveals that they may overlook visual errors or produce rectifications that violate the keyframe plan. To address these limitations, we propose ReKey, an agent framework for evidence-grounded keyframe reflection. We train its reflection agent through on-policy self-distillation, providing a frozen teacher with question-answer-evidence (QAE) as privileged context. ReKey achieves gains of 13.3 points in keyframe verification F1 and 15.9 points in keyframe rectification score over Qwen3.5 on ReKey-Bench, while also improving downstream video generation and achieving consistent gains on T2V-CompBench and VBench-2.0.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
   ],
-  "arxiv_id": "2612.43013v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉",
-   "机器学习"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.42992v1",
-  "title": "ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification",
-  "authors": [
-   "Faisal Ahmed"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-26",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.42992v1",
-  "url": "https://arxiv.org/abs/2612.42992v1",
-  "abstract": "Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture global image representations, they may not fully exploit complementary structural information encoded by topological descriptors. To address this limitation, we propose ViT-TDA, a topology-aware Vision Transformer framework that integrates Topological Data Analysis (TDA) features through token-level fusion. The standardized TDA feature vector is divided into eight segments, each projected into a 768-dimensional token representation and augmented with positional embeddings. These topological tokens are jointly processed with all 197 ViT tokens, including the class and patch tokens, through a transformer encoder to enable interactions between visual and topological representations. The final prediction combines the fused class token, the original ViT class token, and the average TDA token representation. Gradient clipping and differential learning rates are also employed to stabilize training. We evaluate ViT-TDA on the APTOS 2019 dataset for binary and five-class diabetic retinopathy classification and the IChallenge-AMD dataset for binary AMD classification. The framework achieves accuracies of 99.18\\%, 88.28\\%, and 94.25\\%, with corresponding AUC scores of 99.52\\%, 94.61\\%, and 95.78\\%, respectively. Ablation studies demonstrate consistent improvements over the standalone ViT baseline, while comparative evaluations show competitive performance against existing approaches. These results highlight the effectiveness of token-level topological fusion in enhancing transformer-based retinal image classification through complementary visual and structural representations.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.42992v1",
+  "arxiv_id": "2612.45908v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
    "机器学习",
    "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.45907v1",
+  "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+  "authors": [
+   "Chulong Zhang",
+   "Chenghao Qiu",
+   "Feiyang Du",
+   "Zhenyu Yang"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-29",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.45907v1",
+  "url": "https://arxiv.org/abs/2612.45907v1",
+  "abstract": "Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class labels to revise both feature extraction code and statistical classifiers. The resulting programs run without an LLM or a neural feature extractor. We compared open-ended and hypothesis-driven searches, with separate sessions at limits of 5, 12 and 50 rounds of development feedback. We locked 190 prediction sets across seven source and three external cohorts before scoring. On two new internal holdouts, the 50-round open-ended programs achieved areas under the receiver operating characteristic curve (AUROCs) of 0.882 for melanoma on dermoscopy and 0.770 for SARS-CoV-2 PCR positivity on chest CT. The highest test AUROCs among networks trained from scratch were 0.874 and 0.763, respectively. The best average precision (AP) among these networks exceeded that of the corresponding program on both tasks. The five-round open-ended programs exceeded the development-selected fixed-feature classifiers on both AUROC and AP in all seven source cohorts. On external chest CT, the five-round open-ended and hypothesis-driven programs achieved AUROCs of 0.783 and 0.792, whereas transfer was weak for cardiac MRI. MedRule shows that LLMs can design competitive classical predictors while giving researchers explicit procedures for comparing color, spatial structure and motion.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.AI"
+  ],
+  "arxiv_id": "2612.45907v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.45904v1",
+  "title": "Adversarial-Only Super-Resolution Can Be Faithful to the Input",
+  "authors": [
+   "Dong-Wook Kim",
+   "Seung-Won Jung"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-29",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.45904v1",
+  "url": "https://arxiv.org/abs/2612.45904v1",
+  "abstract": "In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been relied on for faithfulness to the input and the perceptual loss for perceptual quality, with the adversarial loss as an auxiliary term that adds realism. Indeed, when we remove the L1 and perceptual losses from an ESRGAN-style recipe, leaving only the adversarial loss, the output values of the generator (G) blow up and training diverges. In our experiments, this divergence is not a limitation of the adversarial loss: it occurs when the discriminator (D) cannot see G's output magnitude and nothing else constrains it. Since normalization erases feature magnitude, a D with normalization in its body, like that of ESRGAN, is insensitive to G's output magnitude. With L1 or the perceptual loss, the output does not grow even with the same D, so this problem stays masked behind them. When we let D see G's output magnitude, or constrain the output on the G side, models for four 64x64 tasks (unconditional generation, SR, semantic image synthesis, and inpainting) are trained with the adversarial loss alone without diverging. In SR, we let D also see the low-resolution (LR) input and leave it to D to keep the output consistent with it. In 4x natural-image SR trained on 256x256 crops, a G trained in this way with the adversarial loss alone is as consistent with the input as one trained with L1 alone. Its perceptual quality metrics still fall short of those of the ESRGAN-style recipe, which uses the perceptual loss, but are far better than those of the L1-only recipe.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "eess.IV"
+  ],
+  "arxiv_id": "2612.45904v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.45903v1",
+  "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
+  "authors": [
+   "Enzhi Zhou",
+   "Jiayi Zhou",
+   "Ruixiang Zhao",
+   "Yuandong Yang",
+   "Jiangkai Wu",
+   "Jincenzi Wu",
+   "Hualei Wang",
+   "Renhe Sun",
+   "Wuxuan Shi",
+   "Zihang Liu",
+   "Junan Lin",
+   "Changhao Zhang",
+   "Yongshuo Zhang",
+   "Nanjun Yu",
+   "Yuqian Ying",
+   "Yongxiang Xie",
+   "Zitong Wang",
+   "Bowen Sun",
+   "Kexin Shi",
+   "Chenfan Qu",
+   "Tong Niu",
+   "Jingjing Liu",
+   "Jinzhen Lin",
+   "Dong Fan",
+   "Hengshuo Chu",
+   "Yuhui Chen",
+   "Jian Liu",
+   "Yuge Huang",
+   "Junliang Xing",
+   "Yuntao Wang",
+   "Weiqiang Wang",
+   "Yanmei Liu",
+   "Chun Yu",
+   "Yuanchun Shi"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-29",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.45903v1",
+  "url": "https://arxiv.org/abs/2612.45903v1",
+  "abstract": "Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction latency arose from one-second input chunks, natural-language delegation of every tool request to the backend, and delays between video frame arrival and sampling. Streaming audiovisual understanding remained challenging when recalling earlier sounds, timing alerts, or distinguishing acknowledgments from interruptions. Realtime-Venus-Omni-1.5 is a 9B model that retains the dual-loop architecture of Realtime-Venus-Omni. We shorten input chunks from 1 s to 500 ms and synchronize speech synthesis with turn-taking decisions. Native tool calling lets the frontend invoke available tools without an extra round of backend inference. At the system level, OmniBus optimizes transport to ensure timely delivery of audiovisual inputs, further reducing interaction latency. A unified data pipeline covers offline, streaming, and proactive QA, full-duplex dialogue, and asynchronous task delegation. Duplex State Transition Learning (Duplex-STL) teaches when to speak, continue, or yield. OmniStream Memory extends vision-driven memory by retaining audio and visual tokens independently. On Full-Duplex-Bench v1, Realtime-Venus-Omni-1.5 reduces mean turn-taking latency from 1.87 to 0.82 s relative to its predecessor. On Full-Duplex-Bench v3, it ranks first among evaluated open-source models with 69.0% Pass@1 for tool use with streaming speech. Realtime-Venus-Omni-1.5 outperforms Qwen3-Omni on seven of eight video understanding benchmarks and GPT-Realtime-2 on all five online video interaction benchmarks.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.45903v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.45889v1",
+  "title": "RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents",
+  "authors": [
+   "Xuehao Wang",
+   "Kuofei Fang",
+   "Xinyi Che",
+   "Shufan Zhang",
+   "Chengji Li",
+   "Junqing Wu",
+   "Ziang Song",
+   "Mengze Yang",
+   "ZhongShuHan Sun",
+   "Hanjun Ying",
+   "Zheng Lian"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-29",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.45889v1",
+  "url": "https://arxiv.org/abs/2612.45889v1",
+  "abstract": "Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully mine details in complex and dynamic environments remains insufficiently studied. This question is crucial to determine whether model judgments are grounded in decision-relevant aspects of the scene. To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal models appropriately respond to decision-relevant counterfactual changes across diverse embodied scenarios by examining their ability to perceive and reason about subtle scene variations through diverse counterfactual element substitutions. To systematically characterize counterfactual factors, we design a taxonomy comprising 20 types of counterfactual intervention categories encompassing visual changes that may affect SPI judgments. We also develop a high-quality counterfactual image generation pipeline, where each counterfactual image undergoes rigorous reality validation. RobotEQ 4.0 comprises 4K+ images, 63K+ annotations, and 14K+ action labels, spanning 1.7K+ embodied scenarios. Finally, we evaluate the 4.0 dataset across multiple dimensions on 20 models. Experiments demonstrate that current embodied agents still struggle with SPI. Our code is included in the supplementary material and will be publicly released.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.45889v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.45884v1",
+  "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
+  "authors": [
+   "Tendai Chimuka",
+   "Yihan Xu",
+   "Ziqian Dong",
+   "Roberto Rojas-Cessa"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-29",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.45884v1",
+  "url": "https://arxiv.org/abs/2612.45884v1",
+  "abstract": "Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alternative, it adds cost, power demand, and payload mass. Therefore, we resort to using stereoscopic images to detect obstacles and retrieve distance measurements from the images to determine hazards and 3D space available for indoor flight. The experimental work is based on two Logitech C615 webcams, separated by 0.25 m, that capture 1280 X 720 image pairs. After calibration and rectification, dense disparity is converted into metric depth and a three-dimensional point cloud. The reconstruction estimates visible dimensions, obstacle locations, opening widths, and flight clearances. Experiments compare these estimates with physical measurements and examine the effects of range, lighting, surface texture, and stereo-matching quality. The study assesses whether consumer cameras can provide useful local spatial information for indoor UAV path planning.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.RO",
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.45884v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.45857v1",
+  "title": "ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay",
+  "authors": [
+   "Yilu Sun",
+   "Weicheng Fang",
+   "Chengbing Ying",
+   "Zaiyang Song",
+   "Nanfei Ye",
+   "Lingyi Du",
+   "Yu Liu",
+   "Xunzhao Yin",
+   "Yu Li"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-29",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.45857v1",
+  "url": "https://arxiv.org/abs/2612.45857v1",
+  "abstract": "Pretrained video models offer a promising approach to modeling robot-environment interactions in embodied intelligence by synthesizing future scenes from robot actions. However, video models can generate visually plausible sequences with physically inconsistent robot-object interactions, while reconstruction-based simulation remains sensitive to errors in scene geometry and physical properties. We introduce ActRehearse, a framework that explicitly computes robot-object interactions during condition construction for video generation. It reconstructs a manipulation scene from an initial image and metric scene cues without predefined object assets, combining observation-based geometric fitting, functional-orientation constraints, and stable initialization to preserve image alignment and support stability. We then simulate the given robot motion in this scene, applying bounded auxiliary forces and torques to manipulated objects to mitigate interaction errors caused by modeling inaccuracies. We render the robot motion and resulting object responses together into a condition video for a frozen pretrained video generator, separating interaction computation from appearance synthesis. We evaluate ActRehearse across 600 episodes from RoboTwin, RoboDojo, and DROID with two video generators. With MiniMax H3, ActRehearse exceeds the strongest evaluated baseline by 6.23 points in mean WorldArena Overall score.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.45857v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.45812v1",
+  "title": "Compile, Don't Render: Direct Code-to-Video Generation Without 3D Proxy",
+  "authors": [
+   "Yanwei Huang",
+   "Mingxuan Zhu",
+   "Minghui Guo",
+   "Xinyu Liu",
+   "Shujie Li",
+   "Shiyuan Liu",
+   "Arpit Narechania",
+   "Yuanxing Zhang"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-29",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.45812v1",
+  "url": "https://arxiv.org/abs/2612.45812v1",
+  "abstract": "Executable 3D scene programs (e.g., Blender, Three.js) provide an exact, editable way to control object trajectories, 3D occlusions, camera motion, and multi-shot cuts in video generation. Existing code-to-video pipelines rely on a slow proxy-rendering step: a 3D engine renders a proxy video, which a video VAE encodes into reference tokens. This adds heavy rendering overhead and creates a gap between synthetic proxies and real video. We introduce PROFIT, a new proxy-free code-to-video generation paradigm that removes external 3D rendering and reference VAE encoding at inference while keeping the video DiT frozen. Instead of rendering pixels, PROFIT compiles 3D scene code into per-frame geometry, scene attributes, and a 3D floor grid, and maps them with a 3D encoder directly into the backbone's reference latent space. End-to-end fine-tuning on real videos further adapts the predicted latents to the frozen DiT, improving trajectory accuracy, scene structure, and visual aesthetics. At inference, PROFIT speeds up conditioning by 42--240$\\times$ over textureless 3D proxies and end-to-end generation by 1.11--1.57$\\times$ (up to 1.96--2.12$\\times$ when paired with early-step injection). Across two video backbones, PROFIT consistently outperforms native generation across compositional, 3D physics, trajectory, and multi-shot video benchmarks, including up to 3.2$\\times$ higher object bounding-box overlap on Physion and +0.174 DINO similarity to 3D proxies, while matching or surpassing rendered 3D proxies in motion alignment and visual quality.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.45812v1",
+  "source": "arxiv",
+  "topics": [
+   "三维与几何"
   ],
   "is_own": false
  }
