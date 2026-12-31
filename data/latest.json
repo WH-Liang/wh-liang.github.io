@@ -1,96 +1,28 @@
 [
  {
-  "id": "arxiv:2612.45908v1",
-  "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
+  "id": "arxiv:2612.47751v1",
+  "title": "Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models",
   "authors": [
-   "Xinghua Lou",
-   "Junjie Wang",
-   "Yitong Hong",
-   "Gezhong Pan",
-   "Yifan Yang",
-   "Yunxin Li",
-   "Xin Tao",
-   "Baotian Hu",
-   "Zhuotao Tian"
+   "Yi Liu",
+   "Delin Qu",
+   "Taofei Jiang",
+   "Jing Jin",
+   "Jie Liu"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.45908v1",
-  "url": "https://arxiv.org/abs/2612.45908v1",
-  "abstract": "Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correction into the generation process. We introduce ReKey-Bench to evaluate RVG. It comprises 400 video cases and 784 keyframe evaluation samples, covering keyframe verification, rectification, and downstream video improvement. Evaluation of existing vision-language models (VLMs) on ReKey-Bench reveals that they may overlook visual errors or produce rectifications that violate the keyframe plan. To address these limitations, we propose ReKey, an agent framework for evidence-grounded keyframe reflection. We train its reflection agent through on-policy self-distillation, providing a frozen teacher with question-answer-evidence (QAE) as privileged context. ReKey achieves gains of 13.3 points in keyframe verification F1 and 15.9 points in keyframe rectification score over Qwen3.5 on ReKey-Bench, while also improving downstream video generation and achieving consistent gains on T2V-CompBench and VBench-2.0.",
+  "pdf": "https://arxiv.org/pdf/2612.47751v1",
+  "url": "https://arxiv.org/abs/2612.47751v1",
+  "abstract": "A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision (PreDSS), which allocates samples to pairs of ground-truth and initial predicted classes. The total weight of each stratum is proportional to its area. Within each stratum, we order local groups by their initial classification margins and rotate the sampled locations across visits. To compute the loss, we add the change in scores at each sampled pixel to the mean initial scores of nearby pixels in the same stratum. We adapt the Encoder-only Mask Transformer (EoMT) on 16 fully annotated CamVid frames per run, using 256 loss terms per image. After 192 updates, mean intersection over union (mIoU) reaches 78.52% on the validation video and 69.81% on a held-out video, exceeding class stratification by 0.27 and 0.34 percentage points, respectively. With sample locations and weights fixed, changing the scores used in the loss improves mIoU by about 0.12 percentage points on each video.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV",
-   "cs.AI",
-   "cs.LG"
+   "cs.CV"
   ],
-  "arxiv_id": "2612.45908v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.45907v1",
-  "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
-  "authors": [
-   "Chulong Zhang",
-   "Chenghao Qiu",
-   "Feiyang Du",
-   "Zhenyu Yang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-29",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.45907v1",
-  "url": "https://arxiv.org/abs/2612.45907v1",
-  "abstract": "Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class labels to revise both feature extraction code and statistical classifiers. The resulting programs run without an LLM or a neural feature extractor. We compared open-ended and hypothesis-driven searches, with separate sessions at limits of 5, 12 and 50 rounds of development feedback. We locked 190 prediction sets across seven source and three external cohorts before scoring. On two new internal holdouts, the 50-round open-ended programs achieved areas under the receiver operating characteristic curve (AUROCs) of 0.882 for melanoma on dermoscopy and 0.770 for SARS-CoV-2 PCR positivity on chest CT. The highest test AUROCs among networks trained from scratch were 0.874 and 0.763, respectively. The best average precision (AP) among these networks exceeded that of the corresponding program on both tasks. The five-round open-ended programs exceeded the development-selected fixed-feature classifiers on both AUROC and AP in all seven source cohorts. On external chest CT, the five-round open-ended and hypothesis-driven programs achieved AUROCs of 0.783 and 0.792, whereas transfer was weak for cardiac MRI. MedRule shows that LLMs can design competitive classical predictors while giving researchers explicit procedures for comparing color, spatial structure and motion.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.AI"
-  ],
-  "arxiv_id": "2612.45907v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.45904v1",
-  "title": "Adversarial-Only Super-Resolution Can Be Faithful to the Input",
-  "authors": [
-   "Dong-Wook Kim",
-   "Seung-Won Jung"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-29",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.45904v1",
-  "url": "https://arxiv.org/abs/2612.45904v1",
-  "abstract": "In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been relied on for faithfulness to the input and the perceptual loss for perceptual quality, with the adversarial loss as an auxiliary term that adds realism. Indeed, when we remove the L1 and perceptual losses from an ESRGAN-style recipe, leaving only the adversarial loss, the output values of the generator (G) blow up and training diverges. In our experiments, this divergence is not a limitation of the adversarial loss: it occurs when the discriminator (D) cannot see G's output magnitude and nothing else constrains it. Since normalization erases feature magnitude, a D with normalization in its body, like that of ESRGAN, is insensitive to G's output magnitude. With L1 or the perceptual loss, the output does not grow even with the same D, so this problem stays masked behind them. When we let D see G's output magnitude, or constrain the output on the G side, models for four 64x64 tasks (unconditional generation, SR, semantic image synthesis, and inpainting) are trained with the adversarial loss alone without diverging. In SR, we let D also see the low-resolution (LR) input and leave it to D to keep the output consistent with it. In 4x natural-image SR trained on 256x256 crops, a G trained in this way with the adversarial loss alone is as consistent with the input as one trained with L1 alone. Its perceptual quality metrics still fall short of those of the ESRGAN-style recipe, which uses the perceptual loss, but are far better than those of the L1-only recipe.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "eess.IV"
-  ],
-  "arxiv_id": "2612.45904v1",
+  "arxiv_id": "2612.47751v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -99,58 +31,183 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.45903v1",
-  "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
+  "id": "arxiv:2612.47573v1",
+  "title": "Graph-Based Pair Selection for SBAS InSAR Time Series",
   "authors": [
-   "Enzhi Zhou",
-   "Jiayi Zhou",
-   "Ruixiang Zhao",
-   "Yuandong Yang",
-   "Jiangkai Wu",
-   "Jincenzi Wu",
-   "Hualei Wang",
-   "Renhe Sun",
-   "Wuxuan Shi",
-   "Zihang Liu",
-   "Junan Lin",
-   "Changhao Zhang",
-   "Yongshuo Zhang",
-   "Nanjun Yu",
-   "Yuqian Ying",
-   "Yongxiang Xie",
-   "Zitong Wang",
-   "Bowen Sun",
-   "Kexin Shi",
-   "Chenfan Qu",
-   "Tong Niu",
-   "Jingjing Liu",
-   "Jinzhen Lin",
-   "Dong Fan",
-   "Hengshuo Chu",
-   "Yuhui Chen",
-   "Jian Liu",
-   "Yuge Huang",
-   "Junliang Xing",
-   "Yuntao Wang",
-   "Weiqiang Wang",
-   "Yanmei Liu",
-   "Chun Yu",
-   "Yuanchun Shi"
+   "Bertrand Rouet-Leduc",
+   "Claudia Hulbert"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.45903v1",
-  "url": "https://arxiv.org/abs/2612.45903v1",
-  "abstract": "Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction latency arose from one-second input chunks, natural-language delegation of every tool request to the backend, and delays between video frame arrival and sampling. Streaming audiovisual understanding remained challenging when recalling earlier sounds, timing alerts, or distinguishing acknowledgments from interruptions. Realtime-Venus-Omni-1.5 is a 9B model that retains the dual-loop architecture of Realtime-Venus-Omni. We shorten input chunks from 1 s to 500 ms and synchronize speech synthesis with turn-taking decisions. Native tool calling lets the frontend invoke available tools without an extra round of backend inference. At the system level, OmniBus optimizes transport to ensure timely delivery of audiovisual inputs, further reducing interaction latency. A unified data pipeline covers offline, streaming, and proactive QA, full-duplex dialogue, and asynchronous task delegation. Duplex State Transition Learning (Duplex-STL) teaches when to speak, continue, or yield. OmniStream Memory extends vision-driven memory by retaining audio and visual tokens independently. On Full-Duplex-Bench v1, Realtime-Venus-Omni-1.5 reduces mean turn-taking latency from 1.87 to 0.82 s relative to its predecessor. On Full-Duplex-Bench v3, it ranks first among evaluated open-source models with 69.0% Pass@1 for tool use with streaming speech. Realtime-Venus-Omni-1.5 outperforms Qwen3-Omni on seven of eight video understanding benchmarks and GPT-Realtime-2 on all five online video interaction benchmarks.",
+  "pdf": "https://arxiv.org/pdf/2612.47573v1",
+  "url": "https://arxiv.org/abs/2612.47573v1",
+  "abstract": "Interferometric synthetic aperture radar (InSAR) measures ground deformation with millimeter precision, but turning image archives into deformation time series is limited mainly by processing cost: every interferogram must be formed, filtered, and unwrapped, and a 150-image archive already contains over 11\\,000 candidate pairs. Choosing which pairs to process is thus a key step of small baseline subset (SBAS) analysis. Existing strategies rely on simple geometric rules, such as a maximum time separation between images, or discard pairs of low expected quality. Pair quality, measured by interferometric coherence, can be predicted before any interferogram is formed, but we show that simply keeping the pairs with the highest predicted coherence fails: these pairs are concentrated at short time separations and leave many acquisition dates disconnected. We instead treat pair selection as a network design problem. We first build the network of highest total predicted coherence that connects all dates, a maximum spanning tree, and then add high-coherence pairs so that every date is covered by several interferograms. We compare it with the main strategies of the literature on a benchmark that embeds synthetic deformation in real Sentinel-1 data from Colorado. When only a small number of interferograms can be processed, the proposed selection reduces displacement errors by about 30~mm with respect to the classical methods and remains competitive at larger budgets, and a fully synthetic benchmark confirms the benefit of this network-design approach. With pair quality predictable in advance, the key to efficient pair selection is the structure of the network.",
+  "citation_count": 0,
+  "concepts": [
+   "physics.geo-ph",
+   "physics.ins-det"
+  ],
+  "arxiv_id": "2612.47573v1",
+  "source": "arxiv",
+  "topics": [
+   "遥感",
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.47764v1",
+  "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
+  "authors": [
+   "Raahim Arbaz",
+   "Walid Khalid",
+   "Muhammad Ibrahim Khalid",
+   "Daneyal Rafique",
+   "Irtaza Khalid"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.47764v1",
+  "url": "https://arxiv.org/abs/2612.47764v1",
+  "abstract": "Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to mitigate failure modes that arise when models meet them. Towards that end, we present a novel rare-event synthesis technique that preserves fine-grained features via a novel 2D-to-3D video generation pipeline, reconstructing scene geometry and key features in a domain-agnostic manner. Further, building on recent advances in fine-grained segmentation and Vision-as-Inverse-Graphics (VIG) via coding agents with verifiable feedback as code and physics engine simulations, we construct realistic, controllable rare events that match or outperform state-of-the-art baselines including zero-shot/fine-tuned text-to video diffusion and vanilla VIG approaches at qualitative macro (e.g. FVD) and micro-level (e.g. DINOv3 patch-MMD) visual metrics whilst retaining realism in terms of physics constraint violations and outperforming downstream classifiers trained on these synthetic data.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.45903v1",
+  "arxiv_id": "2612.47764v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.47762v1",
+  "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+  "authors": [
+   "Xulu Zhang",
+   "Yuanhang Li",
+   "Taiheng Zhang",
+   "Shujie Luo",
+   "Huaxin Zhang",
+   "Yizhen Shao",
+   "Min Chen",
+   "Longtao Wang",
+   "Junze Yu",
+   "Han Zhang"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.47762v1",
+  "url": "https://arxiv.org/abs/2612.47762v1",
+  "abstract": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and human evaluations on public and in-house datasets demonstrate strong visual quality, natural motion, and instruction following.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.47762v1",
+  "source": "arxiv",
+  "topics": [
+   "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.47753v1",
+  "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+  "authors": [
+   "Qing Su",
+   "Jiaxin Yuan",
+   "Shihao Ji"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.47753v1",
+  "url": "https://arxiv.org/abs/2612.47753v1",
+  "abstract": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred \"feature soup.\" We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "arxiv_id": "2612.47753v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.47746v1",
+  "title": "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
+  "authors": [
+   "Nathanael Ren",
+   "Mathew Chu"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.47746v1",
+  "url": "https://arxiv.org/abs/2612.47746v1",
+  "abstract": "Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagenette. On CIFAR-10, untargeted patches reach 90% attack success when patches are 16x16 px, and targeted patches jump from about 9% at 5x5 to about 100% at 16x16. On Imagenette, targeted transfer collapses to about 0% despite 100% white-box success. Ensemble training favors VGG with inconsistent gains on held-out MobileNetV2. Against a fixed set of CIFAR-10 patches, random-patch augmentation cuts untargeted attack success from 30% to 5% versus plain retraining. 4-bit quantization performs almost identically to full precision, 2-bit reduces targeted success from 35% to 14% at an 8.9-point clean-accuracy cost, and 95% pruning with finetuning gives a similar trade-off. Rotation of the patch by 45 degrees reduces targeted success (69% to 6%). On six matched runs, EoT retraining raises ASR at this angle from 7.8% to 11.8%.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.CR",
+   "cs.LG"
+  ],
+  "arxiv_id": "2612.47746v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.47743v1",
+  "title": "ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge",
+  "authors": [
+   "Aliaksei Kaliutau"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-30",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.47743v1",
+  "url": "https://arxiv.org/abs/2612.47743v1",
+  "abstract": "General vision-language models poorly perceive biomedical images, and the MMBU challenge measures this with open-ended questions over 35 imaging submodalities. We introduce ChrestoMed, a training methodology to improve domain adaptation. We more than doubled a 2B vision-language model's task accuracy on the MMBU development set without changing a single weight in its vision encoder. ChrestoMed turns labels, boxes and masks from 43 public biomedical datasets into 109,224 training requests. On 3,107 public questions, judged task accuracy rose from 16.90% for the base model to 34.41% and 35.60% for the two selected checkpoints. The released code includes a pipeline that rebuilds the training set from the original datasets.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.47743v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -160,137 +217,29 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.45889v1",
-  "title": "RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents",
+  "id": "arxiv:2612.47729v1",
+  "title": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting",
   "authors": [
-   "Xuehao Wang",
-   "Kuofei Fang",
-   "Xinyi Che",
-   "Shufan Zhang",
-   "Chengji Li",
-   "Junqing Wu",
-   "Ziang Song",
-   "Mengze Yang",
-   "ZhongShuHan Sun",
-   "Hanjun Ying",
-   "Zheng Lian"
+   "Yifan Liu"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.45889v1",
-  "url": "https://arxiv.org/abs/2612.45889v1",
-  "abstract": "Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully mine details in complex and dynamic environments remains insufficiently studied. This question is crucial to determine whether model judgments are grounded in decision-relevant aspects of the scene. To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal models appropriately respond to decision-relevant counterfactual changes across diverse embodied scenarios by examining their ability to perceive and reason about subtle scene variations through diverse counterfactual element substitutions. To systematically characterize counterfactual factors, we design a taxonomy comprising 20 types of counterfactual intervention categories encompassing visual changes that may affect SPI judgments. We also develop a high-quality counterfactual image generation pipeline, where each counterfactual image undergoes rigorous reality validation. RobotEQ 4.0 comprises 4K+ images, 63K+ annotations, and 14K+ action labels, spanning 1.7K+ embodied scenarios. Finally, we evaluate the 4.0 dataset across multiple dimensions on 20 models. Experiments demonstrate that current embodied agents still struggle with SPI. Our code is included in the supplementary material and will be publicly released.",
+  "pdf": "https://arxiv.org/pdf/2612.47729v1",
+  "url": "https://arxiv.org/abs/2612.47729v1",
+  "abstract": "While substantial work targets unreliable geometry in 3D Gaussian Splatting (3DGS), lighting is rarely used as geometric supervision. This paper proposes supervision from shadows, based on a simple fact: where there is no shadow, nothing stands between the surface and the light. We turn this into Patronus, a shadow-consistency loss that suppresses Gaussians blocking the light from lit pixels. The required shadow maps and light positions are predicted from the input images alone by a lightweight network trained only on simulated houses, and the loss plugs into existing 3DGS optimization pipelines without modification. With 20 training views on three simulated and three real indoor benchmarks, the loss removes half of the floater mass of 3DGS on average and lowers its depth error by 21%, at unchanged PSNR. Added to existing methods, including a dedicated floater-removal method, it removes a further 35% of their floaters on average. These results show that geometric constraints can come from unexpected physical side channels, and invite broader use of physically grounded cues in 3D computer vision. Code is at https://github.com/liuyifan22/shadow.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.45889v1",
+  "arxiv_id": "2612.47729v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.45884v1",
-  "title": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
-  "authors": [
-   "Tendai Chimuka",
-   "Yihan Xu",
-   "Ziqian Dong",
-   "Roberto Rojas-Cessa"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-29",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.45884v1",
-  "url": "https://arxiv.org/abs/2612.45884v1",
-  "abstract": "Indoor uncrewed aerial vehicles (UAVs) require local perception of the surroundings where satellite GPS signal is unavailable. Although LiDAR-based system is a popular alternative, it adds cost, power demand, and payload mass. Therefore, we resort to using stereoscopic images to detect obstacles and retrieve distance measurements from the images to determine hazards and 3D space available for indoor flight. The experimental work is based on two Logitech C615 webcams, separated by 0.25 m, that capture 1280 X 720 image pairs. After calibration and rectification, dense disparity is converted into metric depth and a three-dimensional point cloud. The reconstruction estimates visible dimensions, obstacle locations, opening widths, and flight clearances. Experiments compare these estimates with physical measurements and examine the effects of range, lighting, surface texture, and stereo-matching quality. The study assesses whether consumer cameras can provide useful local spatial information for indoor UAV path planning.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.RO",
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.45884v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.45857v1",
-  "title": "ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay",
-  "authors": [
-   "Yilu Sun",
-   "Weicheng Fang",
-   "Chengbing Ying",
-   "Zaiyang Song",
-   "Nanfei Ye",
-   "Lingyi Du",
-   "Yu Liu",
-   "Xunzhao Yin",
-   "Yu Li"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-29",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.45857v1",
-  "url": "https://arxiv.org/abs/2612.45857v1",
-  "abstract": "Pretrained video models offer a promising approach to modeling robot-environment interactions in embodied intelligence by synthesizing future scenes from robot actions. However, video models can generate visually plausible sequences with physically inconsistent robot-object interactions, while reconstruction-based simulation remains sensitive to errors in scene geometry and physical properties. We introduce ActRehearse, a framework that explicitly computes robot-object interactions during condition construction for video generation. It reconstructs a manipulation scene from an initial image and metric scene cues without predefined object assets, combining observation-based geometric fitting, functional-orientation constraints, and stable initialization to preserve image alignment and support stability. We then simulate the given robot motion in this scene, applying bounded auxiliary forces and torques to manipulated objects to mitigate interaction errors caused by modeling inaccuracies. We render the robot motion and resulting object responses together into a condition video for a frozen pretrained video generator, separating interaction computation from appearance synthesis. We evaluate ActRehearse across 600 episodes from RoboTwin, RoboDojo, and DROID with two video generators. With MiniMax H3, ActRehearse exceeds the strongest evaluated baseline by 6.23 points in mean WorldArena Overall score.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.45857v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.45812v1",
-  "title": "Compile, Don't Render: Direct Code-to-Video Generation Without 3D Proxy",
-  "authors": [
-   "Yanwei Huang",
-   "Mingxuan Zhu",
-   "Minghui Guo",
-   "Xinyu Liu",
-   "Shujie Li",
-   "Shiyuan Liu",
-   "Arpit Narechania",
-   "Yuanxing Zhang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-29",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.45812v1",
-  "url": "https://arxiv.org/abs/2612.45812v1",
-  "abstract": "Executable 3D scene programs (e.g., Blender, Three.js) provide an exact, editable way to control object trajectories, 3D occlusions, camera motion, and multi-shot cuts in video generation. Existing code-to-video pipelines rely on a slow proxy-rendering step: a 3D engine renders a proxy video, which a video VAE encodes into reference tokens. This adds heavy rendering overhead and creates a gap between synthetic proxies and real video. We introduce PROFIT, a new proxy-free code-to-video generation paradigm that removes external 3D rendering and reference VAE encoding at inference while keeping the video DiT frozen. Instead of rendering pixels, PROFIT compiles 3D scene code into per-frame geometry, scene attributes, and a 3D floor grid, and maps them with a 3D encoder directly into the backbone's reference latent space. End-to-end fine-tuning on real videos further adapts the predicted latents to the frozen DiT, improving trajectory accuracy, scene structure, and visual aesthetics. At inference, PROFIT speeds up conditioning by 42--240$\\times$ over textureless 3D proxies and end-to-end generation by 1.11--1.57$\\times$ (up to 1.96--2.12$\\times$ when paired with early-step injection). Across two video backbones, PROFIT consistently outperforms native generation across compositional, 3D physics, trajectory, and multi-shot video benchmarks, including up to 3.2$\\times$ higher object bounding-box overlap on Physion and +0.174 DINO similarity to 3D proxies, while matching or surpassing rendered 3D proxies in motion alignment and visual quality.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.45812v1",
-  "source": "arxiv",
-  "topics": [
+   "机器学习",
    "三维与几何"
   ],
   "is_own": false
