@@ -1,28 +1,34 @@
 [
  {
-  "id": "arxiv:2612.47751v1",
-  "title": "Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models",
+  "id": "arxiv:2612.50039v1",
+  "title": "AttendCAM: a simple, better and reliable way for vision transformer interpretability",
   "authors": [
-   "Yi Liu",
-   "Delin Qu",
-   "Taofei Jiang",
-   "Jing Jin",
-   "Jie Liu"
+   "Haotong Shi",
+   "Linlin Yang",
+   "Yawen Zheng",
+   "Butuo Li",
+   "Yiyue Xu",
+   "Ling Zhang",
+   "Xiao Zhong",
+   "Anlong Yuan",
+   "Zhoujun Yuan",
+   "Linlin Wang",
+   "Taotao Dong"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.47751v1",
-  "url": "https://arxiv.org/abs/2612.47751v1",
-  "abstract": "A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision (PreDSS), which allocates samples to pairs of ground-truth and initial predicted classes. The total weight of each stratum is proportional to its area. Within each stratum, we order local groups by their initial classification margins and rotate the sampled locations across visits. To compute the loss, we add the change in scores at each sampled pixel to the mean initial scores of nearby pixels in the same stratum. We adapt the Encoder-only Mask Transformer (EoMT) on 16 fully annotated CamVid frames per run, using 256 loss terms per image. After 192 updates, mean intersection over union (mIoU) reaches 78.52% on the validation video and 69.81% on a held-out video, exceeding class stratification by 0.27 and 0.34 percentage points, respectively. With sample locations and weights fixed, changing the scores used in the loss improves mIoU by about 0.12 percentage points on each video.",
+  "pdf": "https://arxiv.org/pdf/2612.50039v1",
+  "url": "https://arxiv.org/abs/2612.50039v1",
+  "abstract": "Transformer architecture has been becoming an indispensable component in computer vision field. To obtain visualization maps for Vision Transformer (ViT), current technique either rely on attention maps, or on other techniques such as combination of relevance back propagation with attention gradients. In this work, we accomplished ViT visualization simply and reliably using derivatives of attention map of last layer in ViT. Specifically, we first constructed a one hot array indicating the desired class as 1, which was then multiplied with original prediction values to obtain visualization scores. Second, classical back propagation and chain rules were used for visualization scores mentioned above, and derivatives of attention map of last layer in ViT were calculated and visualized. Third, pixel regions excised by our heatmap has been tested for classification accuracy, and it is found that its classification performance is linearly correlated with original model performance and architecture. Our technique was benchmarked on open-sourced datasets. Compared with existing ViT interpretability methods, our technique was much simpler, more efficient and more or less predictable.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.47751v1",
+  "arxiv_id": "2612.50039v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -31,58 +37,31 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.47573v1",
-  "title": "Graph-Based Pair Selection for SBAS InSAR Time Series",
+  "id": "arxiv:2612.50274v1",
+  "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
   "authors": [
-   "Bertrand Rouet-Leduc",
-   "Claudia Hulbert"
+   "Jinjian Zhao",
+   "Jiahao Chang",
+   "Yushuang Wu",
+   "Xianzu Wu",
+   "Yan-Pei Cao",
+   "Zi-Xin Zou",
+   "Xiaoguang Han"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.47573v1",
-  "url": "https://arxiv.org/abs/2612.47573v1",
-  "abstract": "Interferometric synthetic aperture radar (InSAR) measures ground deformation with millimeter precision, but turning image archives into deformation time series is limited mainly by processing cost: every interferogram must be formed, filtered, and unwrapped, and a 150-image archive already contains over 11\\,000 candidate pairs. Choosing which pairs to process is thus a key step of small baseline subset (SBAS) analysis. Existing strategies rely on simple geometric rules, such as a maximum time separation between images, or discard pairs of low expected quality. Pair quality, measured by interferometric coherence, can be predicted before any interferogram is formed, but we show that simply keeping the pairs with the highest predicted coherence fails: these pairs are concentrated at short time separations and leave many acquisition dates disconnected. We instead treat pair selection as a network design problem. We first build the network of highest total predicted coherence that connects all dates, a maximum spanning tree, and then add high-coherence pairs so that every date is covered by several interferograms. We compare it with the main strategies of the literature on a benchmark that embeds synthetic deformation in real Sentinel-1 data from Colorado. When only a small number of interferograms can be processed, the proposed selection reduces displacement errors by about 30~mm with respect to the classical methods and remains competitive at larger budgets, and a fully synthetic benchmark confirms the benefit of this network-design approach. With pair quality predictable in advance, the key to efficient pair selection is the structure of the network.",
-  "citation_count": 0,
-  "concepts": [
-   "physics.geo-ph",
-   "physics.ins-det"
-  ],
-  "arxiv_id": "2612.47573v1",
-  "source": "arxiv",
-  "topics": [
-   "遥感",
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.47764v1",
-  "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
-  "authors": [
-   "Raahim Arbaz",
-   "Walid Khalid",
-   "Muhammad Ibrahim Khalid",
-   "Daneyal Rafique",
-   "Irtaza Khalid"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.47764v1",
-  "url": "https://arxiv.org/abs/2612.47764v1",
-  "abstract": "Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to mitigate failure modes that arise when models meet them. Towards that end, we present a novel rare-event synthesis technique that preserves fine-grained features via a novel 2D-to-3D video generation pipeline, reconstructing scene geometry and key features in a domain-agnostic manner. Further, building on recent advances in fine-grained segmentation and Vision-as-Inverse-Graphics (VIG) via coding agents with verifiable feedback as code and physics engine simulations, we construct realistic, controllable rare events that match or outperform state-of-the-art baselines including zero-shot/fine-tuned text-to video diffusion and vanilla VIG approaches at qualitative macro (e.g. FVD) and micro-level (e.g. DINOv3 patch-MMD) visual metrics whilst retaining realism in terms of physics constraint violations and outperforming downstream classifiers trained on these synthetic data.",
+  "pdf": "https://arxiv.org/pdf/2612.50274v1",
+  "url": "https://arxiv.org/abs/2612.50274v1",
+  "abstract": "Reconstructing 3D objects from sparse, unposed multi-view images requires accurate camera pose recovery grounded in visible pixels and global generative priors to complete unobserved regions. Recent hybrid pipelines condition 3D diffusion models on features extracted from unposed, feed-forward reconstructors. However, treating dense 2D-3D correspondences as decoupled, static conditions leads to inherent coordinate inconsistencies. This separation necessitates brittle, multi-stage alignment processes and precludes deep spatial synchronization between the estimated poses and the generated geometry. We introduce TwinRecon, a generative framework that reformulates sparse, unposed 3D reconstruction as the joint diffusion of 3D canonical geometry and dense pixel-aligned pointmaps. By explicitly modeling view-dependent observations and 3D generation within a shared canonical space, TwinRecon enables a mutually reinforcing generation process. We achieve this via a dual-branch Diffusion Transformer (DiT) equipped with shared self-attention and modality-specific conditioning. Throughout the denoising trajectory, pointmaps anchor the geometry to localized pixel-level evidence, while the global 3D geometry prior provides structural coherence and enforces cross-view consistency. This coupled evolution ensures the recovered geometry is precisely synchronized with the input pixels, yielding robust camera pose recovery via standard PnP optimization. Extensive experiments on OmniObject3D and Dora-bench demonstrate that TwinRecon establishes a new state-of-the-art in both geometric fidelity and pose accuracy. Furthermore, our generated pointmaps serve as a robust primitive for downstream graphics tasks, enabling seamless texture baking and instance-level scene composition from in-the-wild inputs.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.47764v1",
+  "arxiv_id": "2612.50274v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -92,65 +71,168 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.47762v1",
-  "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+  "id": "arxiv:2612.50256v1",
+  "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels",
   "authors": [
-   "Xulu Zhang",
-   "Yuanhang Li",
-   "Taiheng Zhang",
-   "Shujie Luo",
-   "Huaxin Zhang",
-   "Yizhen Shao",
-   "Min Chen",
-   "Longtao Wang",
-   "Junze Yu",
-   "Han Zhang"
+   "César Acebes",
+   "Abdel Hakim Moustafa",
+   "Maite Garcia",
+   "Adrian Galdran",
+   "Oscar Camara"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.47762v1",
-  "url": "https://arxiv.org/abs/2612.47762v1",
-  "abstract": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and human evaluations on public and in-house datasets demonstrate strong visual quality, natural motion, and instruction following.",
+  "pdf": "https://arxiv.org/pdf/2612.50256v1",
+  "url": "https://arxiv.org/abs/2612.50256v1",
+  "abstract": "Open-access coronary artery segmentation datasets often lack anatomical fidelity, exhibiting lumen discontinuities and missing clinically standardized regional labeling. These characteristics limit their utility for segment-specific reporting and hemodynamic simulations. We present the MACS-18 (Multiclass Anatomical Coronary Segmentation 18-segment) dataset, which provides continuous, topologically accurate lumen re-annotations for 40 coronary computed tomography angiography (CCTA) volumes from the ASOCA cohort. Ground truth labels were refined to ensure uninterrupted vessel connectivity from the aortic root to distal branches. Regional labeling follows the Society of Cardiovascular Computed Tomography 18-segment (SCCT-18) model, providing 760 segment-level masks across the cohort. A technical validation is included, in which the nnU-Net framework is trained and evaluated on both the original ASOCA annotations and the MACS-18 re-annotations, with volumetric and topological metrics reported globally and across primary, secondary and tertiary segments. The dataset supports development of automated tools for coronary reconstruction, segment-level stenosis localization, and hemodynamic assessment.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "arxiv_id": "2612.50256v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.50249v1",
+  "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+  "authors": [
+   "Qing Xu",
+   "Zhen Chen"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.50249v1",
+  "url": "https://arxiv.org/abs/2612.50249v1",
+  "abstract": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.47762v1",
+  "arxiv_id": "2612.50249v1",
   "source": "arxiv",
   "topics": [
+   "计算机视觉",
    "机器学习",
    "多模态"
   ],
   "is_own": false
  },
  {
-  "id": "arxiv:2612.47753v1",
-  "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+  "id": "arxiv:2612.50221v1",
+  "title": "FloorScape: Rich and Faithful 3D Indoor Scene Generation from Floorplans",
   "authors": [
-   "Qing Su",
-   "Jiaxin Yuan",
-   "Shihao Ji"
+   "Liewen Liao",
+   "Luchao Wang",
+   "Yaohua Tang",
+   "Zhi Chen",
+   "Yaoming Wang",
+   "Jin Li",
+   "Wei Lin",
+   "Songan Zhang"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.47753v1",
-  "url": "https://arxiv.org/abs/2612.47753v1",
-  "abstract": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred \"feature soup.\" We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.",
+  "pdf": "https://arxiv.org/pdf/2612.50221v1",
+  "url": "https://arxiv.org/abs/2612.50221v1",
+  "abstract": "Generating 3D indoor scenes from floorplans has potential applications in interior design and embodied simulation. A faithful scene must follow the specified layout while also filling the space with rich, realistic contextual details. Existing approaches struggle to achieve both. Decomposition-based methods, which predict a layout and then generate or retrieve assets to place in it, yield sparse scenes with limited contextual details, while holistic methods, which generate entire scenes directly, struggle to follow complex layouts. A floorplan is only a partial specification of a scene: it specifies the spatial arrangement of annotated architectural elements and furniture, termed layout anchors, while leaving contextual details---surface textures and additional objects---unspecified. These details are central to scene richness and realism, with additional objects varying in number, category, and arrangement. Such content resists explicit enumeration yet follows strong regularities in real data, and is therefore more naturally modeled as a conditional distribution than determined through explicit decisions. This view motivates FloorScape, which formulates floorplan-to-scene generation as conditional 3D generation: a single model learns the distribution of complete 3D scenes given a floorplan, synthesizing layout anchors and contextual details together, while the known top-down correspondence between floorplan and 3D space is built into the conditioning by spatially aligning floorplan features with the generative representation, grounding generation in the specified layout. Experiments demonstrate improved visual quality and richer contextual details, with stronger layout adherence than prior floorplan-conditioned holistic methods.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV"
+  ],
+  "arxiv_id": "2612.50221v1",
+  "source": "arxiv",
+  "topics": [
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.50210v1",
+  "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
+  "authors": [
+   "Yufeng Jiang",
+   "Mengfan Li",
+   "Ge Ren",
+   "Yuanpeng Zhang",
+   "Fan Zhang",
+   "Qingpei Lai",
+   "Yao Lu",
+   "Tian Li",
+   "Xuan Zheng",
+   "Yong Yin",
+   "Haonan Xiao",
+   "Shuai Mu",
+   "Xinzhi Teng",
+   "Jing Cai"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.50210v1",
+  "url": "https://arxiv.org/abs/2612.50210v1",
+  "abstract": "Precision oncology in breast cancer relies on molecular profiling, which is costly and slow, whereas pretreatment DCE-MRI is routine yet carries only indirect molecular signals. Learning using privileged information (LUPI) can use paired multi-omics during training to improve DCE-MRI-only prediction, yet prior methods implicitly equate teacher accuracy with teachability. A jointly trained multimodal teacher tends to take shortcuts through a few dominant features, and existing LUPI methods transfer its knowledge indiscriminately, including omics-exclusive signals unrecoverable from DCE-MRI, cross-task interference and patient-specific errors masked by in-sample optimism. We propose Multi-Omics Selective Teaching (MOST), a multitask framework that learns broadly and teaches selectively. A Saliency-Regularized Teacher (SRT) suppresses shortcuts with a saliency-guided consistency loss. An Information-Bottleneck Mixture of Experts (IB-MoE) isolates DCE-MRI-predictable representations and routes them to each endpoint, and cross-fitted Semiparametric Margin-Calibrated Gating (SMG) gates supervision per patient and endpoint using held-out teacher reliability and student-teacher margins. Developed on a multi-centre US trial cohort and tested across six external cohorts from the United States and China, a single MOST student outperformed 14 DCE-MRI-only baselines, raising the six-endpoint mean from 0.663 for state-of-the-art CLAT to 0.793 (pathological complete response AUC 0.830 vs. 0.715; distant recurrence-free survival C-index 0.719 vs. 0.522). SRT raised the student mean from 0.754 to 0.793, random masking that lowered teacher accuracy (mean AUC 0.837 vs. 0.862) still raised it to 0.768, and SMG outperformed in-sample gating (0.793 vs. 0.733). Effective privileged distillation therefore depends on learning broadly and teaching selectively, in addition to teacher accuracy.",
   "citation_count": 0,
   "concepts": [
    "cs.CV",
-   "cs.AI",
+   "cs.LG",
+   "eess.IV"
+  ],
+  "arxiv_id": "2612.50210v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.50188v1",
+  "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+  "authors": [
+   "Quan Liu",
+   "Weihao Xuan",
+   "Junjue Wang",
+   "Naoto Yokoya",
+   "Ling Shao",
+   "Shijian Lu"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.50188v1",
+  "url": "https://arxiv.org/abs/2612.50188v1",
+  "abstract": "Reliable 3D grounding requires large multimodal models (LMMs) to base their predictions on the visual evidence present in the point cloud. However, existing 3D LMMs tend to be dominated by language priors and dataset-level correlations, while frequently neglecting visual input. We introduce CounterGround3D, a counterfactual intervention benchmark that directly evaluates whether model predictions track controlled interventions in the point cloud. CounterGround3D comprises six types of interventions, namely, recolor, flip, add, remove, replace, and move. Recolor and flip provide original--edited scene pairs with corresponding answers, enabling paired evaluation of sensitivity to answer-critical interventions. The other four object interventions extend the evaluation suite to object existence, identity, and spatial configuration through edited scene accuracy. Recolor and object subsets additionally support invariance evaluation under irrelevant interventions. Leveraging CounterGround3D, we propose m2DPO, a mixed multimodal direct preference optimization framework that employs counterfactual pair as preference supervision and boosts 3D grounding with little catastrophic forgetting. Experiments across multiple 3D LMMs show that CounterGround3D reveals substantial grounding failures that remain hidden under conventional benchmarks, while m2DPO significantly improves 3D grounding capabilities.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
    "cs.LG"
   ],
-  "arxiv_id": "2612.47753v1",
+  "arxiv_id": "2612.50188v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -160,82 +242,30 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.47746v1",
-  "title": "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
+  "id": "arxiv:2612.50153v1",
+  "title": "The Next Step in 3D Generation Post-Training",
   "authors": [
-   "Nathanael Ren",
-   "Mathew Chu"
+   "Cao Duy",
+   "Hong-Phuc Lai",
+   "Anh Tran",
+   "Phong Nguyen"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
   "venue_type": "preprint",
   "year": 2026,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.47746v1",
-  "url": "https://arxiv.org/abs/2612.47746v1",
-  "abstract": "Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagenette. On CIFAR-10, untargeted patches reach 90% attack success when patches are 16x16 px, and targeted patches jump from about 9% at 5x5 to about 100% at 16x16. On Imagenette, targeted transfer collapses to about 0% despite 100% white-box success. Ensemble training favors VGG with inconsistent gains on held-out MobileNetV2. Against a fixed set of CIFAR-10 patches, random-patch augmentation cuts untargeted attack success from 30% to 5% versus plain retraining. 4-bit quantization performs almost identically to full precision, 2-bit reduces targeted success from 35% to 14% at an 8.9-point clean-accuracy cost, and 95% pruning with finetuning gives a similar trade-off. Rotation of the patch by 45 degrees reduces targeted success (69% to 6%). On six matched runs, EoT retraining raises ASR at this angle from 7.8% to 11.8%.",
+  "pdf": "https://arxiv.org/pdf/2612.50153v1",
+  "url": "https://arxiv.org/abs/2612.50153v1",
+  "abstract": "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectures, and rely on insufficiently justified reward and rendering designs, often yielding marginal improvements at substantial training cost. To address these limitations, we introduce Next3DGen, a unified framework that takes the next step in 3D generation post-training by supporting both text-conditioned and image-conditioned generation post-training across single-stage and multi-stage models. We systematically investigate recent efficient RL algorithms and develop a principled reward pipeline based on explicit criteria for 3D generation quality. For image-to-3D generation, Next3DGen applies complementary rewards to the reference-aligned view and its antipodal view, improving unobserved regions while preserving input alignment. For multi-stage generators, we propose tree-structured rollouts that jointly optimize geometry and texture through stage-specific credit assignment. Experiments on text-to-3D and image-to-3D benchmarks show that Next3DGen consistently improves visual quality, condition alignment, and 3D plausibility over pretrained models, substantially outperforms existing post-training methods, while maintaining training efficiency.",
   "citation_count": 0,
   "concepts": [
    "cs.CV",
-   "cs.CR",
-   "cs.LG"
+   "cs.GR",
+   "cs.RO"
   ],
-  "arxiv_id": "2612.47746v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.47743v1",
-  "title": "ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge",
-  "authors": [
-   "Aliaksei Kaliutau"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.47743v1",
-  "url": "https://arxiv.org/abs/2612.47743v1",
-  "abstract": "General vision-language models poorly perceive biomedical images, and the MMBU challenge measures this with open-ended questions over 35 imaging submodalities. We introduce ChrestoMed, a training methodology to improve domain adaptation. We more than doubled a 2B vision-language model's task accuracy on the MMBU development set without changing a single weight in its vision encoder. ChrestoMed turns labels, boxes and masks from 43 public biomedical datasets into 109,224 training requests. On 3,107 public questions, judged task accuracy rose from 16.90% for the base model to 34.41% and 35.60% for the two selected checkpoints. The released code includes a pipeline that rebuilds the training set from the original datasets.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.47743v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.47729v1",
-  "title": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting",
-  "authors": [
-   "Yifan Liu"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-30",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.47729v1",
-  "url": "https://arxiv.org/abs/2612.47729v1",
-  "abstract": "While substantial work targets unreliable geometry in 3D Gaussian Splatting (3DGS), lighting is rarely used as geometric supervision. This paper proposes supervision from shadows, based on a simple fact: where there is no shadow, nothing stands between the surface and the light. We turn this into Patronus, a shadow-consistency loss that suppresses Gaussians blocking the light from lit pixels. The required shadow maps and light positions are predicted from the input images alone by a lightweight network trained only on simulated houses, and the loss plugs into existing 3DGS optimization pipelines without modification. With 20 training views on three simulated and three real indoor benchmarks, the loss removes half of the floater mass of 3DGS on average and lowers its depth error by 21%, at unchanged PSNR. Added to existing methods, including a dedicated floater-removal method, it removes a further 35% of their floaters on average. These results show that geometric constraints can come from unexpected physical side channels, and invite broader use of physically grounded cues in 3D computer vision. Code is at https://github.com/liuyifan22/shadow.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.47729v1",
+  "arxiv_id": "2612.50153v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
