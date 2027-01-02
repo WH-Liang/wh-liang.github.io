@@ -1,19 +1,176 @@
 [
  {
-  "id": "arxiv:2612.50039v1",
-  "title": "AttendCAM: a simple, better and reliable way for vision transformer interpretability",
+  "id": "openalex:W7255399292",
+  "title": "LowAlt-GPT: A multimodal large language model for UAV scene vision-language understanding",
   "authors": [
-   "Haotong Shi",
-   "Linlin Yang",
-   "Yawen Zheng",
-   "Butuo Li",
-   "Yiyue Xu",
-   "Ling Zhang",
-   "Xiao Zhong",
-   "Anlong Yuan",
-   "Zhoujun Yuan",
-   "Linlin Wang",
-   "Taotao Dong"
+   "Keyu Lu",
+   "Xin Zhao",
+   "Manchun Li"
+  ],
+  "venue": "Remote Sensing of Environment",
+  "venue_short": "RSE",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": "10.1016/j.rse.2026.115844",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.rse.2026.115844",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Computer science",
+   "Aerial image",
+   "Context (archaeology)"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7161728605",
+  "title": "MONO-HYDRA++: Real-time monocular scene graph construction with multi-task learning for 3D indoor mapping",
+  "authors": [
+   "U. V. B. L. Udugama",
+   "George Vosselman",
+   "Francesco Nex"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": "10.1016/j.isprsjprs.2026.12.019",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S0924271626006465/pdf",
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.019",
+  "abstract": "Autonomous agile robots need more than metric geometry: they must understand objects, rooms, places, and spatial relations to support intelligent behavior in tasks such as search, inspection, exploration, and human–robot interaction. Conventional metric maps enable localization and collision-free navigation, but they do not provide this semantic and relational structure. 3D scene graphs fill this gap by connecting geometry with object-level and room-level understanding. Building such representations on agile platforms requires balancing sensing, payload, power, and computation. We present Mono-Hydra++, a real-time monocular RGB+IMU pipeline for indoor metric-semantic mapping and hierarchical 3D scene graph construction. The system combines M2H-MX, our multi-task depth and semantic predictor, with RVIO2 visual-inertial odometry (VIO) using deep-feature tracking, local graph refinement using sparse predicted-depth constraints and semantic filtering, and pose-aware temporal alignment before volumetric fusion in the Mono-Hydra backend. On the Go-SLAM ScanNet evaluation subset, Mono-Hydra++ achieves 1.6% lower average trajectory error (ATE) than the strongest RGB-D baseline in our comparison, while using only monocular RGB+IMU input. On calibrated 7-Scenes, it improves average ATE by 29.8% over the strongest competing calibrated baseline. We further evaluate Mono-Hydra++ in a real ITC building deployment using RealSense RGB+IMU and demonstrate embedded feasibility by deploying the ONNX/TensorRT FP16 M2H-MX-L perception model at about 25 FPS with 256 × 192 input on a Jetson Orin NX 16 GB.",
+  "citation_count": 1,
+  "concepts": [
+   "Computer vision",
+   "Artificial intelligence",
+   "Inertial measurement unit"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习",
+   "三维与几何"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7255389494",
+  "title": "An improved semi-analytical model for estimating global water clarity based on the color window method",
+  "authors": [
+   "Chao Huang",
+   "Wenyu Liu",
+   "Yunmei Li",
+   "Kun� Shi",
+   "Zhubin Zheng",
+   "Xianzhang Dong",
+   "Heng Lyu",
+   "Gaolun Wang",
+   "Yuxin Zhu",
+   "Jianzhong Li",
+   "Shaotian Li",
+   "Yiming Yang",
+   "Qiang Liu"
+  ],
+  "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "venue_short": "ISPRS JPRS",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": "10.1016/j.isprsjprs.2026.12.049",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.049",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Remote sensing",
+   "Attenuation",
+   "Ranging"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7255427520",
+  "title": "Multi-source earth observations reveal distinct winter wheat response trajectories to drought-led and heat-led cascading events",
+  "authors": [
+   "Rui Yang",
+   "Litao Zhou",
+   "Hao Yuan",
+   "Shipei Gao",
+   "Pengzhou Chen",
+   "Jianjun Wu"
+  ],
+  "venue": "International Journal of Applied Earth Observation and Geoinformation",
+  "venue_short": "JAG",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": "10.1016/j.jag.2026.105740",
+  "pdf": null,
+  "url": "https://doi.org/10.1016/j.jag.2026.105740",
+  "abstract": "The sequence of heat and drought may alter crop conditions before the second stressor occurs, yet winter wheat responses to different cascading pathways and event characteristics remain unclear. Here, we identified drought-led (DL) and heat-led (HL) cascading drought–heat events (CADHEs) for winter wheat in the Huang-Huai-Hai Plain (HHHP) using extreme-growing-degree days (EDD) and root-zone soil moisture. A physiology-oriented solar-induced chlorophyll fluorescence metric (SIFphy), SIF normalized by photosynthetically active radiation (SIF/PAR), normalized difference vegetation index (NDVI), and leaf area index (LAI) characterized photosynthetic function, canopy greenness, and structure. Linear mixed-effects models quantified the effects of event characteristics on vegetation responses. The results showed that CADHEs affected 91.91% of the winter wheat planting area. DL events were more widespread, more frequent, lasted longer, and began earlier, whereas HL events had slightly higher intensity and more negative vegetation correlations. For negative correlations, SIF-based indicators showed earlier response-lag peaks than NDVI and LAI, with peaks near 2 and 6 d under DL events and near 1 and 2–3 d under HL events, respectively. Extra active duration was most closely associated with vegetation correlation strength, whereas mean daily intensity more clearly differentiated photosynthetic response timing between DL and HL events. Similar DL–HL response patterns across irrigated and rainfed croplands suggest the applicability of the crop-oriented drought and heat indicators across contrasting water-management backgrounds. These findings highlight the importance of hazard sequence, event characteristics, and crop phenology when assessing compound drought–heat risks to winter wheat.",
+  "citation_count": 0,
+  "concepts": [
+   "Photosynthetically active radiation",
+   "Normalized Difference Vegetation Index",
+   "Environmental science"
+  ],
+  "source": "openalex",
+  "topics": [
+   "遥感"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "openalex:W7255433063",
+  "title": "Corrigendum to “CAAE: Contrastive Adversarial AutoEncoder for multivariate time series anomaly detection” [Pattern Recognition 179 (2026) 113687]",
+  "authors": [
+   "Xin Xie",
+   "Kexuan Liu",
+   "Ying Wang",
+   "Mengqi Wu",
+   "Huichaoyi Zhang",
+   "Tao Wan"
+  ],
+  "venue": "Pattern Recognition",
+  "venue_short": "Pattern Recogn.",
+  "venue_type": "journal",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": "10.1016/j.patcog.2026.115759",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S0031320326027226/pdf",
+  "url": "https://doi.org/10.1016/j.patcog.2026.115759",
+  "abstract": null,
+  "citation_count": 0,
+  "concepts": [
+   "Autoencoder",
+   "Series (stratigraphy)",
+   "Artificial intelligence"
+  ],
+  "source": "openalex",
+  "topics": [
+   "计算机视觉",
+   "机器学习"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.51029v1",
+  "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+  "authors": [
+   "Saqib Alam Ansari",
+   "Jaya Sreevalsan-Nair",
+   "Atef Abdrabou"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
@@ -21,14 +178,49 @@
   "year": 2026,
   "date": "2026-12-31",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.50039v1",
-  "url": "https://arxiv.org/abs/2612.50039v1",
-  "abstract": "Transformer architecture has been becoming an indispensable component in computer vision field. To obtain visualization maps for Vision Transformer (ViT), current technique either rely on attention maps, or on other techniques such as combination of relevance back propagation with attention gradients. In this work, we accomplished ViT visualization simply and reliably using derivatives of attention map of last layer in ViT. Specifically, we first constructed a one hot array indicating the desired class as 1, which was then multiplied with original prediction values to obtain visualization scores. Second, classical back propagation and chain rules were used for visualization scores mentioned above, and derivatives of attention map of last layer in ViT were calculated and visualized. Third, pixel regions excised by our heatmap has been tested for classification accuracy, and it is found that its classification performance is linearly correlated with original model performance and architecture. Our technique was benchmarked on open-sourced datasets. Compared with existing ViT interpretability methods, our technique was much simpler, more efficient and more or less predictable.",
+  "pdf": "https://arxiv.org/pdf/2612.51029v1",
+  "url": "https://arxiv.org/abs/2612.51029v1",
+  "abstract": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates the new feature without another image-encoder pass. ARISA is a lightweight model that attains foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries.",
   "citation_count": 0,
   "concepts": [
-   "cs.CV"
+   "cs.CV",
+   "cs.LG"
   ],
-  "arxiv_id": "2612.50039v1",
+  "arxiv_id": "2612.51029v1",
+  "source": "arxiv",
+  "topics": [
+   "计算机视觉",
+   "三维与几何",
+   "多模态"
+  ],
+  "is_own": false
+ },
+ {
+  "id": "arxiv:2612.51005v1",
+  "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+  "authors": [
+   "Xin Xing",
+   "William Gasper",
+   "Zhikai Chi",
+   "Megan B. Wachsmann",
+   "Matteo Ligorio",
+   "Dario Ghersi"
+  ],
+  "venue": "arXiv",
+  "venue_short": "arXiv",
+  "venue_type": "preprint",
+  "year": 2026,
+  "date": "2026-12-31",
+  "doi": null,
+  "pdf": "https://arxiv.org/pdf/2612.51005v1",
+  "url": "https://arxiv.org/abs/2612.51005v1",
+  "abstract": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. DHCP comprises 223 WSIs from 168 patients, drawn from the publicly available CPTAC-PDA cohort and a neoadjuvant-treated cohort, and is released as 75,519 non-overlapping 1024x1024 tiles with pixel-level labels for tumor, artery, vessel, nerve, and additional tissue classes, totaling 144,474 annotated structures. To enable exhaustive annotation at WSI scale, we developed a human-in-the-loop pipeline that combines automated segmentation with expert-guided refinement. Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models: the medical foundation model MedSAM2, evaluated under both prompt-free and point-prompt settings, and the pathology-specific foundation model PathSegmentor. Upon publication, we will release the dataset, patient-level splits, baseline models, and evaluation code to support research in WSI segmentation and advance computational pathology.",
+  "citation_count": 0,
+  "concepts": [
+   "cs.CV",
+   "cs.LG"
+  ],
+  "arxiv_id": "2612.51005v1",
   "source": "arxiv",
   "topics": [
    "计算机视觉",
@@ -37,16 +229,14 @@
   "is_own": false
  },
  {
-  "id": "arxiv:2612.50274v1",
-  "title": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
+  "id": "arxiv:2612.50882v1",
+  "title": "Long-Tailed Land-Cover Segmentation in Single-Polarization SAR Imagery",
   "authors": [
-   "Jinjian Zhao",
-   "Jiahao Chang",
-   "Yushuang Wu",
-   "Xianzu Wu",
-   "Yan-Pei Cao",
-   "Zi-Xin Zou",
-   "Xiaoguang Han"
+   "Ali Caglayan",
+   "Nevrez Imamoglu",
+   "Hirokatsu Kataoka",
+   "Toru Kouyama",
+   "Begum Demir"
   ],
   "venue": "arXiv",
   "venue_short": "arXiv",
@@ -54,223 +244,19 @@
   "year": 2026,
   "date": "2026-12-31",
   "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.50274v1",
-  "url": "https://arxiv.org/abs/2612.50274v1",
-  "abstract": "Reconstructing 3D objects from sparse, unposed multi-view images requires accurate camera pose recovery grounded in visible pixels and global generative priors to complete unobserved regions. Recent hybrid pipelines condition 3D diffusion models on features extracted from unposed, feed-forward reconstructors. However, treating dense 2D-3D correspondences as decoupled, static conditions leads to inherent coordinate inconsistencies. This separation necessitates brittle, multi-stage alignment processes and precludes deep spatial synchronization between the estimated poses and the generated geometry. We introduce TwinRecon, a generative framework that reformulates sparse, unposed 3D reconstruction as the joint diffusion of 3D canonical geometry and dense pixel-aligned pointmaps. By explicitly modeling view-dependent observations and 3D generation within a shared canonical space, TwinRecon enables a mutually reinforcing generation process. We achieve this via a dual-branch Diffusion Transformer (DiT) equipped with shared self-attention and modality-specific conditioning. Throughout the denoising trajectory, pointmaps anchor the geometry to localized pixel-level evidence, while the global 3D geometry prior provides structural coherence and enforces cross-view consistency. This coupled evolution ensures the recovered geometry is precisely synchronized with the input pixels, yielding robust camera pose recovery via standard PnP optimization. Extensive experiments on OmniObject3D and Dora-bench demonstrate that TwinRecon establishes a new state-of-the-art in both geometric fidelity and pose accuracy. Furthermore, our generated pointmaps serve as a robust primitive for downstream graphics tasks, enabling seamless texture baking and instance-level scene composition from in-the-wild inputs.",
+  "pdf": "https://arxiv.org/pdf/2612.50882v1",
+  "url": "https://arxiv.org/abs/2612.50882v1",
+  "abstract": "Synthetic aperture radar (SAR) imagery supports land-cover mapping where clouds limit optical observations, but rare categories may still occupy only a small number of labeled pixels even in training patches that contain them. We propose a framework for nine-class segmentation of ALOS-2/PALSAR-2 HH imagery over Japan to examine how patch selection and the training objective affect rare-category recognition. We systematically evaluate a SAR foundation model for the downstream task of long-tailed land-cover segmentation across head, medium, and tail categories. Our framework incorporates high-resolution features from an encoder pretrained with SAR-W-MixMAE into a multiscale decoder that alternates convolutional refinement with stepwise upsampling. During fine-tuning, we use class frequencies among labeled training pixels to adjust the logits in the cross-entropy term while retaining Dice loss. With training-set size and loss weights held fixed, our proposed category-aware sampling improves the mean test intersection over union (IoU) of the three tail classes by 5.81 percentage points over uniform sampling. Under the same category-aware sampling protocol, the final model consistently improves on the baseline, achieving an overall mean test IoU of 50.74\\% on the Japan-wide ALOS-2 LULC benchmark. Diagnostic analyses reveal persistent class-specific confusion, poor coverage of small annotated regions, and only modest gains from threshold adjustment. Our findings highlight the importance of training-sample selection and class-prior-aware optimization for rare-category recognition while identifying the recovery of small regions, particularly those associated with man-made structures, as a continuing challenge.",
   "citation_count": 0,
   "concepts": [
    "cs.CV"
   ],
-  "arxiv_id": "2612.50274v1",
+  "arxiv_id": "2612.50882v1",
   "source": "arxiv",
   "topics": [
+   "遥感",
    "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.50256v1",
-  "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels",
-  "authors": [
-   "César Acebes",
-   "Abdel Hakim Moustafa",
-   "Maite Garcia",
-   "Adrian Galdran",
-   "Oscar Camara"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-31",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.50256v1",
-  "url": "https://arxiv.org/abs/2612.50256v1",
-  "abstract": "Open-access coronary artery segmentation datasets often lack anatomical fidelity, exhibiting lumen discontinuities and missing clinically standardized regional labeling. These characteristics limit their utility for segment-specific reporting and hemodynamic simulations. We present the MACS-18 (Multiclass Anatomical Coronary Segmentation 18-segment) dataset, which provides continuous, topologically accurate lumen re-annotations for 40 coronary computed tomography angiography (CCTA) volumes from the ASOCA cohort. Ground truth labels were refined to ensure uninterrupted vessel connectivity from the aortic root to distal branches. Regional labeling follows the Society of Cardiovascular Computed Tomography 18-segment (SCCT-18) model, providing 760 segment-level masks across the cohort. A technical validation is included, in which the nnU-Net framework is trained and evaluated on both the original ASOCA annotations and the MACS-18 re-annotations, with volumetric and topological metrics reported globally and across primary, secondary and tertiary segments. The dataset supports development of automated tools for coronary reconstruction, segment-level stenosis localization, and hemodynamic assessment.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.LG"
-  ],
-  "arxiv_id": "2612.50256v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.50249v1",
-  "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
-  "authors": [
-   "Qing Xu",
-   "Zhen Chen"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-31",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.50249v1",
-  "url": "https://arxiv.org/abs/2612.50249v1",
-  "abstract": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.50249v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.50221v1",
-  "title": "FloorScape: Rich and Faithful 3D Indoor Scene Generation from Floorplans",
-  "authors": [
-   "Liewen Liao",
-   "Luchao Wang",
-   "Yaohua Tang",
-   "Zhi Chen",
-   "Yaoming Wang",
-   "Jin Li",
-   "Wei Lin",
-   "Songan Zhang"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-31",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.50221v1",
-  "url": "https://arxiv.org/abs/2612.50221v1",
-  "abstract": "Generating 3D indoor scenes from floorplans has potential applications in interior design and embodied simulation. A faithful scene must follow the specified layout while also filling the space with rich, realistic contextual details. Existing approaches struggle to achieve both. Decomposition-based methods, which predict a layout and then generate or retrieve assets to place in it, yield sparse scenes with limited contextual details, while holistic methods, which generate entire scenes directly, struggle to follow complex layouts. A floorplan is only a partial specification of a scene: it specifies the spatial arrangement of annotated architectural elements and furniture, termed layout anchors, while leaving contextual details---surface textures and additional objects---unspecified. These details are central to scene richness and realism, with additional objects varying in number, category, and arrangement. Such content resists explicit enumeration yet follows strong regularities in real data, and is therefore more naturally modeled as a conditional distribution than determined through explicit decisions. This view motivates FloorScape, which formulates floorplan-to-scene generation as conditional 3D generation: a single model learns the distribution of complete 3D scenes given a floorplan, synthesizing layout anchors and contextual details together, while the known top-down correspondence between floorplan and 3D space is built into the conditioning by spatially aligning floorplan features with the generative representation, grounding generation in the specified layout. Experiments demonstrate improved visual quality and richer contextual details, with stronger layout adherence than prior floorplan-conditioned holistic methods.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV"
-  ],
-  "arxiv_id": "2612.50221v1",
-  "source": "arxiv",
-  "topics": [
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.50210v1",
-  "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
-  "authors": [
-   "Yufeng Jiang",
-   "Mengfan Li",
-   "Ge Ren",
-   "Yuanpeng Zhang",
-   "Fan Zhang",
-   "Qingpei Lai",
-   "Yao Lu",
-   "Tian Li",
-   "Xuan Zheng",
-   "Yong Yin",
-   "Haonan Xiao",
-   "Shuai Mu",
-   "Xinzhi Teng",
-   "Jing Cai"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-31",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.50210v1",
-  "url": "https://arxiv.org/abs/2612.50210v1",
-  "abstract": "Precision oncology in breast cancer relies on molecular profiling, which is costly and slow, whereas pretreatment DCE-MRI is routine yet carries only indirect molecular signals. Learning using privileged information (LUPI) can use paired multi-omics during training to improve DCE-MRI-only prediction, yet prior methods implicitly equate teacher accuracy with teachability. A jointly trained multimodal teacher tends to take shortcuts through a few dominant features, and existing LUPI methods transfer its knowledge indiscriminately, including omics-exclusive signals unrecoverable from DCE-MRI, cross-task interference and patient-specific errors masked by in-sample optimism. We propose Multi-Omics Selective Teaching (MOST), a multitask framework that learns broadly and teaches selectively. A Saliency-Regularized Teacher (SRT) suppresses shortcuts with a saliency-guided consistency loss. An Information-Bottleneck Mixture of Experts (IB-MoE) isolates DCE-MRI-predictable representations and routes them to each endpoint, and cross-fitted Semiparametric Margin-Calibrated Gating (SMG) gates supervision per patient and endpoint using held-out teacher reliability and student-teacher margins. Developed on a multi-centre US trial cohort and tested across six external cohorts from the United States and China, a single MOST student outperformed 14 DCE-MRI-only baselines, raising the six-endpoint mean from 0.663 for state-of-the-art CLAT to 0.793 (pathological complete response AUC 0.830 vs. 0.715; distant recurrence-free survival C-index 0.719 vs. 0.522). SRT raised the student mean from 0.754 to 0.793, random masking that lowered teacher accuracy (mean AUC 0.837 vs. 0.862) still raised it to 0.768, and SMG outperformed in-sample gating (0.793 vs. 0.733). Effective privileged distillation therefore depends on learning broadly and teaching selectively, in addition to teacher accuracy.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.LG",
-   "eess.IV"
-  ],
-  "arxiv_id": "2612.50210v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "多模态"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.50188v1",
-  "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
-  "authors": [
-   "Quan Liu",
-   "Weihao Xuan",
-   "Junjue Wang",
-   "Naoto Yokoya",
-   "Ling Shao",
-   "Shijian Lu"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-31",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.50188v1",
-  "url": "https://arxiv.org/abs/2612.50188v1",
-  "abstract": "Reliable 3D grounding requires large multimodal models (LMMs) to base their predictions on the visual evidence present in the point cloud. However, existing 3D LMMs tend to be dominated by language priors and dataset-level correlations, while frequently neglecting visual input. We introduce CounterGround3D, a counterfactual intervention benchmark that directly evaluates whether model predictions track controlled interventions in the point cloud. CounterGround3D comprises six types of interventions, namely, recolor, flip, add, remove, replace, and move. Recolor and flip provide original--edited scene pairs with corresponding answers, enabling paired evaluation of sensitivity to answer-critical interventions. The other four object interventions extend the evaluation suite to object existence, identity, and spatial configuration through edited scene accuracy. Recolor and object subsets additionally support invariance evaluation under irrelevant interventions. Leveraging CounterGround3D, we propose m2DPO, a mixed multimodal direct preference optimization framework that employs counterfactual pair as preference supervision and boosts 3D grounding with little catastrophic forgetting. Experiments across multiple 3D LMMs show that CounterGround3D reveals substantial grounding failures that remain hidden under conventional benchmarks, while m2DPO significantly improves 3D grounding capabilities.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.LG"
-  ],
-  "arxiv_id": "2612.50188v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
-  ],
-  "is_own": false
- },
- {
-  "id": "arxiv:2612.50153v1",
-  "title": "The Next Step in 3D Generation Post-Training",
-  "authors": [
-   "Cao Duy",
-   "Hong-Phuc Lai",
-   "Anh Tran",
-   "Phong Nguyen"
-  ],
-  "venue": "arXiv",
-  "venue_short": "arXiv",
-  "venue_type": "preprint",
-  "year": 2026,
-  "date": "2026-12-31",
-  "doi": null,
-  "pdf": "https://arxiv.org/pdf/2612.50153v1",
-  "url": "https://arxiv.org/abs/2612.50153v1",
-  "abstract": "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectures, and rely on insufficiently justified reward and rendering designs, often yielding marginal improvements at substantial training cost. To address these limitations, we introduce Next3DGen, a unified framework that takes the next step in 3D generation post-training by supporting both text-conditioned and image-conditioned generation post-training across single-stage and multi-stage models. We systematically investigate recent efficient RL algorithms and develop a principled reward pipeline based on explicit criteria for 3D generation quality. For image-to-3D generation, Next3DGen applies complementary rewards to the reference-aligned view and its antipodal view, improving unobserved regions while preserving input alignment. For multi-stage generators, we propose tree-structured rollouts that jointly optimize geometry and texture through stage-specific credit assignment. Experiments on text-to-3D and image-to-3D benchmarks show that Next3DGen consistently improves visual quality, condition alignment, and 3D plausibility over pretrained models, substantially outperforms existing post-training methods, while maintaining training efficiency.",
-  "citation_count": 0,
-  "concepts": [
-   "cs.CV",
-   "cs.GR",
-   "cs.RO"
-  ],
-  "arxiv_id": "2612.50153v1",
-  "source": "arxiv",
-  "topics": [
-   "计算机视觉",
-   "机器学习",
-   "三维与几何"
+   "机器学习"
   ],
   "is_own": false
  }
